@@ -5,6 +5,7 @@ from collections.abc import Callable
 from dataclasses import dataclass
 
 import numpy as np
+import numpy.typing as npt
 
 from lotrl.env import HOLD, INSPECT, RELEASE, IntArray, LotBatch
 
@@ -82,5 +83,21 @@ def sprt(lot_size: int, params: SprtParams) -> TablePolicy:
             return HOLD if llr > 0 else RELEASE
         return INSPECT
 
-    name = f"sprt(a={params.alpha:g},b={params.beta:g},n={params.max_inspect})"
+    name = f"sprt(t1={params.theta1:.3g},a={params.alpha:g},b={params.beta:g},n={params.max_inspect})"
     return TablePolicy(name, table_from_rule(lot_size, rule))
+
+
+@dataclass(frozen=True)
+class ContextTablePolicy:
+    name: str
+    tables: IntArray
+    edges: npt.NDArray[np.float64]
+
+    def context(self, product_prior: npt.NDArray[np.float32]) -> IntArray:
+        bins: IntArray = np.searchsorted(self.edges, product_prior, side="right").astype(np.int64)
+        return bins
+
+    def act_batch(self, batch: LotBatch, idx: IntArray) -> IntArray:
+        bins = self.context(batch.lots.product_prior[batch.rows[idx]])
+        result: IntArray = self.tables[bins, batch.t[idx], batch.d[idx]]
+        return result

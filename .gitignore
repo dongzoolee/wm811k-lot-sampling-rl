@@ -2,3 +2,6 @@
 __pycache__/
 *.pyc
 results/**/runs_tmp/
+results/logs/
+results/models/features/
+results/models/hparams/

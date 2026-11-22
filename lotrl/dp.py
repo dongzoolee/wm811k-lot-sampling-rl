@@ -5,9 +5,10 @@ from dataclasses import dataclass
 import numpy as np
 import numpy.typing as npt
 
+from lotrl.data import LotData
 from lotrl.env import HOLD, INSPECT, RELEASE
-from lotrl.models import LotModel
-from lotrl.policies import TablePolicy
+from lotrl.models import LotModel, empirical_model
+from lotrl.policies import ContextTablePolicy, TablePolicy
 
 Transition = tuple[float, int, float, bool]
 
@@ -81,3 +82,11 @@ def solve(model: LotModel, cost_ratio: float, gamma: float = 1.0, name: str | No
     mdp = build_mdp(model, cost_ratio)
     value, _ = value_iteration(mdp, gamma)
     return extract_policy(mdp, value, gamma, name if name is not None else f"dp[{model.name}]"), value
+
+
+def solve_by_product_risk(train: LotData, cost_ratio: float, n_bins: int = 4, gamma: float = 1.0) -> ContextTablePolicy:
+    prior = train.product_prior.astype(np.float64)
+    edges = np.unique(np.quantile(prior, np.linspace(0, 1, n_bins + 1)[1:-1]))
+    bins = np.searchsorted(edges, prior, side="right")
+    tables = np.stack([solve(empirical_model(train.defect_counts[bins == b], train.lot_size), cost_ratio, gamma)[0].table for b in range(edges.shape[0] + 1)])
+    return ContextTablePolicy(f"dp[product-risk x{edges.shape[0] + 1}]", tables, edges)
