@@ -15,11 +15,12 @@ class LotModel:
 
     def posterior(self, t: int, d: int) -> npt.NDArray[np.float64]:
         k = np.arange(self.lot_size + 1)
-        weight = self.prior * stats.hypergeom.pmf(d, self.lot_size, k, t)
+        weight: npt.NDArray[np.float64] = np.asarray(self.prior * stats.hypergeom.pmf(d, self.lot_size, k, t), dtype=np.float64)
         total = weight.sum()
         if total <= 0.0:
             raise ValueError(f"state (t={t}, d={d}) has zero probability under {self.name}")
-        return weight / total
+        result: npt.NDArray[np.float64] = weight / total
+        return result
 
     def expected_remaining(self, t: int, d: int) -> float:
         k = np.arange(self.lot_size + 1)
@@ -39,7 +40,8 @@ def beta_binomial_pmf(n: int, alpha: float, beta: float) -> npt.NDArray[np.float
     k = np.arange(n + 1)
     log_pmf = special.gammaln(n + 1) - special.gammaln(k + 1) - special.gammaln(n - k + 1)
     log_pmf += special.betaln(k + alpha, n - k + beta) - special.betaln(alpha, beta)
-    return np.exp(log_pmf)
+    pmf: npt.NDArray[np.float64] = np.exp(np.asarray(log_pmf, dtype=np.float64))
+    return pmf
 
 
 def fit_beta_binomial(counts: npt.NDArray[np.integer], n: int) -> tuple[float, float]:

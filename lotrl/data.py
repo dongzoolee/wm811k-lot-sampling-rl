@@ -135,7 +135,8 @@ def _product_prior(product: npt.NDArray[np.int64], defect: npt.NDArray[np.bool_]
     bad = np.bincount(product[train_rows], weights=defect[train_rows].sum(axis=1).astype(np.float64), minlength=n_products)
     global_rate = bad.sum() / max(wafers.sum(), 1.0)
     rate = (bad + strength * global_rate) / (wafers + strength)
-    return rate[product].astype(np.float32)
+    prior: npt.NDArray[np.float32] = rate[product].astype(np.float32)
+    return prior
 
 
 def build_lots(store: WaferStore, setting: Setting) -> SplitLots:

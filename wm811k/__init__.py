@@ -1,7 +1,7 @@
 from wm811k.load import (
-    PATTERN_NAMES,
     LABEL_NONE,
     LABEL_UNLABELED,
+    PATTERN_NAMES,
     WaferStore,
     build_cache,
     default_cache_dir,

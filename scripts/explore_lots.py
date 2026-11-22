@@ -106,7 +106,7 @@ def plot_label_coverage(frame: pd.DataFrame, out: Path) -> dict[str, float]:
 
 def plot_defects_per_lot(results: dict[str, npt.NDArray[np.bool_]], titles: dict[str, str], out: Path) -> None:
     fig, axes = plt.subplots(1, len(results), figsize=(6.2 * len(results), 3.9), sharey=False)
-    for ax, (name, defect) in zip(np.atleast_1d(axes), results.items()):
+    for ax, (name, defect) in zip(np.atleast_1d(axes), results.items(), strict=True):
         counts = defect.sum(axis=1)
         n = defect.shape[1]
         k = np.arange(n + 1)
@@ -125,7 +125,13 @@ def plot_defects_per_lot(results: dict[str, npt.NDArray[np.bool_]], titles: dict
     plotstyle.save(fig, out / "fig_defects_per_lot.png")
 
 
-def plot_conditional(summaries: dict[str, dict[str, float]], titles: dict[str, str], defect: npt.NDArray[np.bool_], label: npt.NDArray[np.int8], out: Path) -> dict[str, dict[str, float]]:
+def plot_conditional(
+    summaries: dict[str, dict[str, float]],
+    titles: dict[str, str],
+    defect: npt.NDArray[np.bool_],
+    label: npt.NDArray[np.int8],
+    out: Path,
+) -> dict[str, dict[str, float]]:
     fig, axes = plt.subplots(1, 2, figsize=(11, 3.9), gridspec_kw={"width_ratios": [1, 1.5]})
     ax = axes[0]
     names = list(summaries)
@@ -134,7 +140,7 @@ def plot_conditional(summaries: dict[str, dict[str, float]], titles: dict[str, s
     cond = [summaries[n]["p_defect_given_same_lot_defect"] for n in names]
     ax.bar(x - 0.18, base, width=0.34, color=plotstyle.MUTED, label="P(불량)")
     ax.bar(x + 0.18, cond, width=0.34, color=plotstyle.SERIES[0], label="P(불량 | 같은 로트 다른 웨이퍼 불량)")
-    for xi, b, c in zip(x, base, cond):
+    for xi, b, c in zip(x, base, cond, strict=True):
         ax.text(xi - 0.18, b, f"{b:.1%}", ha="center", va="bottom", fontsize=9, color=plotstyle.INK_2)
         ax.text(xi + 0.18, c, f"{c:.1%}", ha="center", va="bottom", fontsize=9, color=plotstyle.INK_2)
     ax.set_xticks(x, [titles[n].split(" (")[0] for n in names])
@@ -155,7 +161,7 @@ def plot_conditional(summaries: dict[str, dict[str, float]], titles: dict[str, s
     ys = np.arange(len(ordered))
     colors = [plotstyle.MUTED if name == "none" else plotstyle.SERIES[0] for name, _ in ordered]
     ax.barh(ys, [v["p_other_defect"] for _, v in ordered], color=colors)
-    for y, (name, v) in zip(ys, ordered):
+    for y, (_, v) in zip(ys, ordered, strict=True):
         ax.text(v["p_other_defect"], y, f" {v['p_other_defect']:.1%}  (n={v['wafers']:,})", va="center", fontsize=9, color=plotstyle.INK_2)
     ax.set_yticks(ys, [name for name, _ in ordered])
     ax.set_xlim(0, 1.15)

@@ -46,7 +46,7 @@ class _CompatUnpickler(pickle.Unpickler):
     def find_class(self, module: str, name: str) -> object:
         for old, new in _MODULE_RENAMES.items():
             if module == old or module.startswith(old + "."):
-                module = new + module[len(old):]
+                module = new + module[len(old) :]
                 break
         return super().find_class(module, name)
 
@@ -193,7 +193,8 @@ class WaferStore:
 
     @property
     def is_labeled(self) -> npt.NDArray[np.bool_]:
-        return self.label != LABEL_UNLABELED
+        labeled: npt.NDArray[np.bool_] = self.label != LABEL_UNLABELED
+        return labeled
 
     def wafer_map(self, i: int) -> npt.NDArray[np.uint8]:
         start, stop = int(self.offsets[i]), int(self.offsets[i + 1])
