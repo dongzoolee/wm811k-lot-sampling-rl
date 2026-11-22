@@ -246,7 +246,7 @@ def design_slides(deck: Deck, sizes: dict[str, tuple[int, int, int]]) -> None:
         ["고정 규칙", "검사 안 함, 전수 검사, 고정 3장(반응 없음), 무작위 k장 + 보류, 1·13·25번 + 보류", "현장에서 흔한 고정 샘플링"],
         ["튜닝 규칙", "규칙 (처음 m장, 불량 r개 이상이면 HOLD) / SPRT (순차 확률비 검정)", "m·r, α·β·최대 검사 수를 val로 튜닝"],
         ["모델 기반 DP", "로트 불량 장수 K의 사전분포 → 초기하 사후분포 → Value Iteration", "이항 / 베타-이항 / 경험적 / 제품 위험군 4개별 경험적"],
-        ["표 형식 RL", "MC control, SARSA, Q-learning, Double Q-learning", "state (t, d), 150k 에피소드, α 0.05, ε 1 → 0.05"],
+        ["표 형식 RL", "MC control, SARSA, Q-learning, Double Q-learning", "state (t, d), ε 1 → 0.05, α 0.05·15만 / α 0.01·50만 에피소드"],
         ["신경망 RL", "DQN (Double), REINFORCE with baseline, A2C", "23차원 확장 state, MLP 128x128"],
     ]
     add_table(slide, rows, MARGIN, BODY_TOP, CONTENT_W, [1.6, 6.0, 4.4], size=14, row_height=0.62)
@@ -267,7 +267,7 @@ def hyper_slide(deck: Deck) -> None:
     rows = [
         ["알고리즘", "업데이트", "하이퍼파라미터 (기본값)"],
         ["Value Iteration", "V(s) ← max_a Σ p (r + γ V(s'))", "γ = 1, 수렴 기준 1e-10 (보통 27회)"],
-        ["MC control", "every-visit 반환값 G로 Q 갱신", "α 0.05, ε 1 → 0.05 (에피소드 80%에서 선형 감소), 150k 에피소드"],
+        ["MC control", "every-visit 반환값 G로 Q 갱신", "α 0.05·15만 또는 α 0.01·50만 에피소드, ε 1 → 0.05 (에피소드 80%에서 선형 감소)"],
         ["SARSA / Q-learning", "r + γ Q(s', a') / r + γ max Q(s', ·)", "위와 같음, Q 초기값 0"],
         ["Double Q-learning", "Q1, Q2를 번갈아 갱신 (선택과 평가 분리)", "위와 같음"],
         ["DQN", "Double DQN 타깃, Huber 손실, 리플레이 10만", "Adam 5e-4, 배치 128, 타깃 동기화 1000 업데이트, ε 1 → 0.02, 40k 에피소드"],
@@ -306,7 +306,7 @@ def setup_slide(deck: Deck) -> None:
     add_paragraphs(
         slide,
         [
-            [Run("seed 5개", bold=True), Run(" x 비용 비율 5개 x 방법 20개 + 하이퍼파라미터·state 구성·순서·불량 기준 실험 = 1,230회 실행")],
+            [Run("seed 5개", bold=True), Run(" x 비용 비율 5개 x 방법 24개 + 하이퍼파라미터·state 구성·순서·불량 기준 실험 = 1,430회 실행")],
             [Run("튜닝은 val, 보고는 test", bold=True), Run(": 규칙·SPRT 파라미터도 비율마다 val 비용으로 고른다")],
             [Run("95% 신뢰구간", bold=True), Run(": seed별 test 값 5개의 평균 ± t(0.975, 4) x s / √5")],
             [Run("짝 비교", bold=True), Run(": 같은 seed(같은 분할, 같은 test 에피소드)의 DP (경험적 사전) 대비 비용 차이 %")],
@@ -318,21 +318,6 @@ def setup_slide(deck: Deck) -> None:
         Inches(4.5),
         size=15,
     )
-
-
-def table_rows(path: Path, keys: list[str], ratios: list[float]) -> list[list[str]]:
-    table = pd.read_csv(path)
-    rows = [["방법"] + [f"비율 {r:g}" for r in ratios]]
-    for key in keys:
-        sub = table[table["key"] == key]
-        if sub.empty:
-            continue
-        cells = [str(sub["method"].iloc[0])]
-        for r in ratios:
-            row = sub[sub["ratio"] == r]
-            cells.append("-" if row.empty else f"{row['cost_mean'].iloc[0]:.2f} ± {row['cost_ci95'].iloc[0]:.2f}")
-        rows.append(cells)
-    return rows
 
 
 def load_json(path: Path) -> dict[str, Any]:
@@ -369,14 +354,353 @@ def results_table_slide(deck: Deck, path: Path, title: str, keys: list[str], not
                 bold_cells.append((i, j))
         rows.append(cells)
     slide = deck.content(title, notes)
-    add_table(slide, rows, MARGIN, BODY_TOP, CONTENT_W, [3.2, 1.8, 1.8, 1.8, 1.8, 1.8], size=13, row_height=0.4, bold_cells=bold_cells)
+    add_table(slide, rows, MARGIN, BODY_TOP - Inches(0.1), CONTENT_W, [3.2, 1.8, 1.8, 1.8, 1.8, 1.8], size=12, row_height=0.35, bold_cells=bold_cells)
     add_text(
         slide,
         "test 로트당 평균 비용 (검사 1장 = 1, 낮을수록 좋음) ± 95% 신뢰구간, seed 5개. 굵은 파란 글씨가 비율별 최저 비용.",
         MARGIN,
-        BODY_TOP + Inches(0.4 * len(rows) + 0.15),
+        BODY_TOP + Inches(0.35 * len(rows) + 0.05),
         CONTENT_W,
         Inches(0.5),
         size=12,
         color=MUTED,
     )
+
+
+def two_image_slide(deck: Deck, title: str, left_image: Path, right_image: Path, caption: list[Line], notes: str, split: float = 0.55) -> None:
+    slide = deck.content(title, notes)
+    left_w = int(CONTENT_W * split) - Inches(0.15)
+    right_w = CONTENT_W - left_w - Inches(0.3)
+    _, _, _, h1 = add_image(slide, left_image, MARGIN, BODY_TOP, left_w, Inches(3.9))
+    _, _, _, h2 = add_image(slide, right_image, MARGIN + left_w + Inches(0.3), BODY_TOP, right_w, Inches(3.9))
+    add_paragraphs(slide, caption, MARGIN, BODY_TOP + max(h1, h2) + Inches(0.25), CONTENT_W, Inches(1.5), size=15)
+
+
+def text_slide(deck: Deck, title: str, columns: list[tuple[str, list[Line]]], notes: str) -> None:
+    slide = deck.content(title, notes)
+    gap = Inches(0.4)
+    width = (CONTENT_W - gap * (len(columns) - 1)) // len(columns)
+    for i, (head, lines) in enumerate(columns):
+        left = MARGIN + i * (width + gap)
+        add_text(slide, head, left, BODY_TOP, width, Inches(0.5), size=20, bold=True, color=ACCENT)
+        add_paragraphs(slide, lines, left, BODY_TOP + Inches(0.65), width, Inches(4.9), size=15)
+
+
+def related_slide(deck: Deck) -> None:
+    slide = deck.content("관련 연구와 이 프로젝트의 위치", "기존 RL 검사 연구는 웨이퍼 한 장 안의 측정 위치를 고른다. 이 프로젝트는 로트 단위다.")
+    add_paragraphs(
+        slide,
+        [
+            [Run("웨이퍼 한 장 안에서 어디를 볼지", bold=True)],
+            "Dekhovich, Soloviev, Verhaegen, Sequential wafer map inspection via feedback loop with RL, Expert Systems with Applications 275:126996, 2025",
+            "Dekhovich, Soloviev, SupConWI-RL, ICCV Workshops 2025",
+            "Dekhovich, Smith, Soloviev, UFLD, arXiv 2610.40421, 2026: MixedWM38 패치 169개 중 다음 패치를 PPO로 고르고 conformal prediction으로 멈춤. 보상 '맞히면 1 - c, 틀리면 -c'",
+            [Run("로트·칩 단위 검사 전략", bold=True)],
+            "US 11,740,560, Method for determining an inspection strategy for a group of substrates (로트당 검사 장수를 RL로 결정)",
+            "A Reinforcement Learning Framework for Good die in bad neighborhood, DATE (die 단위 스크리닝을 DQN으로)",
+            [Run("고전적 순차 검정과 데이터", bold=True)],
+            "Wald, Sequential Tests of Statistical Hypotheses, Ann. Math. Statist. 1945 (SPRT)",
+            "Wu, Jang, Chen, Wafer Map Failure Pattern Recognition and Similarity Ranking for Large-Scale Data Sets, IEEE TSM 2015 (WM-811K)",
+        ],
+        MARGIN,
+        BODY_TOP,
+        CONTENT_W,
+        Inches(5.4),
+        size=14,
+        space_after=5,
+        headers=(0, 4, 7),
+    )
+
+
+SLOW = "a0.01-500k"
+
+
+def results_slides(deck: Deck, summary: dict[str, Any]) -> None:
+    main = cost_lookup(FIG / "table_main.csv")
+    hp = summary.get("hparams", {})
+    order = summary.get("order", {})
+
+    def rel(table: dict[tuple[str, float], tuple[float, float, float]], key: str, ratio: float) -> str:
+        return pct(table[(key, ratio)][2]) if (key, ratio) in table else "-"
+
+    def cost(table: dict[tuple[str, float], tuple[float, float, float]], key: str, ratio: float) -> str:
+        return f"{table[(key, ratio)][0]:.2f}" if (key, ratio) in table else "-"
+
+    figure_slide(
+        deck,
+        "결과 1: 고정 샘플링보다 적응형 정책이 덜 놓친다",
+        FIG / "fig_pareto_main.png",
+        [
+            "왼쪽 아래로 갈수록 좋다 (적게 검사하고 적게 놓침)",
+            [
+                Run("1·13·25번 고정 샘플링 + 보류", bold=True),
+                Run(f"은 기준 DP보다 비용이 비율 5에서 {rel(main, 'fixed_slots:1-13-25', 5.0)}, 비율 10에서 {rel(main, 'fixed_slots:1-13-25', 10.0)}"),
+            ],
+            [Run("제품 위험군 DP와 신경망 RL", bold=True), Run("이 같은 검사율에서 escape rate가 가장 낮은 경계를 만든다")],
+            "비율 50에서는 좋은 방법이 모두 전수 검사(검사율 1)로 간다. 불량 1~2장짜리 로트를 샘플링으로는 못 잡기 때문이다",
+        ],
+        "점 하나가 한 방법의 한 비용 비율(seed 5개 평균)이다. 비율이 커질수록 점이 오른쪽 아래로 이동한다. 선은 파라미터를 바꿔 가며 그린 각 방법군의 경계다.",
+        image_width=8.0,
+    )
+    results_table_slide(
+        deck,
+        FIG / "table_main.csv",
+        "결과 2: 비용 비율별 로트당 비용 (라벨 기준, test)",
+        [
+            "fixed_slots:1-13-25",
+            "rule_tuned",
+            "sprt_tuned",
+            "dp_betabinom",
+            "dp_empirical",
+            "dp_product",
+            "qlearning",
+            f"mc:{SLOW}",
+            f"qlearning:{SLOW}",
+            f"double_q:{SLOW}",
+            "dqn",
+            "reinforce",
+            "a2c",
+        ],
+        "표 형식 RL은 (t, d)만 보므로 같은 state의 DP (경험적 사전)이 사실상 상한이다. 신경망 RL과 제품 위험군 DP는 제품 정보를 더 쓴다. 전체 표는 README와 results/figures/table_main.md에 있다.",
+    )
+    wide_figure_slide(
+        deck,
+        "결과 3: 기준 DP 대비 비용 (같은 seed끼리 짝 비교)",
+        FIG / "fig_relative_main_compact.png",
+        [
+            [
+                Run("모델 기반 DP", bold=True),
+                Run(
+                    f": 경험적 사전이 베타-이항(비율 5에서 {rel(main, 'dp_betabinom', 5.0)})과 독립 이항(같은 비율 {rel(main, 'dp_binomial', 5.0)})을 이긴다. 모델이 틀리면 '최적'도 틀린다"
+                ),
+            ],
+            [Run("튜닝한 규칙·SPRT", bold=True), Run(f"는 기준 DP와 1~2% 차이로 강하다 (SPRT 비율 10: {rel(main, 'sprt_tuned', 10.0)})")],
+            [
+                Run("신경망 RL", bold=True),
+                Run(f"은 기준 DP보다 싸다 (DQN 비율 2: {rel(main, 'dqn', 2.0)}, REINFORCE 비율 20: {rel(main, 'reinforce', 20.0)}). 제품 위험군 DP와는 비슷하다"),
+            ],
+        ],
+        "0보다 왼쪽이면 DP (경험적 사전)보다 비용이 낮다. 막대는 seed 5개 짝 차이의 95% 신뢰구간이다. 축 밖의 값은 오른쪽 끝 삼각형과 숫자로 표시했다.",
+        image_height=3.75,
+    )
+    wide_figure_slide(
+        deck,
+        "결과 4: 학습 곡선 (비용 비율 10, val, seed 5개 평균 ± 95% CI)",
+        FIG / "fig_learning_main.png",
+        [
+            f"표 형식 RL은 α 0.05에서 흔들리며 기준 DP 위에 머문다. α 0.01, 50만 에피소드면 DP에 다가간다 (test: MC {rel(main, 'mc:' + SLOW, 10.0)}, Double Q {rel(main, 'double_q:' + SLOW, 10.0)})",
+            "신경망 RL은 제품 정보 덕분에 몇천 에피소드 만에 기준 DP 아래로 내려간다",
+        ],
+        "가로선은 val에서의 DP 비용이다. 표 형식 RL의 큰 신뢰구간은 일부 seed가 전수 검사로 빠진 결과다.",
+        image_height=3.9,
+    )
+    bias = summary.get("bias", {})
+
+    def bias_text(key: str, ratio: int) -> str:
+        value = bias.get(f"{key}@{ratio}")
+        return f"{value[0]:+.1f} ± {value[1]:.1f}%" if value else "-"
+
+    two_image_slide(
+        deck,
+        "결과 5: 표 형식 RL은 왜 더 오래 검사하나",
+        FIG / "fig_policy_maps.png",
+        FIG / "fig_value_bias.png",
+        [
+            "DP는 비율 10에서 깨끗한 웨이퍼 2장을 보면 통과시키지만, Q-learning은 5~7장을 본 뒤에야 통과시킨다",
+            "RELEASE 보상은 놓친 불량 수 x 비율이라 분산이 매우 크다. 상수 α로는 추정이 흔들리고, 확실한 INSPECT 쪽으로 기운다",
+            f"비율 20·50에서 Q-learning만 비용을 낮게 본다({bias_text('qlearning', 20)}, {bias_text('qlearning', 50)}, 최대화 편향). Double Q는 {bias_text('double_q', 50)}",
+        ],
+        "왼쪽: 상태 (t, d)별 행동, seed 0. 오른쪽: 시작 상태에서 추정한 비용과 실제 val 비용의 차이 (음수 = 비용을 실제보다 낮게 봄).",
+        split=0.5,
+    )
+    deep = summary.get("deep_policy_dqn", {}).get("full_inspection_by_first_pattern", {})
+
+    def full_share(name: str) -> str:
+        return f"{deep[name]['full']:.0%}" if name in deep else "-"
+
+    wide_figure_slide(
+        deck,
+        "결과 6: 신경망 RL이 배운 정책 들여다보기 (DQN)",
+        FIG / "fig_policy_dqn.png",
+        [
+            "검사 전: 과거 불량률이 낮은 제품은 바로 통과시키고, 높은 제품만 검사부터 한다",
+            f"첫 웨이퍼 패턴에 따라 처리가 갈린다: Edge-Ring이면 {full_share('Edge-Ring')}가 25장 전수 검사, 정상(none)이면 {full_share('none')}만 전수 검사하고 나머지는 중간에 통과",
+            "REINFORCE는 더 단순하게 '저위험 제품은 통과, 고위험 제품은 전수 검사'로 수렴했다 (비용은 비슷)",
+        ],
+        "왼쪽은 t=0에서의 첫 행동, 오른쪽은 첫 웨이퍼의 패턴별 로트 최종 처리다. seed 0, 비율 10, test 로트.",
+        image_height=3.8,
+    )
+    feats = {(r["key"], float(r["ratio"])): float(r["rel_mean"]) for r in summary.get("features", [])}
+    wide_figure_slide(
+        deck,
+        "결과 7: 확장 state 중 무엇이 효과가 있나 (REINFORCE)",
+        FIG / "fig_features.png",
+        [
+            [
+                Run("제품 정보가 이득의 대부분", bold=True),
+                Run(
+                    f": count+product가 비율 10에서 {pct(feats.get(('reinforce:count+product', 10.0), float('nan')))}, 전부 쓰면 {pct(feats.get(('reinforce:all', 10.0), float('nan')))}"
+                ),
+            ],
+            f"패턴·die 불량률만 더하면 기준 DP와 거의 같다 (비율 10: {pct(feats.get(('reinforce:count+pattern', 10.0), float('nan')))}, {pct(feats.get(('reinforce:count+failrate', 10.0), float('nan')))}). Edge-Ring은 강한 신호지만 불량을 이미 찾은 뒤라 DP도 어차피 계속 검사한다",
+        ],
+        "같은 알고리즘에 state 구성만 바꿨다. 0보다 왼쪽이 기준 DP보다 싸다.",
+        image_height=3.8,
+    )
+
+    def hp_text(key: str) -> str:
+        return f"{hp[key][0]:.2f}" if key in hp else "-"
+
+    wide_figure_slide(
+        deck,
+        "결과 8: 하이퍼파라미터와 웨이퍼 순서 (비용 비율 10)",
+        FIG / "fig_hparams.png",
+        [
+            f"Double Q의 α: 0.01 → {hp_text('double_q:alpha0.01')}, 0.05 → {hp_text('double_q:alpha0.05')}, 0.2 → {hp_text('double_q:alpha0.2')} (전수 검사로 붕괴). 분산 큰 보상에는 작은 α",
+            f"γ < 1은 해롭다: Q-learning γ 1 → {hp_text('qlearning:gamma1')}, 0.95 → {hp_text('qlearning:gamma0.95')}, 0.8 → {hp_text('qlearning:gamma0.8')}. 끝에 나는 escape 비용을 깎아 보기 때문",
+            f"웨이퍼 순서: 무작위 {order.get('qlearning:random-last0', [float('nan')])[0]:.2f} vs waferIndex {order.get('qlearning:index-last0', [float('nan')])[0]:.2f}, 직전 결과를 state에 넣으면 {order.get('qlearning:random-last1', [float('nan')])[0]:.2f}. 교환 가능성과 일치",
+        ],
+        "seed 5개 평균과 95% 신뢰구간이다. DQN 학습률·Double/vanilla 차이와 엔트로피 계수 차이는 신뢰구간 안이다.",
+        image_height=3.4,
+    )
+    vs = {(r["key"], float(r["ratio"])): (float(r["rel_mean"]), float(r["rel_ci"])) for r in summary.get("failrate_vs_dp_product", [])}
+    vs_main = {(r["key"], float(r["ratio"])): (float(r["rel_mean"]), float(r["rel_ci"])) for r in summary.get("main_vs_dp_product", [])}
+
+    def pm(table: dict[tuple[str, float], tuple[float, float]], key: str, ratio: float) -> str:
+        return f"{table[(key, ratio)][0]:+.1f} ± {table[(key, ratio)][1]:.1f}%" if (key, ratio) in table else "-"
+
+    wide_figure_slide(
+        deck,
+        "결과 9: 불량 기준을 die 불량률로 바꾸면 RL이 더 크게 이긴다",
+        FIG / "fig_relative_failrate_compact.png",
+        [
+            [
+                Run("REINFORCE vs 제품 위험군 DP (짝 비교)", bold=True),
+                Run(f": 비율 10 {pm(vs, 'reinforce', 10.0)}, 20 {pm(vs, 'reinforce', 20.0)}, 50 {pm(vs, 'reinforce', 50.0)}"),
+            ],
+            f"라벨 기준에서는 차이가 없었다 (REINFORCE 비율 20 {pm(vs_main, 'reinforce', 20.0)}, DQN 비율 2 {pm(vs_main, 'dqn', 2.0)})",
+            "검사한 웨이퍼의 die 불량률(연속값)이 로트 위험을 직접 알려 주는데, (t, d)나 제품 위험군 DP는 이 정보를 못 쓴다",
+        ],
+        "die 불량률 > 0.2 기준, 25장 로트 21,762개(라벨 없는 로트 포함). 확장 state에서 패턴은 빼고 불량률·제품만 쓴다. DQN과 A2C는 seed에 따라 흔들려 제품 위험군 DP와 유의한 차이가 없다.",
+        image_height=3.9,
+    )
+
+
+def discussion_slides(deck: Deck) -> None:
+    text_slide(
+        deck,
+        "토의: RL이 이기는 구간과 못 이기는 구간",
+        [
+            (
+                "이기는 구간",
+                [
+                    "비용 비율 2~20: 어디서 멈출지가 성능을 가르는 구간",
+                    "state에 (t, d)보다 많은 정보가 있을 때. 라벨 기준은 제품 정보, die 불량률 기준은 불량률 신호가 핵심",
+                    "모델을 손으로 만들기 어려운 정보(연속 불량률)일수록 RL의 이득이 크다",
+                ],
+            ),
+            (
+                "못 이기는 구간",
+                [
+                    "비용 비율 50: 고립 불량을 못 잡아 전수 검사가 최적. RL은 기껏해야 같고 DQN은 가끔 더 나쁘다",
+                    "같은 state의 DP 대비 표 형식 RL: 같은 정보라 이길 수 없다. α를 줄여도 비율 20에서는 MC·SARSA·Double Q가 전수 검사로 무너지고, 낙관적인 Q-learning만 버틴다",
+                    "제품 정보만 쓰면 되는 라벨 기준에서는 간단한 제품 위험군 DP와 비슷하다",
+                ],
+            ),
+            (
+                "왜 그런가",
+                [
+                    "로트 안 불량은 강하게 몰려 있어(ICC 0.41) 몇 장으로 로트를 짐작할 수 있다",
+                    "하지만 escape 비용은 드물고 크다. 이런 보상의 분산이 표 형식 RL의 과검사·붕괴, PG의 조기 수렴(비율 2에서 '전부 통과')을 부른다",
+                    "고전 방법(SPRT, 튜닝 규칙)은 비율마다 튜닝하면 DP와 1~2% 차이로 강하다",
+                ],
+            ),
+        ],
+        "",
+    )
+    text_slide(
+        deck,
+        "한계와 개선 방향",
+        [
+            (
+                "가정의 한계",
+                [
+                    "웨이퍼맵은 최종 전기 테스트 결과다. 실제 중간 검사는 결함 종류·검출률·비용이 다르다",
+                    "검사·놓침 비용을 상수로 뒀다. 실제로는 대기 시간, 장비 가동률, 재작업 비용도 있다",
+                    "HOLD가 INSPECT 반복과 비용이 같아 사실상 쓸모가 없다. 일괄 검사 할인을 넣으면 달라진다",
+                ],
+            ),
+            (
+                "실험의 한계",
+                [
+                    "test가 seed당 883로트라 로트 하나의 비용 변동이 커서 신뢰구간이 넓다",
+                    "로트의 시간 순서가 없어 연속 로트 간 상관(같은 장비의 드리프트)은 못 썼다",
+                    "제품을 die 수로만 구분했고, 제품 사전 불량률은 train 로트로 추정했다",
+                ],
+            ),
+            (
+                "개선",
+                [
+                    "웨이퍼맵 CNN 특징을 state에 넣기",
+                    "하루 검사 장수 예산 같은 제약을 넣은 constrained RL",
+                    "로트 간 상관을 쓰는 연속 의사결정, 분포 이동(새 제품)에 대한 평가",
+                ],
+            ),
+        ],
+        "",
+    )
+
+
+def conclusion_slide(deck: Deck, summary: dict[str, Any]) -> None:
+    main = cost_lookup(FIG / "table_main.csv")
+    fail = cost_lookup(FIG / "table_failrate.csv")
+    slide = deck.content("결론", "")
+    add_paragraphs(
+        slide,
+        [
+            [Run("WM-811K로 로트 단위 검사 샘플링 RL 환경을 만들었다", bold=True), Run(": 로트 안 불량 상관(ICC 0.41)이 강해 적응형 정책이 의미가 있다")],
+            [Run("적응형이 고정 샘플링을 이긴다", bold=True), Run(f": 1·13·25번 + 보류는 기준 DP보다 비율 5에서 {pct(main[('fixed_slots:1-13-25', 5.0)][2])} 비싸다")],
+            [
+                Run("모델이 맞으면 DP가 최적", bold=True),
+                Run(
+                    f": 같은 state의 표 형식 RL은 DP를 넘지 못했다. 분산 큰 escape 보상 때문에 과검사·전수 검사 붕괴가 일어나고, α 0.01·50만 에피소드면 비율 2~10에서 DP와 1~2% 차이(MC 비율 10 {pct(main[('mc:a0.01-500k', 10.0)][2])})까지 다가간다"
+                ),
+            ],
+            [
+                Run("정보가 많으면 RL이 이긴다", bold=True),
+                Run(
+                    f": 신경망 RL은 (t, d)만 보는 DP보다 싸다(라벨 기준 DQN 비율 2 {pct(main[('dqn', 2.0)][2])}). 라벨 기준 이득은 제품 정보에서 와서 제품 위험군 DP와 같지만, die 불량률 기준에서는 REINFORCE가 제품 위험군 DP도 앞선다(비율 20 {pct(fail[('reinforce', 20.0)][2])} vs {pct(fail[('dp_product', 20.0)][2])})"
+                ),
+            ],
+            [Run("불량을 놓치는 비용이 아주 크면", bold=True), Run(" 고립 불량 때문에 전수 검사가 답이다")],
+        ],
+        MARGIN,
+        BODY_TOP,
+        CONTENT_W,
+        Inches(5.2),
+        size=17,
+        space_after=14,
+    )
+
+
+def build() -> Path:
+    eda = load_json(EDA / "summary.json")
+    summary = load_json(FIG / "summary.json") if (FIG / "summary.json").exists() else {}
+    sizes = {"label": (2649, 883, 883), "failrate": (13057, 4352, 4353)}
+    deck = Deck(footer="CSEG516 강화학습 텀프로젝트 · 20201612 이동주")
+    title_slide(deck)
+    background_slides(deck, eda)
+    correlation_slides(deck, eda)
+    design_slides(deck, sizes)
+    hyper_slide(deck)
+    setup_slide(deck)
+    results_slides(deck, summary)
+    discussion_slides(deck)
+    conclusion_slide(deck, summary)
+    related_slide(deck)
+    deck.save(OUT)
+    return OUT
+
+
+if __name__ == "__main__":
+    print(build())

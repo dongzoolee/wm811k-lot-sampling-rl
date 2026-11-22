@@ -11,6 +11,7 @@ import numpy.typing as npt
 import pandas as pd
 from matplotlib.colors import ListedColormap
 from matplotlib.patches import Patch
+from matplotlib.ticker import FuncFormatter
 
 from lotrl import plotstyle
 from lotrl.data import SETTINGS, SplitLots, load_split_lots
@@ -23,6 +24,22 @@ ROOT = Path(__file__).resolve().parents[1]
 RESULTS = ROOT / "results"
 FIGURES = RESULTS / "figures"
 REFERENCE = "dp_empirical"
+LIMIT = 45.0
+COMPACT_KEYS: list[str] = [
+    "fixed_slots:1-13-25",
+    "rule_tuned",
+    "sprt_tuned",
+    "dp_betabinom",
+    "dp_product",
+    "qlearning",
+    "double_q",
+    "mc:a0.01-500k",
+    "qlearning:a0.01-500k",
+    "double_q:a0.01-500k",
+    "dqn",
+    "reinforce",
+    "a2c",
+]
 
 LABELS: dict[str, str] = {
     "release_all": "검사 안 함",
@@ -42,6 +59,10 @@ LABELS: dict[str, str] = {
     "sarsa": "SARSA",
     "qlearning": "Q-learning",
     "double_q": "Double Q-learning",
+    "mc:a0.01-500k": "MC control (α 0.01, 50만)",
+    "sarsa:a0.01-500k": "SARSA (α 0.01, 50만)",
+    "qlearning:a0.01-500k": "Q-learning (α 0.01, 50만)",
+    "double_q:a0.01-500k": "Double Q (α 0.01, 50만)",
     "dqn": "DQN (확장 state)",
     "reinforce": "REINFORCE (확장 state)",
     "a2c": "A2C (확장 state)",
@@ -64,6 +85,10 @@ GROUPS: dict[str, str] = {
     "sarsa": "표 형식 RL",
     "qlearning": "표 형식 RL",
     "double_q": "표 형식 RL",
+    "mc:a0.01-500k": "표 형식 RL",
+    "sarsa:a0.01-500k": "표 형식 RL",
+    "qlearning:a0.01-500k": "표 형식 RL",
+    "double_q:a0.01-500k": "표 형식 RL",
     "dqn": "신경망 RL",
     "reinforce": "신경망 RL",
     "a2c": "신경망 RL",
@@ -158,6 +183,24 @@ def write_main_table(df: pd.DataFrame, out: Path, title: str) -> pd.DataFrame:
     return table
 
 
+def write_vs_product(rel: pd.DataFrame, path: Path, title: str) -> None:
+    ratios = sorted(rel["ratio"].unique())
+    lines = [
+        f"### {title}: DP (제품 위험군) 대비 비용 %",
+        "",
+        "| 방법 | " + " | ".join(f"비율 {r:g}" for r in ratios) + " |",
+        "| --- | " + " | ".join("---" for _ in ratios) + " |",
+    ]
+    for key in ("dp_empirical", "dqn", "reinforce", "a2c"):
+        cells = []
+        for r in ratios:
+            row = rel[(rel["key"] == key) & (rel["ratio"] == r)]
+            cells.append("-" if row.empty else f"{float(row['rel_mean'].iloc[0]):+.1f} ± {float(row['rel_ci'].iloc[0]):.1f}")
+        lines.append(f"| {LABELS[key]} | " + " | ".join(cells) + " |")
+    lines += ["", "같은 seed의 DP (제품 위험군 4) 대비 test 비용 차이 %, 평균 ± 95% CI (seed 5개). 음수 = 더 쌈.", ""]
+    path.write_text("\n".join(lines))
+
+
 def plot_pareto(df: pd.DataFrame, frontier: pd.DataFrame, path: Path, title: str, keys: list[str]) -> None:
     fig, ax = plt.subplots(figsize=(9.5, 6.2))
     fam = frontier.groupby(["family", "param"])[["inspection_rate", "escape_rate"]].mean().reset_index()
@@ -203,10 +246,10 @@ def pareto_front(x: npt.NDArray[np.float64], y: npt.NDArray[np.float64]) -> npt.
     return np.asarray(keep)
 
 
-def plot_relative(df: pd.DataFrame, path: Path, title: str, keys: list[str]) -> None:
+def plot_relative(df: pd.DataFrame, path: Path, title: str, keys: list[str], row_height: float = 0.42) -> None:
     rel = relative_to_reference(df)
     ratios = sorted(df["ratio"].unique())
-    fig, axes = plt.subplots(1, len(ratios), figsize=(3.1 * len(ratios), 0.42 * len(keys) + 1.6), sharey=True)
+    fig, axes = plt.subplots(1, len(ratios), figsize=(3.1 * len(ratios), row_height * len(keys) + 1.6), sharey=True)
     for ax, r in zip(np.atleast_1d(axes), ratios, strict=True):
         sub = rel[rel["ratio"] == r].set_index("key")
         ys = np.arange(len(keys))[::-1]
@@ -222,10 +265,14 @@ def plot_relative(df: pd.DataFrame, path: Path, title: str, keys: list[str]) -> 
                 "표 형식 RL": plotstyle.SERIES[0],
                 "신경망 RL": plotstyle.SERIES[1],
             }[group]
+            if m > LIMIT:
+                ax.plot(LIMIT * 0.97, y, marker=">", color=color, markersize=6)
+                ax.text(LIMIT * 0.9, y + 0.28, f"+{m:.0f}%", ha="right", va="bottom", fontsize=7.5, color=plotstyle.INK_2)
+                continue
             ax.errorbar(m, y, xerr=h, fmt="o", color=color, markersize=5, capsize=2, linewidth=1.2)
         ax.axvline(0, color=plotstyle.INK_2, linewidth=0.8)
         ax.set_title(f"비용 비율 {r:g}")
-        ax.set_xlim(-45, 45)
+        ax.set_xlim(-LIMIT, LIMIT)
         ax.set_yticks(np.arange(len(keys))[::-1], [LABELS[k] for k in keys])
         ax.set_xlabel("DP (경험적 사전) 대비 비용 %")
     handles = [
@@ -233,7 +280,7 @@ def plot_relative(df: pd.DataFrame, path: Path, title: str, keys: list[str]) -> 
         for g, c in (("튜닝 규칙", plotstyle.SERIES[3]), ("모델 기반 DP", plotstyle.INK_2), ("표 형식 RL", plotstyle.SERIES[0]), ("신경망 RL", plotstyle.SERIES[1]))
     ]
     fig.legend(handles=handles, loc="lower center", ncol=4, bbox_to_anchor=(0.5, -0.04), fontsize=9)
-    fig.suptitle(title, fontsize=12, fontweight="bold")
+    fig.suptitle(title, fontsize=12, fontweight="bold", y=1.03)
     plotstyle.save(fig, path)
 
 
@@ -250,26 +297,30 @@ def curve_frame(df: pd.DataFrame, key: str, ratio: float) -> tuple[npt.NDArray[n
 def plot_learning_curves(df: pd.DataFrame, path: Path, ratio: float) -> None:
     ref = df[(df["key"] == REFERENCE) & (df["ratio"] == ratio)]["val_cost_per_lot"].mean()
     ctx = df[(df["key"] == "dp_product") & (df["ratio"] == ratio)]["val_cost_per_lot"].mean()
-    fig, axes = plt.subplots(1, 2, figsize=(12, 4.2), sharey=True)
-    for ax, keys, title in (
-        (axes[0], ["mc", "sarsa", "qlearning", "double_q"], "표 형식 RL (state = 검사 수, 불량 수)"),
-        (axes[1], ["dqn", "reinforce", "a2c"], "신경망 RL (확장 state)"),
-    ):
+    slow = [f"{m}:a0.01-500k" for m in ("mc", "sarsa", "qlearning", "double_q")]
+    panels = [
+        (["mc", "sarsa", "qlearning", "double_q"], "표 형식 RL (α 0.05, 15만 에피소드)"),
+        (slow, "표 형식 RL (α 0.01, 50만 에피소드)"),
+        (["dqn", "reinforce", "a2c"], "신경망 RL (확장 state)"),
+    ]
+    panels = [(keys, title) for keys, title in panels if any(not df[(df["key"] == k) & (df["ratio"] == ratio)].empty for k in keys)]
+    fig, axes = plt.subplots(1, len(panels), figsize=(5.6 * len(panels), 4.2), sharey=True, squeeze=False)
+    for ax, (keys, title) in zip(axes[0], panels, strict=True):
         for i, key in enumerate(keys):
             if df[(df["key"] == key) & (df["ratio"] == ratio)].empty:
                 continue
             x, m, h = curve_frame(df, key, ratio)
             color = plotstyle.SERIES[i]
-            ax.plot(x, m, color=color, label=LABELS[key].replace(" (확장 state)", ""))
+            ax.plot(x, m, color=color, label=LABELS[key].split(" (")[0])
             ax.fill_between(x, m - h, m + h, color=color, alpha=0.15, linewidth=0)
         ax.axhline(ref, color=plotstyle.INK_2, linestyle="--", linewidth=1.2, label="DP (경험적 사전)")
         ax.axhline(ctx, color=plotstyle.INK_2, linestyle=":", linewidth=1.2, label="DP (제품 위험군)")
         ax.set_title(title)
         ax.set_xlabel("학습 에피소드 (로트) 수")
-        ax.legend(fontsize=9)
-    axes[0].set_ylabel(f"val 로트당 평균 비용 (비율 {ratio:g})")
-    lo = min(ref, ctx) * 0.85
-    axes[0].set_ylim(lo, ref * 1.6)
+        ax.xaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v / 1000:.0f}k"))
+        ax.legend(fontsize=8.5)
+    axes[0, 0].set_ylabel(f"val 로트당 평균 비용 (비율 {ratio:g})")
+    axes[0, 0].set_ylim(min(ref, ctx) * 0.85, 25.5 if ratio >= 10 else ref * 1.6)
     plotstyle.save(fig, path)
 
 
@@ -384,12 +435,12 @@ def plot_variants(df: pd.DataFrame, path: Path, title: str, label_of: dict[str, 
                 continue
             m, h = mean_ci(vals)
             ax.errorbar(i, m, yerr=h, fmt="o", color=plotstyle.SERIES[0], capsize=3, markersize=6)
-            ax.text(i, m + h, f"{m:.2f}", ha="center", va="bottom", fontsize=8.5, color=plotstyle.INK_2)
+            ax.text(i + 0.12, m, f"{m:.2f}", ha="left", va="center", fontsize=8.5, color=plotstyle.INK_2)
         ax.set_xticks(range(len(keys)), [label_of.get(k, k) for k in keys], rotation=25, ha="right")
-        ax.set_title(panel_title)
-        ax.set_xlim(-0.6, len(keys) - 0.4)
+        ax.set_title(panel_title, pad=10)
+        ax.set_xlim(-0.6, len(keys) - 0.1)
     np.atleast_1d(axes)[0].set_ylabel("test 로트당 평균 비용")
-    fig.suptitle(title, fontsize=12, fontweight="bold")
+    fig.suptitle(title, fontsize=12, fontweight="bold", y=1.08)
     plotstyle.save(fig, path)
 
 
@@ -441,6 +492,10 @@ def main() -> None:
         "sarsa",
         "qlearning",
         "double_q",
+        "mc:a0.01-500k",
+        "sarsa:a0.01-500k",
+        "qlearning:a0.01-500k",
+        "double_q:a0.01-500k",
         "dqn",
         "reinforce",
         "a2c",
@@ -453,13 +508,22 @@ def main() -> None:
             continue
         table = write_main_table(df, out / f"table_{exp}.md", title)
         summary[exp] = table.to_dict(orient="records")
+        vs_product = relative_to_reference(df[df["key"].isin(["dp_product", "dqn", "reinforce", "a2c", "dp_empirical"])], "dp_product")
+        summary[f"{exp}_vs_dp_product"] = vs_product.to_dict(orient="records")
+        write_vs_product(vs_product, out / f"table_{exp}_vs_dp_product.md", title)
         summary[f"{exp}_metrics"] = {f"{key}@{ratio:g}": {m: mean_ci(g[f"test_{m}"].to_numpy()) for m in METRICS} for (key, ratio), g in df.groupby(["key", "ratio"])}
         frontier = load_frontier(exp)
         if not frontier.empty:
             plot_pareto(df, frontier, out / f"fig_pareto_{exp}.png", f"검사율 대 escape rate ({title}, test, seed 5개 평균)", focus)
         keys = [k for k in rel_keys if k in set(df["key"])]
         plot_relative(df, out / f"fig_relative_{exp}.png", f"DP (경험적 사전) 대비 비용 ({title}, 평균 ± 95% CI)", keys)
-        complete = {k for k in ("mc", "sarsa", "qlearning", "double_q", "dqn", "reinforce", "a2c") if not df[(df["key"] == k) & (df["ratio"] == 10.0)].empty}
+        compact = [k for k in COMPACT_KEYS if k in set(df["key"])]
+        plot_relative(df, out / f"fig_relative_{exp}_compact.png", f"DP (경험적 사전) 대비 비용 ({title})", compact, row_height=0.3)
+        complete = {
+            k
+            for k in ("mc", "sarsa", "qlearning", "double_q", "qlearning:a0.01-500k", "double_q:a0.01-500k", "dqn", "reinforce", "a2c")
+            if not df[(df["key"] == k) & (df["ratio"] == 10.0)].empty
+        }
         if complete:
             plot_learning_curves(df, out / f"fig_learning_{exp}.png", 10.0)
         if exp == "main":

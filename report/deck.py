@@ -1,10 +1,14 @@
 from __future__ import annotations
 
+import shutil
+import subprocess
+import tempfile
 from collections.abc import Sequence
 from dataclasses import dataclass, field
 from pathlib import Path
 
 from lxml import etree
+from matplotlib import font_manager
 from PIL import Image
 from pptx import Presentation
 from pptx.dml.color import RGBColor
@@ -134,12 +138,15 @@ def add_paragraphs(
     color: RGBColor = INK,
     bullet: bool = True,
     space_after: float = 9,
+    headers: Sequence[int] = (),
 ) -> None:
     frame = _frame(slide, left, top, width, height)
     for i, line in enumerate(lines):
         paragraph = frame.paragraphs[0] if i == 0 else frame.add_paragraph()
         paragraph.space_after = Pt(space_after)
-        if bullet:
+        if i in headers and i > 0:
+            paragraph.space_before = Pt(space_after * 1.5)
+        if bullet and i not in headers:
             ppr = paragraph._p.get_or_add_pPr()
             ppr.set("marL", str(Inches(0.25)))
             ppr.set("indent", str(-Inches(0.25)))
@@ -199,3 +206,21 @@ def add_table(
             color = ACCENT if i in highlight_rows or emphasized else INK
             _fill_paragraph(paragraph, value, size, i == 0 or emphasized, color)
             cell.fill.background()
+
+
+def export_pdf(pptx: Path) -> Path:
+    fonts = [Path(f) for f in font_manager.findSystemFonts() if Path(f).name.startswith(FONT)]
+    if not fonts:
+        raise FileNotFoundError(f"{FONT} font files not found; install {FONT} to export the PDF")
+    with tempfile.TemporaryDirectory() as tmp:
+        font_dir = Path(tmp) / "profile" / "user" / "fonts"
+        font_dir.mkdir(parents=True)
+        for font in fonts:
+            shutil.copy(font, font_dir / font.name)
+        subprocess.run(
+            ["soffice", f"-env:UserInstallation=file://{tmp}/profile", "--headless", "--convert-to", "pdf", "--outdir", str(pptx.parent), str(pptx)],
+            check=True,
+            capture_output=True,
+            timeout=600,
+        )
+    return pptx.with_suffix(".pdf")

@@ -34,6 +34,7 @@ SPRT_MAX: tuple[int, ...] = (2, 3, 5, 8, 12, 25)
 SPRT_THETA1: tuple[float, ...] = (0.25, 0.5)
 FRONTIER_RATIOS: tuple[float, ...] = tuple(float(x) for x in np.round(np.geomspace(1.0, 100.0, 25), 3))
 NO_PATTERN_GROUPS: tuple[FeatureGroup, ...] = ("count", "failrate", "product")
+SLOW_TABULAR = "a0.01-500k"
 
 
 TABULAR: dict[str, Algorithm] = {"mc": "mc", "sarsa": "sarsa", "qlearning": "qlearning", "double_q": "double_q"}
@@ -254,6 +255,7 @@ def jobs_main(setting: str, exp: str, deep_groups: tuple[FeatureGroup, ...] = AL
             jobs.append(Job(exp, setting, method, ratio, seed, variant, params))
         for method in ("mc", "sarsa", "qlearning", "double_q"):
             jobs.append(Job(exp, setting, method, ratio, seed))
+            jobs.append(Job(exp, setting, method, ratio, seed, SLOW_TABULAR, {"alpha": 0.01, "episodes": 500_000, "eval_every": 20_000}))
         for method in ("dqn", "reinforce", "a2c"):
             jobs.append(Job(exp, setting, method, ratio, seed, params={"groups": list(deep_groups)}))
     for seed in SEEDS:

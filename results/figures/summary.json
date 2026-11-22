@@ -1,0 +1,8094 @@
+{
+  "main": [
+    {
+      "method": "검사 안 함",
+      "key": "release_all",
+      "ratio": 2.0,
+      "cost_mean": 5.64167610419026,
+      "cost_ci95": 0.3259894386967289,
+      "vs_dp_empirical_pct": 12.438799721321354
+    },
+    {
+      "method": "검사 안 함",
+      "key": "release_all",
+      "ratio": 5.0,
+      "cost_mean": 14.10419026047565,
+      "cost_ci95": 0.8149735967418225,
+      "vs_dp_empirical_pct": 63.41953493816466
+    },
+    {
+      "method": "검사 안 함",
+      "key": "release_all",
+      "ratio": 10.0,
+      "cost_mean": 28.2083805209513,
+      "cost_ci95": 1.629947193483645,
+      "vs_dp_empirical_pct": 95.81536997354453
+    },
+    {
+      "method": "검사 안 함",
+      "key": "release_all",
+      "ratio": 20.0,
+      "cost_mean": 56.4167610419026,
+      "cost_ci95": 3.25989438696729,
+      "vs_dp_empirical_pct": 154.62274492007654
+    },
+    {
+      "method": "검사 안 함",
+      "key": "release_all",
+      "ratio": 50.0,
+      "cost_mean": 141.0419026047565,
+      "cost_ci95": 8.14973596741823,
+      "vs_dp_empirical_pct": 464.167610419026
+    },
+    {
+      "method": "전수 검사",
+      "key": "full_inspection",
+      "ratio": 2.0,
+      "cost_mean": 25.0,
+      "cost_ci95": 0.0,
+      "vs_dp_empirical_pct": 398.417579597988
+    },
+    {
+      "method": "전수 검사",
+      "key": "full_inspection",
+      "ratio": 5.0,
+      "cost_mean": 25.0,
+      "cost_ci95": 0.0,
+      "vs_dp_empirical_pct": 189.4727330755866
+    },
+    {
+      "method": "전수 검사",
+      "key": "full_inspection",
+      "ratio": 10.0,
+      "cost_mean": 25.0,
+      "cost_ci95": 0.0,
+      "vs_dp_empirical_pct": 73.35424605307011
+    },
+    {
+      "method": "전수 검사",
+      "key": "full_inspection",
+      "ratio": 20.0,
+      "cost_mean": 25.0,
+      "cost_ci95": 0.0,
+      "vs_dp_empirical_pct": 12.733969072782916
+    },
+    {
+      "method": "전수 검사",
+      "key": "full_inspection",
+      "ratio": 50.0,
+      "cost_mean": 25.0,
+      "cost_ci95": 0.0,
+      "vs_dp_empirical_pct": 0.0
+    },
+    {
+      "method": "고정 3장 (반응 없음)",
+      "key": "monitor:k3",
+      "ratio": 2.0,
+      "cost_mean": 7.963193657984145,
+      "cost_ci95": 0.2906419991243031,
+      "vs_dp_empirical_pct": 58.72589200813142
+    },
+    {
+      "method": "고정 3장 (반응 없음)",
+      "key": "monitor:k3",
+      "ratio": 5.0,
+      "cost_mean": 15.407984144960363,
+      "cost_ci95": 0.7266049978107574,
+      "vs_dp_empirical_pct": 78.50309060855069
+    },
+    {
+      "method": "고정 3장 (반응 없음)",
+      "key": "monitor:k3",
+      "ratio": 10.0,
+      "cost_mean": 27.815968289920725,
+      "cost_ci95": 1.4532099956215148,
+      "vs_dp_empirical_pct": 93.06811138344156
+    },
+    {
+      "method": "고정 3장 (반응 없음)",
+      "key": "monitor:k3",
+      "ratio": 20.0,
+      "cost_mean": 52.63193657984145,
+      "cost_ci95": 2.9064199912430295,
+      "vs_dp_empirical_pct": 137.53375378139367
+    },
+    {
+      "method": "고정 3장 (반응 없음)",
+      "key": "monitor:k3",
+      "ratio": 50.0,
+      "cost_mean": 127.07984144960362,
+      "cost_ci95": 7.266049978107565,
+      "vs_dp_empirical_pct": 408.3193657984145
+    },
+    {
+      "method": "무작위 1장 + 보류",
+      "key": "random_k:k1",
+      "ratio": 2.0,
+      "cost_mean": 5.932389580973952,
+      "cost_ci95": 0.024721528801254777,
+      "vs_dp_empirical_pct": 18.27219659423253
+    },
+    {
+      "method": "무작위 1장 + 보류",
+      "key": "random_k:k1",
+      "ratio": 5.0,
+      "cost_mean": 9.166308040770101,
+      "cost_ci95": 0.23474557067188936,
+      "vs_dp_empirical_pct": 6.096513745282275
+    },
+    {
+      "method": "무작위 1장 + 보류",
+      "key": "random_k:k1",
+      "ratio": 10.0,
+      "cost_mean": 14.556172140430352,
+      "cost_ci95": 0.6122744615200361,
+      "vs_dp_empirical_pct": 0.848343760214545
+    },
+    {
+      "method": "무작위 1장 + 보류",
+      "key": "random_k:k1",
+      "ratio": 20.0,
+      "cost_mean": 25.33590033975085,
+      "cost_ci95": 1.3685737198132508,
+      "vs_dp_empirical_pct": 14.143660634428494
+    },
+    {
+      "method": "무작위 1장 + 보류",
+      "key": "random_k:k1",
+      "ratio": 50.0,
+      "cost_mean": 57.67508493771235,
+      "cost_ci95": 3.6381115441616587,
+      "vs_dp_empirical_pct": 130.7003397508494
+    },
+    {
+      "method": "무작위 3장 + 보류",
+      "key": "random_k:k3",
+      "ratio": 2.0,
+      "cost_mean": 8.949150622876557,
+      "cost_ci95": 0.10914659642242876,
+      "vs_dp_empirical_pct": 78.41921689163027
+    },
+    {
+      "method": "무작위 3장 + 보류",
+      "key": "random_k:k3",
+      "ratio": 5.0,
+      "cost_mean": 11.345753114382784,
+      "cost_ci95": 0.25952127082515875,
+      "vs_dp_empirical_pct": 31.32767353375122
+    },
+    {
+      "method": "무작위 3장 + 보류",
+      "key": "random_k:k3",
+      "ratio": 10.0,
+      "cost_mean": 15.3400906002265,
+      "cost_ci95": 0.5123632217056708,
+      "vs_dp_empirical_pct": 6.293703948441714
+    },
+    {
+      "method": "무작위 3장 + 보류",
+      "key": "random_k:k3",
+      "ratio": 20.0,
+      "cost_mean": 23.328765571913927,
+      "cost_ci95": 1.018932834278066,
+      "vs_dp_empirical_pct": 5.131224724820345
+    },
+    {
+      "method": "무작위 3장 + 보류",
+      "key": "random_k:k3",
+      "ratio": 50.0,
+      "cost_mean": 47.294790486976225,
+      "cost_ci95": 2.5393653092026587,
+      "vs_dp_empirical_pct": 89.17916194790486
+    },
+    {
+      "method": "무작위 5장 + 보류",
+      "key": "random_k:k5",
+      "ratio": 2.0,
+      "cost_mean": 11.612344280860702,
+      "cost_ci95": 0.15345547951022268,
+      "vs_dp_empirical_pct": 131.51354585151458
+    },
+    {
+      "method": "무작위 5장 + 보류",
+      "key": "random_k:k5",
+      "ratio": 5.0,
+      "cost_mean": 13.421007927519819,
+      "cost_ci95": 0.24755561716016838,
+      "vs_dp_empirical_pct": 55.360105502281705
+    },
+    {
+      "method": "무작위 5장 + 보류",
+      "key": "random_k:k5",
+      "ratio": 10.0,
+      "cost_mean": 16.435447338618346,
+      "cost_ci95": 0.4192041340896585,
+      "vs_dp_empirical_pct": 13.905768394822863
+    },
+    {
+      "method": "무작위 5장 + 보류",
+      "key": "random_k:k5",
+      "ratio": 20.0,
+      "cost_mean": 22.464326160815403,
+      "cost_ci95": 0.7732819433448188,
+      "vs_dp_empirical_pct": 1.2417763641934854
+    },
+    {
+      "method": "무작위 5장 + 보류",
+      "key": "random_k:k5",
+      "ratio": 50.0,
+      "cost_mean": 40.55096262740657,
+      "cost_ci95": 1.846984905519333,
+      "vs_dp_empirical_pct": 62.20385050962627
+    },
+    {
+      "method": "1·13·25번 + 보류",
+      "key": "fixed_slots:1-13-25",
+      "ratio": 2.0,
+      "cost_mean": 9.211551528878823,
+      "cost_ci95": 0.22719925232830573,
+      "vs_dp_empirical_pct": 83.61592809221344
+    },
+    {
+      "method": "1·13·25번 + 보류",
+      "key": "fixed_slots:1-13-25",
+      "ratio": 5.0,
+      "cost_mean": 11.48788221970555,
+      "cost_ci95": 0.18474763081448517,
+      "vs_dp_empirical_pct": 32.99438563313446
+    },
+    {
+      "method": "1·13·25번 + 보류",
+      "key": "fixed_slots:1-13-25",
+      "ratio": 10.0,
+      "cost_mean": 15.281766704416762,
+      "cost_ci95": 0.5687003945262624,
+      "vs_dp_empirical_pct": 5.902167274719163
+    },
+    {
+      "method": "1·13·25번 + 보류",
+      "key": "fixed_slots:1-13-25",
+      "ratio": 20.0,
+      "cost_mean": 22.869535673839188,
+      "cost_ci95": 1.447800942109723,
+      "vs_dp_empirical_pct": 3.041905851875497
+    },
+    {
+      "method": "1·13·25번 + 보류",
+      "key": "fixed_slots:1-13-25",
+      "ratio": 50.0,
+      "cost_mean": 45.63284258210646,
+      "cost_ci95": 4.11913753877239,
+      "vs_dp_empirical_pct": 82.53137032842582
+    },
+    {
+      "method": "규칙 (m장, r개) 튜닝",
+      "key": "rule_tuned",
+      "ratio": 2.0,
+      "cost_mean": 5.64167610419026,
+      "cost_ci95": 0.3259894386967289,
+      "vs_dp_empirical_pct": 12.438799721321354
+    },
+    {
+      "method": "규칙 (m장, r개) 튜닝",
+      "key": "rule_tuned",
+      "ratio": 5.0,
+      "cost_mean": 9.166308040770101,
+      "cost_ci95": 0.23474557067188936,
+      "vs_dp_empirical_pct": 6.096513745282275
+    },
+    {
+      "method": "규칙 (m장, r개) 튜닝",
+      "key": "rule_tuned",
+      "ratio": 10.0,
+      "cost_mean": 14.556172140430352,
+      "cost_ci95": 0.6122744615200361,
+      "vs_dp_empirical_pct": 0.848343760214545
+    },
+    {
+      "method": "규칙 (m장, r개) 튜닝",
+      "key": "rule_tuned",
+      "ratio": 20.0,
+      "cost_mean": 22.398074745186864,
+      "cost_ci95": 0.7230879959086496,
+      "vs_dp_empirical_pct": 0.9491102101768712
+    },
+    {
+      "method": "규칙 (m장, r개) 튜닝",
+      "key": "rule_tuned",
+      "ratio": 50.0,
+      "cost_mean": 25.04286523216308,
+      "cost_ci95": 0.1190129640223524,
+      "vs_dp_empirical_pct": 0.17146092865232276
+    },
+    {
+      "method": "SPRT 튜닝",
+      "key": "sprt_tuned",
+      "ratio": 2.0,
+      "cost_mean": 5.073386183465459,
+      "cost_ci95": 0.07031792416973105,
+      "vs_dp_empirical_pct": 1.1369140939578237
+    },
+    {
+      "method": "SPRT 튜닝",
+      "key": "sprt_tuned",
+      "ratio": 5.0,
+      "cost_mean": 8.674462061155152,
+      "cost_ci95": 0.24692246752207186,
+      "vs_dp_empirical_pct": 0.399008740399478
+    },
+    {
+      "method": "SPRT 튜닝",
+      "key": "sprt_tuned",
+      "ratio": 10.0,
+      "cost_mean": 14.557587768969421,
+      "cost_ci95": 0.5820220003803414,
+      "vs_dp_empirical_pct": 0.8606197756032617
+    },
+    {
+      "method": "SPRT 튜닝",
+      "key": "sprt_tuned",
+      "ratio": 20.0,
+      "cost_mean": 22.508267270668178,
+      "cost_ci95": 0.6297333513775372,
+      "vs_dp_empirical_pct": 1.4517038708888674
+    },
+    {
+      "method": "SPRT 튜닝",
+      "key": "sprt_tuned",
+      "ratio": 50.0,
+      "cost_mean": 25.33748584371461,
+      "cost_ci95": 0.163844285739973,
+      "vs_dp_empirical_pct": 1.3499433748584355
+    },
+    {
+      "method": "DP (독립 이항)",
+      "key": "dp_binomial",
+      "ratio": 2.0,
+      "cost_mean": 5.64167610419026,
+      "cost_ci95": 0.3259894386967289,
+      "vs_dp_empirical_pct": 12.438799721321354
+    },
+    {
+      "method": "DP (독립 이항)",
+      "key": "dp_binomial",
+      "ratio": 5.0,
+      "cost_mean": 14.10419026047565,
+      "cost_ci95": 0.8149735967418225,
+      "vs_dp_empirical_pct": 63.41953493816466
+    },
+    {
+      "method": "DP (독립 이항)",
+      "key": "dp_binomial",
+      "ratio": 10.0,
+      "cost_mean": 25.0,
+      "cost_ci95": 0.0,
+      "vs_dp_empirical_pct": 73.35424605307011
+    },
+    {
+      "method": "DP (독립 이항)",
+      "key": "dp_binomial",
+      "ratio": 20.0,
+      "cost_mean": 25.0,
+      "cost_ci95": 0.0,
+      "vs_dp_empirical_pct": 12.733969072782916
+    },
+    {
+      "method": "DP (독립 이항)",
+      "key": "dp_binomial",
+      "ratio": 50.0,
+      "cost_mean": 25.0,
+      "cost_ci95": 0.0,
+      "vs_dp_empirical_pct": 0.0
+    },
+    {
+      "method": "DP (베타-이항)",
+      "key": "dp_betabinom",
+      "ratio": 2.0,
+      "cost_mean": 5.369309173272933,
+      "cost_ci95": 0.6023797361941081,
+      "vs_dp_empirical_pct": 6.972034150118924
+    },
+    {
+      "method": "DP (베타-이항)",
+      "key": "dp_betabinom",
+      "ratio": 5.0,
+      "cost_mean": 10.287825594563987,
+      "cost_ci95": 0.22001936178185066,
+      "vs_dp_empirical_pct": 19.08509242398779
+    },
+    {
+      "method": "DP (베타-이항)",
+      "key": "dp_betabinom",
+      "ratio": 10.0,
+      "cost_mean": 16.005209513023782,
+      "cost_ci95": 0.45534426738178485,
+      "vs_dp_empirical_pct": 10.914872740046903
+    },
+    {
+      "method": "DP (베타-이항)",
+      "key": "dp_betabinom",
+      "ratio": 20.0,
+      "cost_mean": 22.24541336353341,
+      "cost_ci95": 0.6833300707334548,
+      "vs_dp_empirical_pct": 0.2573708339618852
+    },
+    {
+      "method": "DP (베타-이항)",
+      "key": "dp_betabinom",
+      "ratio": 50.0,
+      "cost_mean": 27.595300113250282,
+      "cost_ci95": 0.7972266534365698,
+      "vs_dp_empirical_pct": 10.381200453001131
+    },
+    {
+      "method": "DP (경험적 사전)",
+      "key": "dp_empirical",
+      "ratio": 2.0,
+      "cost_mean": 5.016364665911665,
+      "cost_ci95": 0.06873638361397741,
+      "vs_dp_empirical_pct": 0.0
+    },
+    {
+      "method": "DP (경험적 사전)",
+      "key": "dp_empirical",
+      "ratio": 5.0,
+      "cost_mean": 8.640033975084938,
+      "cost_ci95": 0.246501461354234,
+      "vs_dp_empirical_pct": 0.0
+    },
+    {
+      "method": "DP (경험적 사전)",
+      "key": "dp_empirical",
+      "ratio": 10.0,
+      "cost_mean": 14.434937712344283,
+      "cost_ci95": 0.6089168178423991,
+      "vs_dp_empirical_pct": 0.0
+    },
+    {
+      "method": "DP (경험적 사전)",
+      "key": "dp_empirical",
+      "ratio": 20.0,
+      "cost_mean": 22.19065685164213,
+      "cost_ci95": 0.79167145332717,
+      "vs_dp_empirical_pct": 0.0
+    },
+    {
+      "method": "DP (경험적 사전)",
+      "key": "dp_empirical",
+      "ratio": 50.0,
+      "cost_mean": 25.0,
+      "cost_ci95": 0.0,
+      "vs_dp_empirical_pct": 0.0
+    },
+    {
+      "method": "DP (제품 위험군 4)",
+      "key": "dp_product",
+      "ratio": 2.0,
+      "cost_mean": 4.31964892412231,
+      "cost_ci95": 0.08167549751641832,
+      "vs_dp_empirical_pct": -13.891539687141336
+    },
+    {
+      "method": "DP (제품 위험군 4)",
+      "key": "dp_product",
+      "ratio": 5.0,
+      "cost_mean": 8.170781426953567,
+      "cost_ci95": 0.33331748407619505,
+      "vs_dp_empirical_pct": -5.446006603138345
+    },
+    {
+      "method": "DP (제품 위험군 4)",
+      "key": "dp_product",
+      "ratio": 10.0,
+      "cost_mean": 13.708323895809738,
+      "cost_ci95": 0.5526733297616669,
+      "vs_dp_empirical_pct": -5.024428919672646
+    },
+    {
+      "method": "DP (제품 위험군 4)",
+      "key": "dp_product",
+      "ratio": 20.0,
+      "cost_mean": 20.198074745186865,
+      "cost_ci95": 0.5974025685000608,
+      "vs_dp_empirical_pct": -8.966976430517812
+    },
+    {
+      "method": "DP (제품 위험군 4)",
+      "key": "dp_product",
+      "ratio": 50.0,
+      "cost_mean": 25.09524348810872,
+      "cost_ci95": 0.6152575966421633,
+      "vs_dp_empirical_pct": 0.3809739524348843
+    },
+    {
+      "method": "MC control",
+      "key": "mc",
+      "ratio": 2.0,
+      "cost_mean": 5.217610419026047,
+      "cost_ci95": 0.2901735238050732,
+      "vs_dp_empirical_pct": 4.023410801411215
+    },
+    {
+      "method": "MC control",
+      "key": "mc",
+      "ratio": 5.0,
+      "cost_mean": 9.821121177802944,
+      "cost_ci95": 0.7313225117785472,
+      "vs_dp_empirical_pct": 13.729025466094438
+    },
+    {
+      "method": "MC control",
+      "key": "mc",
+      "ratio": 10.0,
+      "cost_mean": 19.096319365798415,
+      "cost_ci95": 6.752207337011006,
+      "vs_dp_empirical_pct": 31.706751812291333
+    },
+    {
+      "method": "MC control",
+      "key": "mc",
+      "ratio": 20.0,
+      "cost_mean": 25.0,
+      "cost_ci95": 0.0,
+      "vs_dp_empirical_pct": 12.733969072782916
+    },
+    {
+      "method": "MC control",
+      "key": "mc",
+      "ratio": 50.0,
+      "cost_mean": 25.0,
+      "cost_ci95": 0.0,
+      "vs_dp_empirical_pct": 0.0
+    },
+    {
+      "method": "SARSA",
+      "key": "sarsa",
+      "ratio": 2.0,
+      "cost_mean": 5.139411098527747,
+      "cost_ci95": 0.06509203819025278,
+      "vs_dp_empirical_pct": 2.4587136687793887
+    },
+    {
+      "method": "SARSA",
+      "key": "sarsa",
+      "ratio": 5.0,
+      "cost_mean": 9.397848244620612,
+      "cost_ci95": 0.5258436546617722,
+      "vs_dp_empirical_pct": 8.845091912371563
+    },
+    {
+      "method": "SARSA",
+      "key": "sarsa",
+      "ratio": 10.0,
+      "cost_mean": 15.264439411098527,
+      "cost_ci95": 0.9875398518643465,
+      "vs_dp_empirical_pct": 5.728623147811129
+    },
+    {
+      "method": "SARSA",
+      "key": "sarsa",
+      "ratio": 20.0,
+      "cost_mean": 25.0,
+      "cost_ci95": 0.0,
+      "vs_dp_empirical_pct": 12.733969072782916
+    },
+    {
+      "method": "SARSA",
+      "key": "sarsa",
+      "ratio": 50.0,
+      "cost_mean": 25.0,
+      "cost_ci95": 0.0,
+      "vs_dp_empirical_pct": 0.0
+    },
+    {
+      "method": "Q-learning",
+      "key": "qlearning",
+      "ratio": 2.0,
+      "cost_mean": 5.26092865232163,
+      "cost_ci95": 0.4393091138940743,
+      "vs_dp_empirical_pct": 4.88461071662035
+    },
+    {
+      "method": "Q-learning",
+      "key": "qlearning",
+      "ratio": 5.0,
+      "cost_mean": 10.03748584371461,
+      "cost_ci95": 1.812210431592931,
+      "vs_dp_empirical_pct": 16.21074081177718
+    },
+    {
+      "method": "Q-learning",
+      "key": "qlearning",
+      "ratio": 10.0,
+      "cost_mean": 15.843318233295582,
+      "cost_ci95": 1.4878392168120922,
+      "vs_dp_empirical_pct": 9.736910646350477
+    },
+    {
+      "method": "Q-learning",
+      "key": "qlearning",
+      "ratio": 20.0,
+      "cost_mean": 23.561551528878823,
+      "cost_ci95": 1.3180701540933628,
+      "vs_dp_empirical_pct": 6.204997889521584
+    },
+    {
+      "method": "Q-learning",
+      "key": "qlearning",
+      "ratio": 50.0,
+      "cost_mean": 25.317157417893547,
+      "cost_ci95": 0.3153318179529651,
+      "vs_dp_empirical_pct": 1.2686296715741774
+    },
+    {
+      "method": "Double Q-learning",
+      "key": "double_q",
+      "ratio": 2.0,
+      "cost_mean": 5.086806342015856,
+      "cost_ci95": 0.12249700431579212,
+      "vs_dp_empirical_pct": 1.4034653659083807
+    },
+    {
+      "method": "Double Q-learning",
+      "key": "double_q",
+      "ratio": 5.0,
+      "cost_mean": 8.982446206115515,
+      "cost_ci95": 0.5378155516033521,
+      "vs_dp_empirical_pct": 3.9617284438099576
+    },
+    {
+      "method": "Double Q-learning",
+      "key": "double_q",
+      "ratio": 10.0,
+      "cost_mean": 18.772763306908267,
+      "cost_ci95": 7.064649326975149,
+      "vs_dp_empirical_pct": 30.399860035883517
+    },
+    {
+      "method": "Double Q-learning",
+      "key": "double_q",
+      "ratio": 20.0,
+      "cost_mean": 25.0,
+      "cost_ci95": 0.0,
+      "vs_dp_empirical_pct": 12.733969072782916
+    },
+    {
+      "method": "Double Q-learning",
+      "key": "double_q",
+      "ratio": 50.0,
+      "cost_mean": 25.00515288788222,
+      "cost_ci95": 0.014306710338221798,
+      "vs_dp_empirical_pct": 0.020611551528877392
+    },
+    {
+      "method": "MC control (α 0.01, 50만)",
+      "key": "mc:a0.01-500k",
+      "ratio": 2.0,
+      "cost_mean": 5.073386183465459,
+      "cost_ci95": 0.07031792416973105,
+      "vs_dp_empirical_pct": 1.1369140939578237
+    },
+    {
+      "method": "MC control (α 0.01, 50만)",
+      "key": "mc:a0.01-500k",
+      "ratio": 5.0,
+      "cost_mean": 8.679898074745186,
+      "cost_ci95": 0.23484386740269259,
+      "vs_dp_empirical_pct": 0.46364344497388466
+    },
+    {
+      "method": "MC control (α 0.01, 50만)",
+      "key": "mc:a0.01-500k",
+      "ratio": 10.0,
+      "cost_mean": 14.689920724801812,
+      "cost_ci95": 0.7522277119684365,
+      "vs_dp_empirical_pct": 1.7700459044792738
+    },
+    {
+      "method": "MC control (α 0.01, 50만)",
+      "key": "mc:a0.01-500k",
+      "ratio": 20.0,
+      "cost_mean": 25.0,
+      "cost_ci95": 0.0,
+      "vs_dp_empirical_pct": 12.733969072782916
+    },
+    {
+      "method": "MC control (α 0.01, 50만)",
+      "key": "mc:a0.01-500k",
+      "ratio": 50.0,
+      "cost_mean": 25.0,
+      "cost_ci95": 0.0,
+      "vs_dp_empirical_pct": 0.0
+    },
+    {
+      "method": "SARSA (α 0.01, 50만)",
+      "key": "sarsa:a0.01-500k",
+      "ratio": 2.0,
+      "cost_mean": 5.097734994337486,
+      "cost_ci95": 0.07821245240087807,
+      "vs_dp_empirical_pct": 1.6216489162294767
+    },
+    {
+      "method": "SARSA (α 0.01, 50만)",
+      "key": "sarsa:a0.01-500k",
+      "ratio": 5.0,
+      "cost_mean": 9.058210645526612,
+      "cost_ci95": 0.676622207281664,
+      "vs_dp_empirical_pct": 4.952371734923351
+    },
+    {
+      "method": "SARSA (α 0.01, 50만)",
+      "key": "sarsa:a0.01-500k",
+      "ratio": 10.0,
+      "cost_mean": 15.881936579841451,
+      "cost_ci95": 0.8219370680507014,
+      "vs_dp_empirical_pct": 10.218023348037795
+    },
+    {
+      "method": "SARSA (α 0.01, 50만)",
+      "key": "sarsa:a0.01-500k",
+      "ratio": 20.0,
+      "cost_mean": 25.0,
+      "cost_ci95": 0.0,
+      "vs_dp_empirical_pct": 12.733969072782916
+    },
+    {
+      "method": "SARSA (α 0.01, 50만)",
+      "key": "sarsa:a0.01-500k",
+      "ratio": 50.0,
+      "cost_mean": 25.0,
+      "cost_ci95": 0.0,
+      "vs_dp_empirical_pct": 0.0
+    },
+    {
+      "method": "Q-learning (α 0.01, 50만)",
+      "key": "qlearning:a0.01-500k",
+      "ratio": 2.0,
+      "cost_mean": 5.155605889014723,
+      "cost_ci95": 0.06005108086009472,
+      "vs_dp_empirical_pct": 2.785044613984438
+    },
+    {
+      "method": "Q-learning (α 0.01, 50만)",
+      "key": "qlearning:a0.01-500k",
+      "ratio": 5.0,
+      "cost_mean": 9.29184597961495,
+      "cost_ci95": 0.29905528941809234,
+      "vs_dp_empirical_pct": 7.594674886968806
+    },
+    {
+      "method": "Q-learning (α 0.01, 50만)",
+      "key": "qlearning:a0.01-500k",
+      "ratio": 10.0,
+      "cost_mean": 15.210079275198188,
+      "cost_ci95": 0.5042667516557591,
+      "vs_dp_empirical_pct": 5.517568461722449
+    },
+    {
+      "method": "Q-learning (α 0.01, 50만)",
+      "key": "qlearning:a0.01-500k",
+      "ratio": 20.0,
+      "cost_mean": 22.879331823329558,
+      "cost_ci95": 0.7924873075569978,
+      "vs_dp_empirical_pct": 3.14356612582478
+    },
+    {
+      "method": "Q-learning (α 0.01, 50만)",
+      "key": "qlearning:a0.01-500k",
+      "ratio": 50.0,
+      "cost_mean": 25.054983012457534,
+      "cost_ci95": 0.06293398252806501,
+      "vs_dp_empirical_pct": 0.21993204983012493
+    },
+    {
+      "method": "Double Q (α 0.01, 50만)",
+      "key": "double_q:a0.01-500k",
+      "ratio": 2.0,
+      "cost_mean": 5.100113250283125,
+      "cost_ci95": 0.06720830242546177,
+      "vs_dp_empirical_pct": 1.6708090203640011
+    },
+    {
+      "method": "Double Q (α 0.01, 50만)",
+      "key": "double_q:a0.01-500k",
+      "ratio": 5.0,
+      "cost_mean": 8.903454133635334,
+      "cost_ci95": 0.3431582227131824,
+      "vs_dp_empirical_pct": 3.1021944296884163
+    },
+    {
+      "method": "Double Q (α 0.01, 50만)",
+      "key": "double_q:a0.01-500k",
+      "ratio": 10.0,
+      "cost_mean": 14.609682899207248,
+      "cost_ci95": 0.6876985618248658,
+      "vs_dp_empirical_pct": 1.2075048560124735
+    },
+    {
+      "method": "Double Q (α 0.01, 50만)",
+      "key": "double_q:a0.01-500k",
+      "ratio": 20.0,
+      "cost_mean": 25.0,
+      "cost_ci95": 0.0,
+      "vs_dp_empirical_pct": 12.733969072782916
+    },
+    {
+      "method": "Double Q (α 0.01, 50만)",
+      "key": "double_q:a0.01-500k",
+      "ratio": 50.0,
+      "cost_mean": 25.043148357870894,
+      "cost_ci95": 0.07140238881676068,
+      "vs_dp_empirical_pct": 0.1725934314835742
+    },
+    {
+      "method": "DQN (확장 state)",
+      "key": "dqn",
+      "ratio": 2.0,
+      "cost_mean": 4.291109852774632,
+      "cost_ci95": 0.1635833593530951,
+      "vs_dp_empirical_pct": -14.465899476761237
+    },
+    {
+      "method": "DQN (확장 state)",
+      "key": "dqn",
+      "ratio": 5.0,
+      "cost_mean": 8.207587768969422,
+      "cost_ci95": 0.5513834746430989,
+      "vs_dp_empirical_pct": -5.016717541513491
+    },
+    {
+      "method": "DQN (확장 state)",
+      "key": "dqn",
+      "ratio": 10.0,
+      "cost_mean": 14.075651189127973,
+      "cost_ci95": 1.1914360431777713,
+      "vs_dp_empirical_pct": -2.484500405893073
+    },
+    {
+      "method": "DQN (확장 state)",
+      "key": "dqn",
+      "ratio": 20.0,
+      "cost_mean": 21.0464892412231,
+      "cost_ci95": 1.356975908177319,
+      "vs_dp_empirical_pct": -5.187242274398149
+    },
+    {
+      "method": "DQN (확장 state)",
+      "key": "dqn",
+      "ratio": 50.0,
+      "cost_mean": 27.05996602491506,
+      "cost_ci95": 3.495541410814153,
+      "vs_dp_empirical_pct": 8.239864099660245
+    },
+    {
+      "method": "REINFORCE (확장 state)",
+      "key": "reinforce",
+      "ratio": 2.0,
+      "cost_mean": 5.403454133635334,
+      "cost_ci95": 0.872745355741263,
+      "vs_dp_empirical_pct": 7.678942279447732
+    },
+    {
+      "method": "REINFORCE (확장 state)",
+      "key": "reinforce",
+      "ratio": 5.0,
+      "cost_mean": 8.397961494903736,
+      "cost_ci95": 0.4784240543930785,
+      "vs_dp_empirical_pct": -2.8118870647846954
+    },
+    {
+      "method": "REINFORCE (확장 state)",
+      "key": "reinforce",
+      "ratio": 10.0,
+      "cost_mean": 13.741053227633069,
+      "cost_ci95": 0.924607488905092,
+      "vs_dp_empirical_pct": -4.857185278399525
+    },
+    {
+      "method": "REINFORCE (확장 state)",
+      "key": "reinforce",
+      "ratio": 20.0,
+      "cost_mean": 20.563363533408832,
+      "cost_ci95": 0.45328726798193714,
+      "vs_dp_empirical_pct": -7.305630252565413
+    },
+    {
+      "method": "REINFORCE (확장 state)",
+      "key": "reinforce",
+      "ratio": 50.0,
+      "cost_mean": 25.0,
+      "cost_ci95": 0.0,
+      "vs_dp_empirical_pct": 0.0
+    },
+    {
+      "method": "A2C (확장 state)",
+      "key": "a2c",
+      "ratio": 2.0,
+      "cost_mean": 5.64167610419026,
+      "cost_ci95": 0.3259894386967289,
+      "vs_dp_empirical_pct": 12.438799721321354
+    },
+    {
+      "method": "A2C (확장 state)",
+      "key": "a2c",
+      "ratio": 5.0,
+      "cost_mean": 8.454643261608155,
+      "cost_ci95": 0.5026233542868223,
+      "vs_dp_empirical_pct": -2.1540478263197493
+    },
+    {
+      "method": "A2C (확장 state)",
+      "key": "a2c",
+      "ratio": 10.0,
+      "cost_mean": 13.857531143827861,
+      "cost_ci95": 0.4876035058571854,
+      "vs_dp_empirical_pct": -3.9230948289420886
+    },
+    {
+      "method": "A2C (확장 state)",
+      "key": "a2c",
+      "ratio": 20.0,
+      "cost_mean": 20.74269535673839,
+      "cost_ci95": 0.9452674344461359,
+      "vs_dp_empirical_pct": -6.525619898731629
+    },
+    {
+      "method": "A2C (확장 state)",
+      "key": "a2c",
+      "ratio": 50.0,
+      "cost_mean": 25.0,
+      "cost_ci95": 0.0,
+      "vs_dp_empirical_pct": 0.0
+    }
+  ],
+  "main_vs_dp_product": [
+    {
+      "key": "a2c",
+      "ratio": 2.0,
+      "rel_mean": 30.58330524651513,
+      "rel_ci": 6.299146356972787,
+      "n": 5
+    },
+    {
+      "key": "a2c",
+      "ratio": 5.0,
+      "rel_mean": 3.4871680586061444,
+      "rel_ci": 4.956408992417366,
+      "n": 5
+    },
+    {
+      "key": "a2c",
+      "ratio": 10.0,
+      "rel_mean": 1.1604822557589056,
+      "rel_ci": 4.922987166203564,
+      "n": 5
+    },
+    {
+      "key": "a2c",
+      "ratio": 20.0,
+      "rel_mean": 2.6816489133461285,
+      "rel_ci": 2.6080711808927473,
+      "n": 5
+    },
+    {
+      "key": "a2c",
+      "ratio": 50.0,
+      "rel_mean": -0.34875096036849573,
+      "rel_ci": 2.419711159677437,
+      "n": 5
+    },
+    {
+      "key": "dp_empirical",
+      "ratio": 2.0,
+      "rel_mean": 16.13566408973405,
+      "rel_ci": 0.8269711875665606,
+      "n": 5
+    },
+    {
+      "key": "dp_empirical",
+      "ratio": 5.0,
+      "rel_mean": 5.774803370454906,
+      "rel_ci": 1.7696226104863313,
+      "n": 5
+    },
+    {
+      "key": "dp_empirical",
+      "ratio": 10.0,
+      "rel_mean": 5.301398333399461,
+      "rel_ci": 1.5071142904271968,
+      "n": 5
+    },
+    {
+      "key": "dp_empirical",
+      "ratio": 20.0,
+      "rel_mean": 9.857574761455385,
+      "rel_ci": 1.246573129651482,
+      "n": 5
+    },
+    {
+      "key": "dp_empirical",
+      "ratio": 50.0,
+      "rel_mean": -0.34875096036849573,
+      "rel_ci": 2.419711159677437,
+      "n": 5
+    },
+    {
+      "key": "dp_product",
+      "ratio": 2.0,
+      "rel_mean": 0.0,
+      "rel_ci": 0.0,
+      "n": 5
+    },
+    {
+      "key": "dp_product",
+      "ratio": 5.0,
+      "rel_mean": 0.0,
+      "rel_ci": 0.0,
+      "n": 5
+    },
+    {
+      "key": "dp_product",
+      "ratio": 10.0,
+      "rel_mean": 0.0,
+      "rel_ci": 0.0,
+      "n": 5
+    },
+    {
+      "key": "dp_product",
+      "ratio": 20.0,
+      "rel_mean": 0.0,
+      "rel_ci": 0.0,
+      "n": 5
+    },
+    {
+      "key": "dp_product",
+      "ratio": 50.0,
+      "rel_mean": 0.0,
+      "rel_ci": 0.0,
+      "n": 5
+    },
+    {
+      "key": "dqn",
+      "ratio": 2.0,
+      "rel_mean": -0.6750483180323363,
+      "rel_ci": 2.301570889460517,
+      "n": 5
+    },
+    {
+      "key": "dqn",
+      "ratio": 5.0,
+      "rel_mean": 0.4614924136287013,
+      "rel_ci": 5.672260102197984,
+      "n": 5
+    },
+    {
+      "key": "dqn",
+      "ratio": 10.0,
+      "rel_mean": 2.681717253723457,
+      "rel_ci": 7.751625022504755,
+      "n": 5
+    },
+    {
+      "key": "dqn",
+      "ratio": 20.0,
+      "rel_mean": 4.181747103015363,
+      "rel_ci": 5.311592398893923,
+      "n": 5
+    },
+    {
+      "key": "dqn",
+      "ratio": 50.0,
+      "rel_mean": 7.807017472916131,
+      "rel_ci": 13.35486730611391,
+      "n": 5
+    },
+    {
+      "key": "reinforce",
+      "ratio": 2.0,
+      "rel_mean": 25.090421057978766,
+      "rel_ci": 19.967288086789598,
+      "n": 5
+    },
+    {
+      "key": "reinforce",
+      "ratio": 5.0,
+      "rel_mean": 2.7947137250790677,
+      "rel_ci": 4.665112995600861,
+      "n": 5
+    },
+    {
+      "key": "reinforce",
+      "ratio": 10.0,
+      "rel_mean": 0.20279984964761918,
+      "rel_ci": 4.070054397639763,
+      "n": 5
+    },
+    {
+      "key": "reinforce",
+      "ratio": 20.0,
+      "rel_mean": 1.8219160545628512,
+      "rel_ci": 1.1179352334126886,
+      "n": 5
+    },
+    {
+      "key": "reinforce",
+      "ratio": 50.0,
+      "rel_mean": -0.34875096036849573,
+      "rel_ci": 2.419711159677437,
+      "n": 5
+    }
+  ],
+  "main_metrics": {
+    "a2c@2": {
+      "cost_per_lot": [
+        5.64167610419026,
+        0.3259894386967289
+      ],
+      "inspection_rate": [
+        0.0,
+        0.0
+      ],
+      "escape_rate": [
+        1.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        1.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        0.0,
+        0.0
+      ]
+    },
+    "a2c@5": {
+      "cost_per_lot": [
+        8.454643261608155,
+        0.5026233542868223
+      ],
+      "inspection_rate": [
+        0.06727972819932049,
+        0.017471053686170746
+      ],
+      "escape_rate": [
+        0.48185172385087044,
+        0.07489966647379416
+      ],
+      "lot_escape_rate": [
+        0.8945876657473726,
+        0.02882996625599181
+      ],
+      "full_inspection_rate": [
+        0.06710079275198189,
+        0.017717410697394603
+      ]
+    },
+    "a2c@10": {
+      "cost_per_lot": [
+        13.857531143827861,
+        0.4876035058571854
+      ],
+      "inspection_rate": [
+        0.12395016987542469,
+        0.04519287975621988
+      ],
+      "escape_rate": [
+        0.3821300724660687,
+        0.04668794079735308
+      ],
+      "lot_escape_rate": [
+        0.8197169346169199,
+        0.058087135894584446
+      ],
+      "full_inspection_rate": [
+        0.12242355605889015,
+        0.04586482673747721
+      ]
+    },
+    "a2c@20": {
+      "cost_per_lot": [
+        20.74269535673839,
+        0.9452674344461359
+      ],
+      "inspection_rate": [
+        0.41996828992072477,
+        0.14723378670217593
+      ],
+      "escape_rate": [
+        0.18192277295263196,
+        0.07086615437725159
+      ],
+      "lot_escape_rate": [
+        0.47651047369865546,
+        0.15338414374524112
+      ],
+      "full_inspection_rate": [
+        0.41738391845979617,
+        0.14505912892176512
+      ]
+    },
+    "a2c@50": {
+      "cost_per_lot": [
+        25.0,
+        0.0
+      ],
+      "inspection_rate": [
+        1.0,
+        0.0
+      ],
+      "escape_rate": [
+        0.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        0.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        1.0,
+        0.0
+      ]
+    },
+    "double_q@2": {
+      "cost_per_lot": [
+        5.086806342015856,
+        0.12249700431579212
+      ],
+      "inspection_rate": [
+        0.10638958097395243,
+        0.007594075263003089
+      ],
+      "escape_rate": [
+        0.43180260278694443,
+        0.05501595044111955
+      ],
+      "lot_escape_rate": [
+        0.8791398864917532,
+        0.017705799756075048
+      ],
+      "full_inspection_rate": [
+        0.062400906002265,
+        0.010433308451407011
+      ]
+    },
+    "double_q@5": {
+      "cost_per_lot": [
+        8.982446206115515,
+        0.5378155516033521
+      ],
+      "inspection_rate": [
+        0.1313590033975085,
+        0.031181780407523278
+      ],
+      "escape_rate": [
+        0.40535686946431737,
+        0.05236822305375588
+      ],
+      "lot_escape_rate": [
+        0.8626035618056107,
+        0.02194674944192046
+      ],
+      "full_inspection_rate": [
+        0.06664779161947905,
+        0.010359011009334394
+      ]
+    },
+    "double_q@10": {
+      "cost_per_lot": [
+        18.772763306908267,
+        7.064649326975149
+      ],
+      "inspection_rate": [
+        0.5079886749716874,
+        0.5587421618812425
+      ],
+      "escape_rate": [
+        0.21754546598253782,
+        0.24851691526557554
+      ],
+      "lot_escape_rate": [
+        0.4785748689561059,
+        0.543978596208988
+      ],
+      "full_inspection_rate": [
+        0.4714043035107588,
+        0.6001336125762577
+      ]
+    },
+    "double_q@20": {
+      "cost_per_lot": [
+        25.0,
+        0.0
+      ],
+      "inspection_rate": [
+        1.0,
+        0.0
+      ],
+      "escape_rate": [
+        0.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        0.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        1.0,
+        0.0
+      ]
+    },
+    "double_q@50": {
+      "cost_per_lot": [
+        25.00515288788222,
+        0.014306710338221798
+      ],
+      "inspection_rate": [
+        0.9999796149490374,
+        5.659797496438372e-05
+      ],
+      "escape_rate": [
+        3.9323633503735746e-05,
+        0.00010917990976003906
+      ],
+      "lot_escape_rate": [
+        9.025270758122745e-05,
+        0.00025058168819474673
+      ],
+      "full_inspection_rate": [
+        0.9999433748584371,
+        0.00015721659712333608
+      ]
+    },
+    "double_q:a0.01-500k@2": {
+      "cost_per_lot": [
+        5.100113250283125,
+        0.06720830242546177
+      ],
+      "inspection_rate": [
+        0.10629218573046433,
+        0.008659621467821073
+      ],
+      "escape_rate": [
+        0.43448046425021924,
+        0.055556057698784474
+      ],
+      "lot_escape_rate": [
+        0.8993568112998622,
+        0.05654322503604095
+      ],
+      "full_inspection_rate": [
+        0.05011325028312571,
+        0.03378328243568956
+      ]
+    },
+    "double_q:a0.01-500k@5": {
+      "cost_per_lot": [
+        8.903454133635334,
+        0.3431582227131824
+      ],
+      "inspection_rate": [
+        0.12855039637599092,
+        0.037324265162624215
+      ],
+      "escape_rate": [
+        0.40547021479642337,
+        0.07094321925092145
+      ],
+      "lot_escape_rate": [
+        0.8603711367003688,
+        0.03772332112648494
+      ],
+      "full_inspection_rate": [
+        0.0716308040770102,
+        0.018098696544012496
+      ]
+    },
+    "double_q:a0.01-500k@10": {
+      "cost_per_lot": [
+        14.609682899207248,
+        0.6876985618248658
+      ],
+      "inspection_rate": [
+        0.182484711211778,
+        0.038250800794076466
+      ],
+      "escape_rate": [
+        0.3568720869250394,
+        0.03771219472427799
+      ],
+      "lot_escape_rate": [
+        0.815156370421577,
+        0.02515350277739565
+      ],
+      "full_inspection_rate": [
+        0.08607021517553794,
+        0.008345077116066267
+      ]
+    },
+    "double_q:a0.01-500k@20": {
+      "cost_per_lot": [
+        25.0,
+        0.0
+      ],
+      "inspection_rate": [
+        1.0,
+        0.0
+      ],
+      "escape_rate": [
+        0.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        0.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        1.0,
+        0.0
+      ]
+    },
+    "double_q:a0.01-500k@50": {
+      "cost_per_lot": [
+        25.043148357870894,
+        0.07140238881676068
+      ],
+      "inspection_rate": [
+        0.9999139297848245,
+        0.0001118781407574606
+      ],
+      "escape_rate": [
+        0.000330554215456935,
+        0.0005393289742529776
+      ],
+      "lot_escape_rate": [
+        0.0006197013291351121,
+        0.0009121275236000796
+      ],
+      "full_inspection_rate": [
+        0.9993771234428085,
+        0.0008016504965924796
+      ]
+    },
+    "dp_betabinom@2": {
+      "cost_per_lot": [
+        5.369309173272933,
+        0.6023797361941081
+      ],
+      "inspection_rate": [
+        0.06111438278595697,
+        0.06937378663835779
+      ],
+      "escape_rate": [
+        0.6715073055452612,
+        0.37321453915361924
+      ],
+      "lot_escape_rate": [
+        0.9328367445099739,
+        0.07646069931518876
+      ],
+      "full_inspection_rate": [
+        0.03482446206115515,
+        0.03966565709974402
+      ]
+    },
+    "dp_betabinom@5": {
+      "cost_per_lot": [
+        10.287825594563987,
+        0.22001936178185066
+      ],
+      "inspection_rate": [
+        0.22735673839184595,
+        0.0032859487392862697
+      ],
+      "escape_rate": [
+        0.32745437416624434,
+        0.036593027950524264
+      ],
+      "lot_escape_rate": [
+        0.7914519500515768,
+        0.012091565388325768
+      ],
+      "full_inspection_rate": [
+        0.0847678369195923,
+        0.00679223008475111
+      ]
+    },
+    "dp_betabinom@10": {
+      "cost_per_lot": [
+        16.005209513023782,
+        0.45534426738178485
+      ],
+      "inspection_rate": [
+        0.3791438278595696,
+        0.0024146667810768818
+      ],
+      "escape_rate": [
+        0.2321671334253886,
+        0.02724447593709264
+      ],
+      "lot_escape_rate": [
+        0.6258283578590393,
+        0.012449557612909798
+      ],
+      "full_inspection_rate": [
+        0.15152887882219707,
+        0.007602686439292819
+      ]
+    },
+    "dp_betabinom@20": {
+      "cost_per_lot": [
+        22.24541336353341,
+        0.6833300707334548
+      ],
+      "inspection_rate": [
+        0.5982197055492638,
+        0.006545607998491597
+      ],
+      "escape_rate": [
+        0.1296556725254368,
+        0.01701971393240291
+      ],
+      "lot_escape_rate": [
+        0.4020517390870072,
+        0.017418637705381036
+      ],
+      "full_inspection_rate": [
+        0.28080407701019255,
+        0.010594345767649513
+      ]
+    },
+    "dp_betabinom@50": {
+      "cost_per_lot": [
+        27.595300113250282,
+        0.7972266534365698
+      ],
+      "inspection_rate": [
+        0.8186477916194791,
+        0.011226073547987294
+      ],
+      "escape_rate": [
+        0.05075581743636406,
+        0.008493484737294294
+      ],
+      "lot_escape_rate": [
+        0.18965182078161785,
+        0.014144658732007034
+      ],
+      "full_inspection_rate": [
+        0.5071913929784825,
+        0.007464063883600821
+      ]
+    },
+    "dp_binomial@2": {
+      "cost_per_lot": [
+        5.64167610419026,
+        0.3259894386967289
+      ],
+      "inspection_rate": [
+        0.0,
+        0.0
+      ],
+      "escape_rate": [
+        1.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        1.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        0.0,
+        0.0
+      ]
+    },
+    "dp_binomial@5": {
+      "cost_per_lot": [
+        14.10419026047565,
+        0.8149735967418225
+      ],
+      "inspection_rate": [
+        0.0,
+        0.0
+      ],
+      "escape_rate": [
+        1.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        1.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        0.0,
+        0.0
+      ]
+    },
+    "dp_binomial@10": {
+      "cost_per_lot": [
+        25.0,
+        0.0
+      ],
+      "inspection_rate": [
+        1.0,
+        0.0
+      ],
+      "escape_rate": [
+        0.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        0.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        1.0,
+        0.0
+      ]
+    },
+    "dp_binomial@20": {
+      "cost_per_lot": [
+        25.0,
+        0.0
+      ],
+      "inspection_rate": [
+        1.0,
+        0.0
+      ],
+      "escape_rate": [
+        0.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        0.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        1.0,
+        0.0
+      ]
+    },
+    "dp_binomial@50": {
+      "cost_per_lot": [
+        25.0,
+        0.0
+      ],
+      "inspection_rate": [
+        1.0,
+        0.0
+      ],
+      "escape_rate": [
+        0.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        0.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        1.0,
+        0.0
+      ]
+    },
+    "dp_empirical@2": {
+      "cost_per_lot": [
+        5.016364665911665,
+        0.06873638361397741
+      ],
+      "inspection_rate": [
+        0.10219932049830124,
+        0.009551020978820293
+      ],
+      "escape_rate": [
+        0.4379680795344941,
+        0.05759878235628923
+      ],
+      "lot_escape_rate": [
+        0.8823016465859672,
+        0.019369611883397912
+      ],
+      "full_inspection_rate": [
+        0.061268403171007936,
+        0.01025107671586346
+      ]
+    },
+    "dp_empirical@5": {
+      "cost_per_lot": [
+        8.640033975084938,
+        0.246501461354234
+      ],
+      "inspection_rate": [
+        0.10968969422423555,
+        0.010357481919339839
+      ],
+      "escape_rate": [
+        0.419805357664786,
+        0.05648346837519312
+      ],
+      "lot_escape_rate": [
+        0.8742449363238848,
+        0.020606069748293532
+      ],
+      "full_inspection_rate": [
+        0.06494903737259343,
+        0.010436269347244186
+      ]
+    },
+    "dp_empirical@10": {
+      "cost_per_lot": [
+        14.434937712344283,
+        0.6089168178423991
+      ],
+      "inspection_rate": [
+        0.13621970554926388,
+        0.030828777913831
+      ],
+      "escape_rate": [
+        0.39235431462858744,
+        0.053763390051381275
+      ],
+      "lot_escape_rate": [
+        0.8460691140436039,
+        0.025633300575837438
+      ],
+      "full_inspection_rate": [
+        0.07751981879954699,
+        0.008939944539653686
+      ]
+    },
+    "dp_empirical@20": {
+      "cost_per_lot": [
+        22.19065685164213,
+        0.79167145332717
+      ],
+      "inspection_rate": [
+        0.5192910532276331,
+        0.028562995408369797
+      ],
+      "escape_rate": [
+        0.16391398237921914,
+        0.030266643047813523
+      ],
+      "lot_escape_rate": [
+        0.487627669235332,
+        0.03849468620509487
+      ],
+      "full_inspection_rate": [
+        0.2398074745186863,
+        0.00987778254860691
+      ]
+    },
+    "dp_empirical@50": {
+      "cost_per_lot": [
+        25.0,
+        0.0
+      ],
+      "inspection_rate": [
+        1.0,
+        0.0
+      ],
+      "escape_rate": [
+        0.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        0.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        1.0,
+        0.0
+      ]
+    },
+    "dp_product@2": {
+      "cost_per_lot": [
+        4.31964892412231,
+        0.08167549751641832
+      ],
+      "inspection_rate": [
+        0.07065232163080408,
+        0.009754565057330772
+      ],
+      "escape_rate": [
+        0.4543171789676547,
+        0.06145470120138918
+      ],
+      "lot_escape_rate": [
+        0.8986765228704716,
+        0.018373752166094447
+      ],
+      "full_inspection_rate": [
+        0.060588901472253674,
+        0.010662948405144044
+      ]
+    },
+    "dp_product@5": {
+      "cost_per_lot": [
+        8.170781426953567,
+        0.33331748407619505
+      ],
+      "inspection_rate": [
+        0.0926409966024915,
+        0.010602328298047147
+      ],
+      "escape_rate": [
+        0.41674309659631126,
+        0.0588459559961235
+      ],
+      "lot_escape_rate": [
+        0.8819415685126282,
+        0.017139266567969023
+      ],
+      "full_inspection_rate": [
+        0.06642129105322764,
+        0.010673374453117593
+      ]
+    },
+    "dp_product@10": {
+      "cost_per_lot": [
+        13.708323895809738,
+        0.5526733297616669
+      ],
+      "inspection_rate": [
+        0.22926160815402036,
+        0.02019147244527058
+      ],
+      "escape_rate": [
+        0.2836717999854577,
+        0.03646757933474324
+      ],
+      "lot_escape_rate": [
+        0.7352228209580707,
+        0.02679161338351046
+      ],
+      "full_inspection_rate": [
+        0.12151755379388449,
+        0.008594587195519041
+      ]
+    },
+    "dp_product@20": {
+      "cost_per_lot": [
+        20.198074745186865,
+        0.5974025685000608
+      ],
+      "inspection_rate": [
+        0.4760543601359003,
+        0.015045671386174377
+      ],
+      "escape_rate": [
+        0.14758615750583004,
+        0.01971524716005364
+      ],
+      "lot_escape_rate": [
+        0.4556715816278018,
+        0.021893839703539423
+      ],
+      "full_inspection_rate": [
+        0.327916194790487,
+        0.03590549667017575
+      ]
+    },
+    "dp_product@50": {
+      "cost_per_lot": [
+        25.09524348810872,
+        0.6152575966421633
+      ],
+      "inspection_rate": [
+        0.8737984144960362,
+        0.047314791454460735
+      ],
+      "escape_rate": [
+        0.023268160749752412,
+        0.013051250184487231
+      ],
+      "lot_escape_rate": [
+        0.0871660936301171,
+        0.038460258931441
+      ],
+      "full_inspection_rate": [
+        0.7748584371460929,
+        0.029445497677429606
+      ]
+    },
+    "dqn@2": {
+      "cost_per_lot": [
+        4.291109852774632,
+        0.1635833593530951
+      ],
+      "inspection_rate": [
+        0.0623352208380521,
+        0.00885151167028346
+      ],
+      "escape_rate": [
+        0.4856683488617811,
+        0.06554349025053804
+      ],
+      "lot_escape_rate": [
+        0.9055641183877228,
+        0.01732706437297851
+      ],
+      "full_inspection_rate": [
+        0.058493771234428095,
+        0.00956828011475814
+      ]
+    },
+    "dqn@5": {
+      "cost_per_lot": [
+        8.207587768969422,
+        0.5513834746430989
+      ],
+      "inspection_rate": [
+        0.0756647791619479,
+        0.010399525077337988
+      ],
+      "escape_rate": [
+        0.44864493329642585,
+        0.051854615831696024
+      ],
+      "lot_escape_rate": [
+        0.8859700904352547,
+        0.014737625407241557
+      ],
+      "full_inspection_rate": [
+        0.07112117780294451,
+        0.008471480336779514
+      ]
+    },
+    "dqn@10": {
+      "cost_per_lot": [
+        14.075651189127973,
+        1.1914360431777713
+      ],
+      "inspection_rate": [
+        0.1403986409966025,
+        0.05677701338508856
+      ],
+      "escape_rate": [
+        0.3743474371198826,
+        0.06335734933414798
+      ],
+      "lot_escape_rate": [
+        0.8111215728998158,
+        0.0616782602163867
+      ],
+      "full_inspection_rate": [
+        0.1150056625141563,
+        0.037520458137647324
+      ]
+    },
+    "dqn@20": {
+      "cost_per_lot": [
+        21.0464892412231,
+        1.356975908177319
+      ],
+      "inspection_rate": [
+        0.320545866364666,
+        0.08201995109461512
+      ],
+      "escape_rate": [
+        0.23203087566382377,
+        0.05690610352551481
+      ],
+      "lot_escape_rate": [
+        0.5825452061238613,
+        0.08316423344212182
+      ],
+      "full_inspection_rate": [
+        0.2917327293318233,
+        0.0633480472778073
+      ]
+    },
+    "dqn@50": {
+      "cost_per_lot": [
+        27.05996602491506,
+        3.495541410814153
+      ],
+      "inspection_rate": [
+        0.7181857304643262,
+        0.10896420848114421
+      ],
+      "escape_rate": [
+        0.06443008164596167,
+        0.04163872270387829
+      ],
+      "lot_escape_rate": [
+        0.19256019218730863,
+        0.0861460127801664
+      ],
+      "full_inspection_rate": [
+        0.7015855039637598,
+        0.09710431926840307
+      ]
+    },
+    "fixed_slots:1-13-25@2": {
+      "cost_per_lot": [
+        9.211551528878823,
+        0.22719925232830573
+      ],
+      "inspection_rate": [
+        0.3077599093997735,
+        0.015120145189785559
+      ],
+      "escape_rate": [
+        0.2702487262484997,
+        0.04547982878513842
+      ],
+      "lot_escape_rate": [
+        0.6588286027280245,
+        0.03330924137919322
+      ],
+      "full_inspection_rate": [
+        0.21336353340883352,
+        0.017181983170210875
+      ]
+    },
+    "fixed_slots:1-13-25@5": {
+      "cost_per_lot": [
+        11.48788221970555,
+        0.18474763081448517
+      ],
+      "inspection_rate": [
+        0.3077599093997735,
+        0.015120145189785559
+      ],
+      "escape_rate": [
+        0.2702487262484997,
+        0.04547982878513842
+      ],
+      "lot_escape_rate": [
+        0.6588286027280245,
+        0.03330924137919322
+      ],
+      "full_inspection_rate": [
+        0.21336353340883352,
+        0.017181983170210875
+      ]
+    },
+    "fixed_slots:1-13-25@10": {
+      "cost_per_lot": [
+        15.281766704416762,
+        0.5687003945262624
+      ],
+      "inspection_rate": [
+        0.3077599093997735,
+        0.015120145189785559
+      ],
+      "escape_rate": [
+        0.2702487262484997,
+        0.04547982878513842
+      ],
+      "lot_escape_rate": [
+        0.6588286027280245,
+        0.03330924137919322
+      ],
+      "full_inspection_rate": [
+        0.21336353340883352,
+        0.017181983170210875
+      ]
+    },
+    "fixed_slots:1-13-25@20": {
+      "cost_per_lot": [
+        22.869535673839188,
+        1.447800942109723
+      ],
+      "inspection_rate": [
+        0.3077599093997735,
+        0.015120145189785559
+      ],
+      "escape_rate": [
+        0.2702487262484997,
+        0.04547982878513842
+      ],
+      "lot_escape_rate": [
+        0.6588286027280245,
+        0.03330924137919322
+      ],
+      "full_inspection_rate": [
+        0.21336353340883352,
+        0.017181983170210875
+      ]
+    },
+    "fixed_slots:1-13-25@50": {
+      "cost_per_lot": [
+        45.63284258210646,
+        4.11913753877239
+      ],
+      "inspection_rate": [
+        0.3077599093997735,
+        0.015120145189785559
+      ],
+      "escape_rate": [
+        0.2702487262484997,
+        0.04547982878513842
+      ],
+      "lot_escape_rate": [
+        0.6588286027280245,
+        0.03330924137919322
+      ],
+      "full_inspection_rate": [
+        0.21336353340883352,
+        0.017181983170210875
+      ]
+    },
+    "full_inspection@2": {
+      "cost_per_lot": [
+        25.0,
+        0.0
+      ],
+      "inspection_rate": [
+        1.0,
+        0.0
+      ],
+      "escape_rate": [
+        0.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        0.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        1.0,
+        0.0
+      ]
+    },
+    "full_inspection@5": {
+      "cost_per_lot": [
+        25.0,
+        0.0
+      ],
+      "inspection_rate": [
+        1.0,
+        0.0
+      ],
+      "escape_rate": [
+        0.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        0.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        1.0,
+        0.0
+      ]
+    },
+    "full_inspection@10": {
+      "cost_per_lot": [
+        25.0,
+        0.0
+      ],
+      "inspection_rate": [
+        1.0,
+        0.0
+      ],
+      "escape_rate": [
+        0.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        0.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        1.0,
+        0.0
+      ]
+    },
+    "full_inspection@20": {
+      "cost_per_lot": [
+        25.0,
+        0.0
+      ],
+      "inspection_rate": [
+        1.0,
+        0.0
+      ],
+      "escape_rate": [
+        0.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        0.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        1.0,
+        0.0
+      ]
+    },
+    "full_inspection@50": {
+      "cost_per_lot": [
+        25.0,
+        0.0
+      ],
+      "inspection_rate": [
+        1.0,
+        0.0
+      ],
+      "escape_rate": [
+        0.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        0.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        1.0,
+        0.0
+      ]
+    },
+    "mc@2": {
+      "cost_per_lot": [
+        5.217610419026047,
+        0.2901735238050732
+      ],
+      "inspection_rate": [
+        0.08696036240090602,
+        0.06086845382454919
+      ],
+      "escape_rate": [
+        0.5411634946095646,
+        0.3225120983047167
+      ],
+      "lot_escape_rate": [
+        0.8979534428775791,
+        0.0727715782035609
+      ],
+      "full_inspection_rate": [
+        0.054869762174405444,
+        0.039010947225437576
+      ]
+    },
+    "mc@5": {
+      "cost_per_lot": [
+        9.821121177802944,
+        0.7313225117785472
+      ],
+      "inspection_rate": [
+        0.18816761041902605,
+        0.049044792727607894
+      ],
+      "escape_rate": [
+        0.36461410075245837,
+        0.0641894437179321
+      ],
+      "lot_escape_rate": [
+        0.794961857628634,
+        0.03591148828248613
+      ],
+      "full_inspection_rate": [
+        0.11778029445073612,
+        0.008270698830965928
+      ]
+    },
+    "mc@10": {
+      "cost_per_lot": [
+        19.096319365798415,
+        6.752207337011006
+      ],
+      "inspection_rate": [
+        0.5735469988674972,
+        0.4924741011064318
+      ],
+      "escape_rate": [
+        0.1679965286908529,
+        0.19939956402624964
+      ],
+      "lot_escape_rate": [
+        0.4107302581341211,
+        0.4747716185847025
+      ],
+      "full_inspection_rate": [
+        0.5173272933182333,
+        0.5497522600906398
+      ]
+    },
+    "mc@20": {
+      "cost_per_lot": [
+        25.0,
+        0.0
+      ],
+      "inspection_rate": [
+        1.0,
+        0.0
+      ],
+      "escape_rate": [
+        0.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        0.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        1.0,
+        0.0
+      ]
+    },
+    "mc@50": {
+      "cost_per_lot": [
+        25.0,
+        0.0
+      ],
+      "inspection_rate": [
+        1.0,
+        0.0
+      ],
+      "escape_rate": [
+        0.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        0.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        1.0,
+        0.0
+      ]
+    },
+    "mc:a0.01-500k@2": {
+      "cost_per_lot": [
+        5.073386183465459,
+        0.07031792416973105
+      ],
+      "inspection_rate": [
+        0.1064643261608154,
+        0.00859196628800019
+      ],
+      "escape_rate": [
+        0.42899604062613433,
+        0.05186368842581626
+      ],
+      "lot_escape_rate": [
+        0.8743645518775157,
+        0.017725499528338455
+      ],
+      "full_inspection_rate": [
+        0.06721404303510758,
+        0.009118562633152435
+      ]
+    },
+    "mc:a0.01-500k@5": {
+      "cost_per_lot": [
+        8.679898074745186,
+        0.23484386740269259
+      ],
+      "inspection_rate": [
+        0.11299433748584371,
+        0.005006874478059949
+      ],
+      "escape_rate": [
+        0.41644984995215745,
+        0.04647401585494917
+      ],
+      "lot_escape_rate": [
+        0.8660784419105647,
+        0.013177530926568187
+      ],
+      "full_inspection_rate": [
+        0.07242355605889014,
+        0.006201591963969531
+      ]
+    },
+    "mc:a0.01-500k@10": {
+      "cost_per_lot": [
+        14.689920724801812,
+        0.7522277119684365
+      ],
+      "inspection_rate": [
+        0.16621517553793885,
+        0.04200221912235013
+      ],
+      "escape_rate": [
+        0.3749568205854797,
+        0.053683940542350525
+      ],
+      "lot_escape_rate": [
+        0.805617353588798,
+        0.02882660031190225
+      ],
+      "full_inspection_rate": [
+        0.1168176670441676,
+        0.006635769703603344
+      ]
+    },
+    "mc:a0.01-500k@20": {
+      "cost_per_lot": [
+        25.0,
+        0.0
+      ],
+      "inspection_rate": [
+        1.0,
+        0.0
+      ],
+      "escape_rate": [
+        0.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        0.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        1.0,
+        0.0
+      ]
+    },
+    "mc:a0.01-500k@50": {
+      "cost_per_lot": [
+        25.0,
+        0.0
+      ],
+      "inspection_rate": [
+        1.0,
+        0.0
+      ],
+      "escape_rate": [
+        0.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        0.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        1.0,
+        0.0
+      ]
+    },
+    "monitor:k3@2": {
+      "cost_per_lot": [
+        7.963193657984145,
+        0.2906419991243031
+      ],
+      "inspection_rate": [
+        0.12,
+        0.0
+      ],
+      "escape_rate": [
+        0.8797166002719601,
+        0.0016801141303882767
+      ],
+      "lot_escape_rate": [
+        0.9497066422726386,
+        0.004890796328880281
+      ],
+      "full_inspection_rate": [
+        0.0,
+        0.0
+      ]
+    },
+    "monitor:k3@5": {
+      "cost_per_lot": [
+        15.407984144960363,
+        0.7266049978107574
+      ],
+      "inspection_rate": [
+        0.12,
+        0.0
+      ],
+      "escape_rate": [
+        0.8797166002719601,
+        0.0016801141303882767
+      ],
+      "lot_escape_rate": [
+        0.9497066422726386,
+        0.004890796328880281
+      ],
+      "full_inspection_rate": [
+        0.0,
+        0.0
+      ]
+    },
+    "monitor:k3@10": {
+      "cost_per_lot": [
+        27.815968289920725,
+        1.4532099956215148
+      ],
+      "inspection_rate": [
+        0.12,
+        0.0
+      ],
+      "escape_rate": [
+        0.8797166002719601,
+        0.0016801141303882767
+      ],
+      "lot_escape_rate": [
+        0.9497066422726386,
+        0.004890796328880281
+      ],
+      "full_inspection_rate": [
+        0.0,
+        0.0
+      ]
+    },
+    "monitor:k3@20": {
+      "cost_per_lot": [
+        52.63193657984145,
+        2.9064199912430295
+      ],
+      "inspection_rate": [
+        0.12,
+        0.0
+      ],
+      "escape_rate": [
+        0.8797166002719601,
+        0.0016801141303882767
+      ],
+      "lot_escape_rate": [
+        0.9497066422726386,
+        0.004890796328880281
+      ],
+      "full_inspection_rate": [
+        0.0,
+        0.0
+      ]
+    },
+    "monitor:k3@50": {
+      "cost_per_lot": [
+        127.07984144960362,
+        7.266049978107565
+      ],
+      "inspection_rate": [
+        0.12,
+        0.0
+      ],
+      "escape_rate": [
+        0.8797166002719601,
+        0.0016801141303882767
+      ],
+      "lot_escape_rate": [
+        0.9497066422726386,
+        0.004890796328880281
+      ],
+      "full_inspection_rate": [
+        0.0,
+        0.0
+      ]
+    },
+    "qlearning@2": {
+      "cost_per_lot": [
+        5.26092865232163,
+        0.4393091138940743
+      ],
+      "inspection_rate": [
+        0.11546092865232163,
+        0.022228439633368898
+      ],
+      "escape_rate": [
+        0.42257060314814376,
+        0.0595140935626408
+      ],
+      "lot_escape_rate": [
+        0.8737719482687345,
+        0.023444010156629325
+      ],
+      "full_inspection_rate": [
+        0.06375990939977351,
+        0.011570116177211404
+      ]
+    },
+    "qlearning@5": {
+      "cost_per_lot": [
+        10.03748584371461,
+        1.812210431592931
+      ],
+      "inspection_rate": [
+        0.19860022650056625,
+        0.10636915053349276
+      ],
+      "escape_rate": [
+        0.3608510772236101,
+        0.07849715352960117
+      ],
+      "lot_escape_rate": [
+        0.8186996330434451,
+        0.07146406559087275
+      ],
+      "full_inspection_rate": [
+        0.07327293318233297,
+        0.016424056044985882
+      ]
+    },
+    "qlearning@10": {
+      "cost_per_lot": [
+        15.843318233295582,
+        1.4878392168120922
+      ],
+      "inspection_rate": [
+        0.3273001132502832,
+        0.13631762855240998
+      ],
+      "escape_rate": [
+        0.27183289139378325,
+        0.07445925863797971
+      ],
+      "lot_escape_rate": [
+        0.6981640595019869,
+        0.09137250895275345
+      ],
+      "full_inspection_rate": [
+        0.1244620611551529,
+        0.035284182222427296
+      ]
+    },
+    "qlearning@20": {
+      "cost_per_lot": [
+        23.561551528878823,
+        1.3180701540933628
+      ],
+      "inspection_rate": [
+        0.692088335220838,
+        0.33375123252536143
+      ],
+      "escape_rate": [
+        0.11103358942161798,
+        0.13383195458873318
+      ],
+      "lot_escape_rate": [
+        0.3181860134882536,
+        0.3141841564676653
+      ],
+      "full_inspection_rate": [
+        0.4562853907134768,
+        0.39210695539990453
+      ]
+    },
+    "qlearning@50": {
+      "cost_per_lot": [
+        25.317157417893547,
+        0.3153318179529651
+      ],
+      "inspection_rate": [
+        0.9987565118912798,
+        0.0026798563959169273
+      ],
+      "escape_rate": [
+        0.0024893266297651125,
+        0.002687438168705714
+      ],
+      "lot_escape_rate": [
+        0.005138973639685793,
+        0.00875874133423024
+      ],
+      "full_inspection_rate": [
+        0.9741223103057758,
+        0.06654906317170028
+      ]
+    },
+    "qlearning:a0.01-500k@2": {
+      "cost_per_lot": [
+        5.155605889014723,
+        0.06005108086009472
+      ],
+      "inspection_rate": [
+        0.10847112117780293,
+        0.011709489620716561
+      ],
+      "escape_rate": [
+        0.43539212977464087,
+        0.0778879402616339
+      ],
+      "lot_escape_rate": [
+        0.8928172293277654,
+        0.05680993893910987
+      ],
+      "full_inspection_rate": [
+        0.0535673839184598,
+        0.03532776229649463
+      ]
+    },
+    "qlearning:a0.01-500k@5": {
+      "cost_per_lot": [
+        9.29184597961495,
+        0.29905528941809234
+      ],
+      "inspection_rate": [
+        0.1587859569648924,
+        0.033811529912220764
+      ],
+      "escape_rate": [
+        0.3788597630452627,
+        0.06344096513740644
+      ],
+      "lot_escape_rate": [
+        0.8410595770999407,
+        0.02937815767553119
+      ],
+      "full_inspection_rate": [
+        0.07429218573046432,
+        0.011586660552529365
+      ]
+    },
+    "qlearning:a0.01-500k@10": {
+      "cost_per_lot": [
+        15.210079275198188,
+        0.5042667516557591
+      ],
+      "inspection_rate": [
+        0.25379388448471124,
+        0.07961977048808336
+      ],
+      "escape_rate": [
+        0.3156960278637161,
+        0.06576618192489796
+      ],
+      "lot_escape_rate": [
+        0.7652636841248301,
+        0.05393561283099833
+      ],
+      "full_inspection_rate": [
+        0.09337485843714609,
+        0.013271539407206684
+      ]
+    },
+    "qlearning:a0.01-500k@20": {
+      "cost_per_lot": [
+        22.879331823329558,
+        0.7924873075569978
+      ],
+      "inspection_rate": [
+        0.7352865232163082,
+        0.11772882781935479
+      ],
+      "escape_rate": [
+        0.07966153537047112,
+        0.04065898031956977
+      ],
+      "lot_escape_rate": [
+        0.27463785432321963,
+        0.11312891964766207
+      ],
+      "full_inspection_rate": [
+        0.4105322763306908,
+        0.1346909096954722
+      ]
+    },
+    "qlearning:a0.01-500k@50": {
+      "cost_per_lot": [
+        25.054983012457534,
+        0.06293398252806501
+      ],
+      "inspection_rate": [
+        0.999934314835787,
+        6.773098287406708e-05
+      ],
+      "escape_rate": [
+        0.00040457836599056907,
+        0.00047680760313796003
+      ],
+      "lot_escape_rate": [
+        0.0013534736551888643,
+        0.0016093164689423994
+      ],
+      "full_inspection_rate": [
+        0.9990939977349942,
+        0.0011499402701838327
+      ]
+    },
+    "random_k:k1@2": {
+      "cost_per_lot": [
+        5.932389580973952,
+        0.024721528801254777
+      ],
+      "inspection_rate": [
+        0.1510577576443941,
+        0.005867778354648311
+      ],
+      "escape_rate": [
+        0.3834703872390385,
+        0.046473743870803726
+      ],
+      "lot_escape_rate": [
+        0.8150036351772456,
+        0.014708560260342278
+      ],
+      "full_inspection_rate": [
+        0.11568516421291053,
+        0.006112269119425321
+      ]
+    },
+    "random_k:k1@5": {
+      "cost_per_lot": [
+        9.166308040770101,
+        0.23474557067188936
+      ],
+      "inspection_rate": [
+        0.1510577576443941,
+        0.005867778354648311
+      ],
+      "escape_rate": [
+        0.3834703872390385,
+        0.046473743870803726
+      ],
+      "lot_escape_rate": [
+        0.8150036351772456,
+        0.014708560260342278
+      ],
+      "full_inspection_rate": [
+        0.11568516421291053,
+        0.006112269119425321
+      ]
+    },
+    "random_k:k1@10": {
+      "cost_per_lot": [
+        14.556172140430352,
+        0.6122744615200361
+      ],
+      "inspection_rate": [
+        0.1510577576443941,
+        0.005867778354648311
+      ],
+      "escape_rate": [
+        0.3834703872390385,
+        0.046473743870803726
+      ],
+      "lot_escape_rate": [
+        0.8150036351772456,
+        0.014708560260342278
+      ],
+      "full_inspection_rate": [
+        0.11568516421291053,
+        0.006112269119425321
+      ]
+    },
+    "random_k:k1@20": {
+      "cost_per_lot": [
+        25.33590033975085,
+        1.3685737198132508
+      ],
+      "inspection_rate": [
+        0.1510577576443941,
+        0.005867778354648311
+      ],
+      "escape_rate": [
+        0.3834703872390385,
+        0.046473743870803726
+      ],
+      "lot_escape_rate": [
+        0.8150036351772456,
+        0.014708560260342278
+      ],
+      "full_inspection_rate": [
+        0.11568516421291053,
+        0.006112269119425321
+      ]
+    },
+    "random_k:k1@50": {
+      "cost_per_lot": [
+        57.67508493771235,
+        3.6381115441616587
+      ],
+      "inspection_rate": [
+        0.1510577576443941,
+        0.005867778354648311
+      ],
+      "escape_rate": [
+        0.3834703872390385,
+        0.046473743870803726
+      ],
+      "lot_escape_rate": [
+        0.8150036351772456,
+        0.014708560260342278
+      ],
+      "full_inspection_rate": [
+        0.11568516421291053,
+        0.006112269119425321
+      ]
+    },
+    "random_k:k3@2": {
+      "cost_per_lot": [
+        8.949150622876557,
+        0.10914659642242876
+      ],
+      "inspection_rate": [
+        0.29405662514156283,
+        0.001016665167008953
+      ],
+      "escape_rate": [
+        0.28411331635116027,
+        0.03204627657202195
+      ],
+      "lot_escape_rate": [
+        0.683930373137595,
+        0.008849593744022837
+      ],
+      "full_inspection_rate": [
+        0.19779161947904872,
+        0.0011553013261465337
+      ]
+    },
+    "random_k:k3@5": {
+      "cost_per_lot": [
+        11.345753114382784,
+        0.25952127082515875
+      ],
+      "inspection_rate": [
+        0.29405662514156283,
+        0.001016665167008953
+      ],
+      "escape_rate": [
+        0.28411331635116027,
+        0.03204627657202195
+      ],
+      "lot_escape_rate": [
+        0.683930373137595,
+        0.008849593744022837
+      ],
+      "full_inspection_rate": [
+        0.19779161947904872,
+        0.0011553013261465337
+      ]
+    },
+    "random_k:k3@10": {
+      "cost_per_lot": [
+        15.3400906002265,
+        0.5123632217056708
+      ],
+      "inspection_rate": [
+        0.29405662514156283,
+        0.001016665167008953
+      ],
+      "escape_rate": [
+        0.28411331635116027,
+        0.03204627657202195
+      ],
+      "lot_escape_rate": [
+        0.683930373137595,
+        0.008849593744022837
+      ],
+      "full_inspection_rate": [
+        0.19779161947904872,
+        0.0011553013261465337
+      ]
+    },
+    "random_k:k3@20": {
+      "cost_per_lot": [
+        23.328765571913927,
+        1.018932834278066
+      ],
+      "inspection_rate": [
+        0.29405662514156283,
+        0.001016665167008953
+      ],
+      "escape_rate": [
+        0.28411331635116027,
+        0.03204627657202195
+      ],
+      "lot_escape_rate": [
+        0.683930373137595,
+        0.008849593744022837
+      ],
+      "full_inspection_rate": [
+        0.19779161947904872,
+        0.0011553013261465337
+      ]
+    },
+    "random_k:k3@50": {
+      "cost_per_lot": [
+        47.294790486976225,
+        2.5393653092026587
+      ],
+      "inspection_rate": [
+        0.29405662514156283,
+        0.001016665167008953
+      ],
+      "escape_rate": [
+        0.28411331635116027,
+        0.03204627657202195
+      ],
+      "lot_escape_rate": [
+        0.683930373137595,
+        0.008849593744022837
+      ],
+      "full_inspection_rate": [
+        0.19779161947904872,
+        0.0011553013261465337
+      ]
+    },
+    "random_k:k5@2": {
+      "cost_per_lot": [
+        11.612344280860702,
+        0.15345547951022268
+      ],
+      "inspection_rate": [
+        0.41626274065685165,
+        0.004248456747346555
+      ],
+      "escape_rate": [
+        0.21443893605459524,
+        0.02428960811179783
+      ],
+      "lot_escape_rate": [
+        0.5680736730585597,
+        0.010826356032004655
+      ],
+      "full_inspection_rate": [
+        0.2703284258210646,
+        0.005310570934183204
+      ]
+    },
+    "random_k:k5@5": {
+      "cost_per_lot": [
+        13.421007927519819,
+        0.24755561716016838
+      ],
+      "inspection_rate": [
+        0.41626274065685165,
+        0.004248456747346555
+      ],
+      "escape_rate": [
+        0.21443893605459524,
+        0.02428960811179783
+      ],
+      "lot_escape_rate": [
+        0.5680736730585597,
+        0.010826356032004655
+      ],
+      "full_inspection_rate": [
+        0.2703284258210646,
+        0.005310570934183204
+      ]
+    },
+    "random_k:k5@10": {
+      "cost_per_lot": [
+        16.435447338618346,
+        0.4192041340896585
+      ],
+      "inspection_rate": [
+        0.41626274065685165,
+        0.004248456747346555
+      ],
+      "escape_rate": [
+        0.21443893605459524,
+        0.02428960811179783
+      ],
+      "lot_escape_rate": [
+        0.5680736730585597,
+        0.010826356032004655
+      ],
+      "full_inspection_rate": [
+        0.2703284258210646,
+        0.005310570934183204
+      ]
+    },
+    "random_k:k5@20": {
+      "cost_per_lot": [
+        22.464326160815403,
+        0.7732819433448188
+      ],
+      "inspection_rate": [
+        0.41626274065685165,
+        0.004248456747346555
+      ],
+      "escape_rate": [
+        0.21443893605459524,
+        0.02428960811179783
+      ],
+      "lot_escape_rate": [
+        0.5680736730585597,
+        0.010826356032004655
+      ],
+      "full_inspection_rate": [
+        0.2703284258210646,
+        0.005310570934183204
+      ]
+    },
+    "random_k:k5@50": {
+      "cost_per_lot": [
+        40.55096262740657,
+        1.846984905519333
+      ],
+      "inspection_rate": [
+        0.41626274065685165,
+        0.004248456747346555
+      ],
+      "escape_rate": [
+        0.21443893605459524,
+        0.02428960811179783
+      ],
+      "lot_escape_rate": [
+        0.5680736730585597,
+        0.010826356032004655
+      ],
+      "full_inspection_rate": [
+        0.2703284258210646,
+        0.005310570934183204
+      ]
+    },
+    "reinforce@2": {
+      "cost_per_lot": [
+        5.403454133635334,
+        0.872745355741263
+      ],
+      "inspection_rate": [
+        0.0102400906002265,
+        0.028431049423780802
+      ],
+      "escape_rate": [
+        0.908549874266555,
+        0.25390625396234634
+      ],
+      "lot_escape_rate": [
+        0.9841071428571428,
+        0.044125645421893525
+      ],
+      "full_inspection_rate": [
+        0.010079275198187996,
+        0.027984554287950582
+      ]
+    },
+    "reinforce@5": {
+      "cost_per_lot": [
+        8.397961494903736,
+        0.4784240543930785
+      ],
+      "inspection_rate": [
+        0.06964439411098529,
+        0.015962855710024256
+      ],
+      "escape_rate": [
+        0.47353431334171747,
+        0.07129186533599685
+      ],
+      "lot_escape_rate": [
+        0.892701015945301,
+        0.02640557715766127
+      ],
+      "full_inspection_rate": [
+        0.06551528878822196,
+        0.013246373000181671
+      ]
+    },
+    "reinforce@10": {
+      "cost_per_lot": [
+        13.741053227633069,
+        0.924607488905092
+      ],
+      "inspection_rate": [
+        0.13129558323895812,
+        0.06738335896389058
+      ],
+      "escape_rate": [
+        0.37179985810841887,
+        0.08774033390987168
+      ],
+      "lot_escape_rate": [
+        0.8183075155293468,
+        0.06977483493292194
+      ],
+      "full_inspection_rate": [
+        0.11330690826727068,
+        0.03096747956745215
+      ]
+    },
+    "reinforce@20": {
+      "cost_per_lot": [
+        20.563363533408832,
+        0.45328726798193714
+      ],
+      "inspection_rate": [
+        0.5765096262740657,
+        0.04256795886931766
+      ],
+      "escape_rate": [
+        0.10946800109845604,
+        0.02151221632903322
+      ],
+      "lot_escape_rate": [
+        0.3515303560089432,
+        0.0477101623853612
+      ],
+      "full_inspection_rate": [
+        0.4100226500566252,
+        0.056182335914357374
+      ]
+    },
+    "reinforce@50": {
+      "cost_per_lot": [
+        25.0,
+        0.0
+      ],
+      "inspection_rate": [
+        1.0,
+        0.0
+      ],
+      "escape_rate": [
+        0.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        0.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        1.0,
+        0.0
+      ]
+    },
+    "release_all@2": {
+      "cost_per_lot": [
+        5.64167610419026,
+        0.3259894386967289
+      ],
+      "inspection_rate": [
+        0.0,
+        0.0
+      ],
+      "escape_rate": [
+        1.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        1.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        0.0,
+        0.0
+      ]
+    },
+    "release_all@5": {
+      "cost_per_lot": [
+        14.10419026047565,
+        0.8149735967418225
+      ],
+      "inspection_rate": [
+        0.0,
+        0.0
+      ],
+      "escape_rate": [
+        1.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        1.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        0.0,
+        0.0
+      ]
+    },
+    "release_all@10": {
+      "cost_per_lot": [
+        28.2083805209513,
+        1.629947193483645
+      ],
+      "inspection_rate": [
+        0.0,
+        0.0
+      ],
+      "escape_rate": [
+        1.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        1.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        0.0,
+        0.0
+      ]
+    },
+    "release_all@20": {
+      "cost_per_lot": [
+        56.4167610419026,
+        3.25989438696729
+      ],
+      "inspection_rate": [
+        0.0,
+        0.0
+      ],
+      "escape_rate": [
+        1.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        1.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        0.0,
+        0.0
+      ]
+    },
+    "release_all@50": {
+      "cost_per_lot": [
+        141.0419026047565,
+        8.14973596741823
+      ],
+      "inspection_rate": [
+        0.0,
+        0.0
+      ],
+      "escape_rate": [
+        1.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        1.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        0.0,
+        0.0
+      ]
+    },
+    "rule_tuned@2": {
+      "cost_per_lot": [
+        5.64167610419026,
+        0.3259894386967289
+      ],
+      "inspection_rate": [
+        0.0,
+        0.0
+      ],
+      "escape_rate": [
+        1.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        1.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        0.0,
+        0.0
+      ]
+    },
+    "rule_tuned@5": {
+      "cost_per_lot": [
+        9.166308040770101,
+        0.23474557067188936
+      ],
+      "inspection_rate": [
+        0.1510577576443941,
+        0.005867778354648311
+      ],
+      "escape_rate": [
+        0.3834703872390385,
+        0.046473743870803726
+      ],
+      "lot_escape_rate": [
+        0.8150036351772456,
+        0.014708560260342278
+      ],
+      "full_inspection_rate": [
+        0.11568516421291053,
+        0.006112269119425321
+      ]
+    },
+    "rule_tuned@10": {
+      "cost_per_lot": [
+        14.556172140430352,
+        0.6122744615200361
+      ],
+      "inspection_rate": [
+        0.1510577576443941,
+        0.005867778354648311
+      ],
+      "escape_rate": [
+        0.3834703872390385,
+        0.046473743870803726
+      ],
+      "lot_escape_rate": [
+        0.8150036351772456,
+        0.014708560260342278
+      ],
+      "full_inspection_rate": [
+        0.11568516421291053,
+        0.006112269119425321
+      ]
+    },
+    "rule_tuned@20": {
+      "cost_per_lot": [
+        22.398074745186864,
+        0.7230879959086496
+      ],
+      "inspection_rate": [
+        0.6047338618346546,
+        0.09355176696443597
+      ],
+      "escape_rate": [
+        0.1292989546949709,
+        0.03312596111872354
+      ],
+      "lot_escape_rate": [
+        0.395416737779376,
+        0.07902955007954215
+      ],
+      "full_inspection_rate": [
+        0.3789354473386184,
+        0.05623301655395552
+      ]
+    },
+    "rule_tuned@50": {
+      "cost_per_lot": [
+        25.04286523216308,
+        0.1190129640223524
+      ],
+      "inspection_rate": [
+        0.9970713476783691,
+        0.008131242403217984
+      ],
+      "escape_rate": [
+        0.0008609827803443932,
+        0.002390471426146777
+      ],
+      "lot_escape_rate": [
+        0.0035964912280701754,
+        0.009985460466062239
+      ],
+      "full_inspection_rate": [
+        0.9267836919592298,
+        0.20328106008045
+      ]
+    },
+    "sarsa@2": {
+      "cost_per_lot": [
+        5.139411098527747,
+        0.06509203819025278
+      ],
+      "inspection_rate": [
+        0.11133861834654586,
+        0.005845112645475532
+      ],
+      "escape_rate": [
+        0.41907460944797226,
+        0.05035320416337976
+      ],
+      "lot_escape_rate": [
+        0.8721012372505473,
+        0.015105615058289454
+      ],
+      "full_inspection_rate": [
+        0.06710079275198189,
+        0.008123702724587178
+      ]
+    },
+    "sarsa@5": {
+      "cost_per_lot": [
+        9.397848244620612,
+        0.5258436546617722
+      ],
+      "inspection_rate": [
+        0.16461155152887882,
+        0.04770122284465103
+      ],
+      "escape_rate": [
+        0.376434222202227,
+        0.06981024751854772
+      ],
+      "lot_escape_rate": [
+        0.8143637917312667,
+        0.05037883536107982
+      ],
+      "full_inspection_rate": [
+        0.10753114382785958,
+        0.030868549023299344
+      ]
+    },
+    "sarsa@10": {
+      "cost_per_lot": [
+        15.264439411098527,
+        0.9875398518643465
+      ],
+      "inspection_rate": [
+        0.2722536806342016,
+        0.07609413815411115
+      ],
+      "escape_rate": [
+        0.300368631942186,
+        0.04367245954861811
+      ],
+      "lot_escape_rate": [
+        0.7284720630474972,
+        0.049338711717519794
+      ],
+      "full_inspection_rate": [
+        0.13357870894677237,
+        0.00511497862440121
+      ]
+    },
+    "sarsa@20": {
+      "cost_per_lot": [
+        25.0,
+        0.0
+      ],
+      "inspection_rate": [
+        1.0,
+        0.0
+      ],
+      "escape_rate": [
+        0.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        0.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        1.0,
+        0.0
+      ]
+    },
+    "sarsa@50": {
+      "cost_per_lot": [
+        25.0,
+        0.0
+      ],
+      "inspection_rate": [
+        1.0,
+        0.0
+      ],
+      "escape_rate": [
+        0.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        0.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        1.0,
+        0.0
+      ]
+    },
+    "sarsa:a0.01-500k@2": {
+      "cost_per_lot": [
+        5.097734994337486,
+        0.07821245240087807
+      ],
+      "inspection_rate": [
+        0.10825821064552661,
+        0.009915576870793157
+      ],
+      "escape_rate": [
+        0.4254870901488849,
+        0.055481660542806746
+      ],
+      "lot_escape_rate": [
+        0.8776205426909807,
+        0.020183622952044015
+      ],
+      "full_inspection_rate": [
+        0.06381653454133636,
+        0.011162931961596656
+      ]
+    },
+    "sarsa:a0.01-500k@5": {
+      "cost_per_lot": [
+        9.058210645526612,
+        0.676622207281664
+      ],
+      "inspection_rate": [
+        0.1411506228765572,
+        0.059362200410793375
+      ],
+      "escape_rate": [
+        0.39435413992337187,
+        0.08097803084142327
+      ],
+      "lot_escape_rate": [
+        0.8484203823022343,
+        0.04826348995530693
+      ],
+      "full_inspection_rate": [
+        0.07616081540203852,
+        0.01625691074774044
+      ]
+    },
+    "sarsa:a0.01-500k@10": {
+      "cost_per_lot": [
+        15.881936579841451,
+        0.8219370680507014
+      ],
+      "inspection_rate": [
+        0.34141562853907137,
+        0.11490606270799346
+      ],
+      "escape_rate": [
+        0.2627306980751726,
+        0.0863334931877831
+      ],
+      "lot_escape_rate": [
+        0.6674978621662323,
+        0.1098364645971254
+      ],
+      "full_inspection_rate": [
+        0.14920724801812005,
+        0.0353020408062256
+      ]
+    },
+    "sarsa:a0.01-500k@20": {
+      "cost_per_lot": [
+        25.0,
+        0.0
+      ],
+      "inspection_rate": [
+        1.0,
+        0.0
+      ],
+      "escape_rate": [
+        0.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        0.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        1.0,
+        0.0
+      ]
+    },
+    "sarsa:a0.01-500k@50": {
+      "cost_per_lot": [
+        25.0,
+        0.0
+      ],
+      "inspection_rate": [
+        1.0,
+        0.0
+      ],
+      "escape_rate": [
+        0.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        0.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        1.0,
+        0.0
+      ]
+    },
+    "sprt_tuned@2": {
+      "cost_per_lot": [
+        5.073386183465459,
+        0.07031792416973105
+      ],
+      "inspection_rate": [
+        0.1064643261608154,
+        0.00859196628800019
+      ],
+      "escape_rate": [
+        0.42899604062613433,
+        0.05186368842581626
+      ],
+      "lot_escape_rate": [
+        0.8743645518775157,
+        0.017725499528338455
+      ],
+      "full_inspection_rate": [
+        0.06721404303510758,
+        0.009118562633152435
+      ]
+    },
+    "sprt_tuned@5": {
+      "cost_per_lot": [
+        8.674462061155152,
+        0.24692246752207186
+      ],
+      "inspection_rate": [
+        0.1097304643261608,
+        0.011128813782479484
+      ],
+      "escape_rate": [
+        0.4221454410929627,
+        0.056448957242727575
+      ],
+      "lot_escape_rate": [
+        0.8703335491006797,
+        0.021395688153917004
+      ],
+      "full_inspection_rate": [
+        0.06947904869762174,
+        0.011490264031019774
+      ]
+    },
+    "sprt_tuned@10": {
+      "cost_per_lot": [
+        14.557587768969421,
+        0.5820220003803414
+      ],
+      "inspection_rate": [
+        0.1252480181200453,
+        0.04246031577065771
+      ],
+      "escape_rate": [
+        0.40722461910688723,
+        0.07490755282504286
+      ],
+      "lot_escape_rate": [
+        0.8573116910851617,
+        0.042502322309531985
+      ],
+      "full_inspection_rate": [
+        0.0754246885617214,
+        0.018311853345123624
+      ]
+    },
+    "sprt_tuned@20": {
+      "cost_per_lot": [
+        22.508267270668178,
+        0.6297333513775372
+      ],
+      "inspection_rate": [
+        0.5637961494903738,
+        0.11897487055416625
+      ],
+      "escape_rate": [
+        0.14967440320670472,
+        0.050782112314518305
+      ],
+      "lot_escape_rate": [
+        0.45469910903500227,
+        0.0932008402027048
+      ],
+      "full_inspection_rate": [
+        0.2675537938844847,
+        0.02843513272821146
+      ]
+    },
+    "sprt_tuned@50": {
+      "cost_per_lot": [
+        25.33748584371461,
+        0.163844285739973
+      ],
+      "inspection_rate": [
+        0.968312570781427,
+        0.00138621895424482
+      ],
+      "escape_rate": [
+        0.00803694469233016,
+        0.001321843860845615
+      ],
+      "lot_escape_rate": [
+        0.03535167174270897,
+        0.003981777508369154
+      ],
+      "full_inspection_rate": [
+        0.603907134767837,
+        0.01732773692806005
+      ]
+    }
+  },
+  "bias": {
+    "mc@2": [
+      20.53726727159455,
+      38.143361884190064
+    ],
+    "mc@5": [
+      10.565546589329523,
+      21.284551733732787
+    ],
+    "mc@10": [
+      -0.2767767623722882,
+      12.76837284308616
+    ],
+    "mc@20": [
+      -1.4210854715202004e-13,
+      0.0
+    ],
+    "mc@50": [
+      -1.4210854715202004e-13,
+      0.0
+    ],
+    "sarsa@2": [
+      32.01469154967109,
+      18.45907958408186
+    ],
+    "sarsa@5": [
+      13.461708882601911,
+      15.998738306722421
+    ],
+    "sarsa@10": [
+      9.634331939355125,
+      12.9828171670948
+    ],
+    "sarsa@20": [
+      -1.4210854715202004e-13,
+      0.0
+    ],
+    "sarsa@50": [
+      -1.4210854715202004e-13,
+      0.0
+    ],
+    "qlearning@2": [
+      13.169317788075706,
+      24.314510166262163
+    ],
+    "qlearning@5": [
+      -1.3486697155326661,
+      10.407734053682757
+    ],
+    "qlearning@10": [
+      -4.910307154105966,
+      6.782964813595186
+    ],
+    "qlearning@20": [
+      -5.6701314429551335,
+      3.7497740096911736
+    ],
+    "qlearning@50": [
+      -2.726674921830523,
+      0.774945428666055
+    ],
+    "double_q@2": [
+      10.618194826894873,
+      16.008591226525958
+    ],
+    "double_q@5": [
+      11.404208020833234,
+      22.518929845710645
+    ],
+    "double_q@10": [
+      3.5139391861496305,
+      6.188674110677011
+    ],
+    "double_q@20": [
+      -1.4210854715202004e-13,
+      0.0
+    ],
+    "double_q@50": [
+      -0.07886229927445357,
+      0.2189568448048055
+    ]
+  },
+  "deep_policy_reinforce": {
+    "first_action_by_prior_bin": {
+      "0.013": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "0.026": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "0.032": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "0.045": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "0.054": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "0.060": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "0.086": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "0.105": [
+        0.21518987341772153,
+        0.5,
+        0.2848101265822785
+      ]
+    },
+    "full_inspection_by_first_pattern": {
+      "none": {
+        "n": 83,
+        "full": 1.0,
+        "mean_inspected": 25.0
+      },
+      "Edge-Ring": {
+        "n": 30,
+        "full": 1.0,
+        "mean_inspected": 25.0
+      }
+    }
+  },
+  "deep_policy_dqn": {
+    "first_action_by_prior_bin": {
+      "0.013": [
+        0.0,
+        1.0
+      ],
+      "0.026": [
+        0.0,
+        1.0
+      ],
+      "0.032": [
+        0.0,
+        1.0
+      ],
+      "0.045": [
+        0.0,
+        1.0
+      ],
+      "0.054": [
+        0.012987012987012988,
+        0.987012987012987
+      ],
+      "0.060": [
+        0.12582781456953643,
+        0.8741721854304636
+      ],
+      "0.086": [
+        0.9846153846153847,
+        0.015384615384615385
+      ],
+      "0.105": [
+        0.9746835443037974,
+        0.02531645569620253
+      ]
+    },
+    "full_inspection_by_first_pattern": {
+      "none": {
+        "n": 642,
+        "full": 0.2336448598130841,
+        "mean_inspected": 10.074766355140186
+      },
+      "Center": {
+        "n": 24,
+        "full": 0.5833333333333334,
+        "mean_inspected": 15.833333333333334
+      },
+      "Loc": {
+        "n": 24,
+        "full": 0.8333333333333334,
+        "mean_inspected": 22.0
+      },
+      "Edge-Loc": {
+        "n": 36,
+        "full": 0.8611111111111112,
+        "mean_inspected": 21.88888888888889
+      },
+      "Edge-Ring": {
+        "n": 215,
+        "full": 0.9906976744186047,
+        "mean_inspected": 24.865116279069767
+      }
+    }
+  },
+  "deep_policy_a2c": {
+    "first_action_by_prior_bin": {
+      "0.013": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "0.026": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "0.032": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "0.045": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "0.054": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "0.060": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "0.086": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "0.105": [
+        0.22784810126582278,
+        0.31645569620253167,
+        0.45569620253164556
+      ]
+    },
+    "full_inspection_by_first_pattern": {
+      "none": {
+        "n": 120,
+        "full": 0.18333333333333332,
+        "mean_inspected": 5.675
+      }
+    }
+  },
+  "failrate": [
+    {
+      "method": "검사 안 함",
+      "key": "release_all",
+      "ratio": 2.0,
+      "cost_mean": 4.294509533654951,
+      "cost_ci95": 0.1056124559805104,
+      "vs_dp_empirical_pct": 3.475868102306387
+    },
+    {
+      "method": "검사 안 함",
+      "key": "release_all",
+      "ratio": 5.0,
+      "cost_mean": 10.736273834137375,
+      "cost_ci95": 0.2640311399512766,
+      "vs_dp_empirical_pct": 66.49098785794436
+    },
+    {
+      "method": "검사 안 함",
+      "key": "release_all",
+      "ratio": 10.0,
+      "cost_mean": 21.47254766827475,
+      "cost_ci95": 0.5280622799025532,
+      "vs_dp_empirical_pct": 132.047376832798
+    },
+    {
+      "method": "검사 안 함",
+      "key": "release_all",
+      "ratio": 20.0,
+      "cost_mean": 42.9450953365495,
+      "cost_ci95": 1.0561245598051063,
+      "vs_dp_empirical_pct": 235.1074731278931
+    },
+    {
+      "method": "검사 안 함",
+      "key": "release_all",
+      "ratio": 50.0,
+      "cost_mean": 107.36273834137378,
+      "cost_ci95": 2.640311399512763,
+      "vs_dp_empirical_pct": 482.6305338242635
+    },
+    {
+      "method": "전수 검사",
+      "key": "full_inspection",
+      "ratio": 2.0,
+      "cost_mean": 25.0,
+      "cost_ci95": 0.0,
+      "vs_dp_empirical_pct": 502.5788545678197
+    },
+    {
+      "method": "전수 검사",
+      "key": "full_inspection",
+      "ratio": 5.0,
+      "cost_mean": 25.0,
+      "cost_ci95": 0.0,
+      "vs_dp_empirical_pct": 287.86720683829634
+    },
+    {
+      "method": "전수 검사",
+      "key": "full_inspection",
+      "ratio": 10.0,
+      "cost_mean": 25.0,
+      "cost_ci95": 0.0,
+      "vs_dp_empirical_pct": 170.2544960367838
+    },
+    {
+      "method": "전수 검사",
+      "key": "full_inspection",
+      "ratio": 20.0,
+      "cost_mean": 25.0,
+      "cost_ci95": 0.0,
+      "vs_dp_empirical_pct": 95.12899903124193
+    },
+    {
+      "method": "전수 검사",
+      "key": "full_inspection",
+      "ratio": 50.0,
+      "cost_mean": 25.0,
+      "cost_ci95": 0.0,
+      "vs_dp_empirical_pct": 35.6768456188146
+    },
+    {
+      "method": "고정 3장 (반응 없음)",
+      "key": "monitor:k3",
+      "ratio": 2.0,
+      "cost_mean": 6.77799218929474,
+      "cost_ci95": 0.09494303402803596,
+      "vs_dp_empirical_pct": 63.33922497649462
+    },
+    {
+      "method": "고정 3장 (반응 없음)",
+      "key": "monitor:k3",
+      "ratio": 5.0,
+      "cost_mean": 12.444980473236848,
+      "cost_ci95": 0.23735758507008925,
+      "vs_dp_empirical_pct": 93.00944614578681
+    },
+    {
+      "method": "고정 3장 (반응 없음)",
+      "key": "monitor:k3",
+      "ratio": 10.0,
+      "cost_mean": 21.889960946473696,
+      "cost_ci95": 0.4747151701401785,
+      "vs_dp_empirical_pct": 136.5689990269228
+    },
+    {
+      "method": "고정 3장 (반응 없음)",
+      "key": "monitor:k3",
+      "ratio": 20.0,
+      "cost_mean": 40.7799218929474,
+      "cost_ci95": 0.949430340280357,
+      "vs_dp_empirical_pct": 218.22025014419896
+    },
+    {
+      "method": "고정 3장 (반응 없음)",
+      "key": "monitor:k3",
+      "ratio": 50.0,
+      "cost_mean": 97.44980473236849,
+      "cost_ci95": 2.373575850700894,
+      "vs_dp_empirical_pct": 428.8406959026315
+    },
+    {
+      "method": "무작위 1장 + 보류",
+      "key": "random_k:k1",
+      "ratio": 2.0,
+      "cost_mean": 4.4681139444061575,
+      "cost_ci95": 0.13750525766735291,
+      "vs_dp_empirical_pct": 7.64822448667672
+    },
+    {
+      "method": "무작위 1장 + 보류",
+      "key": "random_k:k1",
+      "ratio": 5.0,
+      "cost_mean": 6.561118768665288,
+      "cost_ci95": 0.2766802997309626,
+      "vs_dp_empirical_pct": 1.7023378071379813
+    },
+    {
+      "method": "무작위 1장 + 보류",
+      "key": "random_k:k1",
+      "ratio": 10.0,
+      "cost_mean": 10.049460142430508,
+      "cost_ci95": 0.5098279649947733,
+      "vs_dp_empirical_pct": 8.551093781368971
+    },
+    {
+      "method": "무작위 1장 + 보류",
+      "key": "random_k:k1",
+      "ratio": 20.0,
+      "cost_mean": 17.026142889960948,
+      "cost_ci95": 0.9767497012747202,
+      "vs_dp_empirical_pct": 32.80985864701631
+    },
+    {
+      "method": "무작위 1장 + 보류",
+      "key": "random_k:k1",
+      "ratio": 50.0,
+      "cost_mean": 37.95619113255226,
+      "cost_ci95": 2.378097686046823,
+      "vs_dp_empirical_pct": 105.95403611021952
+    },
+    {
+      "method": "무작위 3장 + 보류",
+      "key": "random_k:k3",
+      "ratio": 2.0,
+      "cost_mean": 6.700183781300252,
+      "cost_ci95": 0.1337980802873155,
+      "vs_dp_empirical_pct": 61.456161210034125
+    },
+    {
+      "method": "무작위 3장 + 보류",
+      "key": "random_k:k3",
+      "ratio": 5.0,
+      "cost_mean": 7.763278198943257,
+      "cost_ci95": 0.18930551117269453,
+      "vs_dp_empirical_pct": 20.394205440077727
+    },
+    {
+      "method": "무작위 3장 + 보류",
+      "key": "random_k:k3",
+      "ratio": 10.0,
+      "cost_mean": 9.535102228348265,
+      "cost_ci95": 0.288783898198218,
+      "vs_dp_empirical_pct": 3.0226536526732994
+    },
+    {
+      "method": "무작위 3장 + 보류",
+      "key": "random_k:k3",
+      "ratio": 20.0,
+      "cost_mean": 13.07875028715828,
+      "cost_ci95": 0.49474444375311644,
+      "vs_dp_empirical_pct": 2.007739161265092
+    },
+    {
+      "method": "무작위 3장 + 보류",
+      "key": "random_k:k3",
+      "ratio": 50.0,
+      "cost_mean": 23.70969446358833,
+      "cost_ci95": 1.1220312938058148,
+      "vs_dp_empirical_pct": 28.599952082668988
+    },
+    {
+      "method": "무작위 5장 + 보류",
+      "key": "random_k:k5",
+      "ratio": 2.0,
+      "cost_mean": 8.782793475763842,
+      "cost_ci95": 0.15108973996767766,
+      "vs_dp_empirical_pct": 111.65035971587383
+    },
+    {
+      "method": "무작위 5장 + 보류",
+      "key": "random_k:k5",
+      "ratio": 5.0,
+      "cost_mean": 9.471801056742475,
+      "cost_ci95": 0.16739115683595834,
+      "vs_dp_empirical_pct": 46.91185890903326
+    },
+    {
+      "method": "무작위 5장 + 보류",
+      "key": "random_k:k5",
+      "ratio": 10.0,
+      "cost_mean": 10.620147025040202,
+      "cost_ci95": 0.21336800337634765,
+      "vs_dp_empirical_pct": 14.77057988321262
+    },
+    {
+      "method": "무작위 5장 + 보류",
+      "key": "random_k:k5",
+      "ratio": 20.0,
+      "cost_mean": 12.916838961635653,
+      "cost_ci95": 0.3372505740792321,
+      "vs_dp_empirical_pct": 0.7726624861883913
+    },
+    {
+      "method": "무작위 5장 + 보류",
+      "key": "random_k:k5",
+      "ratio": 50.0,
+      "cost_mean": 19.806914771422008,
+      "cost_ci95": 0.764181101206712,
+      "vs_dp_empirical_pct": 7.442653011017716
+    },
+    {
+      "method": "1·13·25번 + 보류",
+      "key": "fixed_slots:1-13-25",
+      "ratio": 2.0,
+      "cost_mean": 6.835056283023202,
+      "cost_ci95": 0.12558675638509487,
+      "vs_dp_empirical_pct": 64.70618238519778
+    },
+    {
+      "method": "1·13·25번 + 보류",
+      "key": "fixed_slots:1-13-25",
+      "ratio": 5.0,
+      "cost_mean": 7.823753733057662,
+      "cost_ci95": 0.15780520869848738,
+      "vs_dp_empirical_pct": 21.33796902231643
+    },
+    {
+      "method": "1·13·25번 + 보류",
+      "key": "fixed_slots:1-13-25",
+      "ratio": 10.0,
+      "cost_mean": 9.471582816448429,
+      "cost_ci95": 0.263133671455314,
+      "vs_dp_empirical_pct": 2.3423908660450543
+    },
+    {
+      "method": "1·13·25번 + 보류",
+      "key": "fixed_slots:1-13-25",
+      "ratio": 20.0,
+      "cost_mean": 12.767240983229955,
+      "cost_ci95": 0.5168277014864939,
+      "vs_dp_empirical_pct": -0.4211989317805087
+    },
+    {
+      "method": "1·13·25번 + 보류",
+      "key": "fixed_slots:1-13-25",
+      "ratio": 50.0,
+      "cost_mean": 22.654215483574543,
+      "cost_ci95": 1.316931408281307,
+      "vs_dp_empirical_pct": 22.858156276337656
+    },
+    {
+      "method": "규칙 (m장, r개) 튜닝",
+      "key": "rule_tuned",
+      "ratio": 2.0,
+      "cost_mean": 4.294509533654951,
+      "cost_ci95": 0.1056124559805104,
+      "vs_dp_empirical_pct": 3.475868102306387
+    },
+    {
+      "method": "규칙 (m장, r개) 튜닝",
+      "key": "rule_tuned",
+      "ratio": 5.0,
+      "cost_mean": 6.561118768665288,
+      "cost_ci95": 0.2766802997309626,
+      "vs_dp_empirical_pct": 1.7023378071379813
+    },
+    {
+      "method": "규칙 (m장, r개) 튜닝",
+      "key": "rule_tuned",
+      "ratio": 10.0,
+      "cost_mean": 9.314966689639329,
+      "cost_ci95": 0.32924973765278825,
+      "vs_dp_empirical_pct": 0.6331144482410211
+    },
+    {
+      "method": "규칙 (m장, r개) 튜닝",
+      "key": "rule_tuned",
+      "ratio": 20.0,
+      "cost_mean": 12.834562370778775,
+      "cost_ci95": 0.470853833532283,
+      "vs_dp_empirical_pct": 0.10382212010155101
+    },
+    {
+      "method": "규칙 (m장, r개) 튜닝",
+      "key": "rule_tuned",
+      "ratio": 50.0,
+      "cost_mean": 18.487353549276364,
+      "cost_ci95": 0.44673055042767,
+      "vs_dp_empirical_pct": 0.30044597988792
+    },
+    {
+      "method": "SPRT 튜닝",
+      "key": "sprt_tuned",
+      "ratio": 2.0,
+      "cost_mean": 4.244624396967609,
+      "cost_ci95": 0.12136249536753174,
+      "vs_dp_empirical_pct": 2.2664405230251594
+    },
+    {
+      "method": "SPRT 튜닝",
+      "key": "sprt_tuned",
+      "ratio": 5.0,
+      "cost_mean": 6.474419940271076,
+      "cost_ci95": 0.28027025067285877,
+      "vs_dp_empirical_pct": 0.35603545243433565
+    },
+    {
+      "method": "SPRT 튜닝",
+      "key": "sprt_tuned",
+      "ratio": 10.0,
+      "cost_mean": 9.352193889271767,
+      "cost_ci95": 0.3285001583333076,
+      "vs_dp_empirical_pct": 1.0415164077856298
+    },
+    {
+      "method": "SPRT 튜닝",
+      "key": "sprt_tuned",
+      "ratio": 20.0,
+      "cost_mean": 12.834562370778775,
+      "cost_ci95": 0.470853833532283,
+      "vs_dp_empirical_pct": 0.10382212010155101
+    },
+    {
+      "method": "SPRT 튜닝",
+      "key": "sprt_tuned",
+      "ratio": 50.0,
+      "cost_mean": 18.433494141971057,
+      "cost_ci95": 0.5550777751309809,
+      "vs_dp_empirical_pct": 0.0012079989766267119
+    },
+    {
+      "method": "DP (독립 이항)",
+      "key": "dp_binomial",
+      "ratio": 2.0,
+      "cost_mean": 4.294509533654951,
+      "cost_ci95": 0.1056124559805104,
+      "vs_dp_empirical_pct": 3.475868102306387
+    },
+    {
+      "method": "DP (독립 이항)",
+      "key": "dp_binomial",
+      "ratio": 5.0,
+      "cost_mean": 10.736273834137375,
+      "cost_ci95": 0.2640311399512766,
+      "vs_dp_empirical_pct": 66.49098785794436
+    },
+    {
+      "method": "DP (독립 이항)",
+      "key": "dp_binomial",
+      "ratio": 10.0,
+      "cost_mean": 21.47254766827475,
+      "cost_ci95": 0.5280622799025532,
+      "vs_dp_empirical_pct": 132.047376832798
+    },
+    {
+      "method": "DP (독립 이항)",
+      "key": "dp_binomial",
+      "ratio": 20.0,
+      "cost_mean": 25.0,
+      "cost_ci95": 0.0,
+      "vs_dp_empirical_pct": 95.12899903124193
+    },
+    {
+      "method": "DP (독립 이항)",
+      "key": "dp_binomial",
+      "ratio": 50.0,
+      "cost_mean": 25.0,
+      "cost_ci95": 0.0,
+      "vs_dp_empirical_pct": 35.6768456188146
+    },
+    {
+      "method": "DP (베타-이항)",
+      "key": "dp_betabinom",
+      "ratio": 2.0,
+      "cost_mean": 4.151458764070755,
+      "cost_ci95": 0.11888071294806549,
+      "vs_dp_empirical_pct": 0.021517585698409558
+    },
+    {
+      "method": "DP (베타-이항)",
+      "key": "dp_betabinom",
+      "ratio": 5.0,
+      "cost_mean": 6.78263266712612,
+      "cost_ci95": 0.18797539191198118,
+      "vs_dp_empirical_pct": 5.171722007047679
+    },
+    {
+      "method": "DP (베타-이항)",
+      "key": "dp_betabinom",
+      "ratio": 10.0,
+      "cost_mean": 9.453193200091892,
+      "cost_ci95": 0.27075706525689774,
+      "vs_dp_empirical_pct": 2.140767413441851
+    },
+    {
+      "method": "DP (베타-이항)",
+      "key": "dp_betabinom",
+      "ratio": 20.0,
+      "cost_mean": 12.908178267861246,
+      "cost_ci95": 0.34304370118542193,
+      "vs_dp_empirical_pct": 0.7039836236606267
+    },
+    {
+      "method": "DP (베타-이항)",
+      "key": "dp_betabinom",
+      "ratio": 50.0,
+      "cost_mean": 18.40497358143809,
+      "cost_ci95": 0.535017074114767,
+      "vs_dp_empirical_pct": -0.15269727768716823
+    },
+    {
+      "method": "DP (경험적 사전)",
+      "key": "dp_empirical",
+      "ratio": 2.0,
+      "cost_mean": 4.15057431656329,
+      "cost_ci95": 0.11941454500375567,
+      "vs_dp_empirical_pct": 0.0
+    },
+    {
+      "method": "DP (경험적 사전)",
+      "key": "dp_empirical",
+      "ratio": 5.0,
+      "cost_mean": 6.4513094417643,
+      "cost_ci95": 0.27247102127778156,
+      "vs_dp_empirical_pct": 0.0
+    },
+    {
+      "method": "DP (경험적 사전)",
+      "key": "dp_empirical",
+      "ratio": 10.0,
+      "cost_mean": 9.256237077877326,
+      "cost_ci95": 0.3199927288980002,
+      "vs_dp_empirical_pct": 0.0
+    },
+    {
+      "method": "DP (경험적 사전)",
+      "key": "dp_empirical",
+      "ratio": 20.0,
+      "cost_mean": 12.821341603491845,
+      "cost_ci95": 0.4749522608636513,
+      "vs_dp_empirical_pct": 0.0
+    },
+    {
+      "method": "DP (경험적 사전)",
+      "key": "dp_empirical",
+      "ratio": 50.0,
+      "cost_mean": 18.43227659085688,
+      "cost_ci95": 0.4638924079196122,
+      "vs_dp_empirical_pct": 0.0
+    },
+    {
+      "method": "DP (제품 위험군 4)",
+      "key": "dp_product",
+      "ratio": 2.0,
+      "cost_mean": 3.4723294279807027,
+      "cost_ci95": 0.1296098077605265,
+      "vs_dp_empirical_pct": -16.351376781215812
+    },
+    {
+      "method": "DP (제품 위험군 4)",
+      "key": "dp_product",
+      "ratio": 5.0,
+      "cost_mean": 5.678325292901448,
+      "cost_ci95": 0.21401642990160893,
+      "vs_dp_empirical_pct": -11.970869225623488
+    },
+    {
+      "method": "DP (제품 위험군 4)",
+      "key": "dp_product",
+      "ratio": 10.0,
+      "cost_mean": 7.742258212726855,
+      "cost_ci95": 0.29174828891889387,
+      "vs_dp_empirical_pct": -16.360233836691254
+    },
+    {
+      "method": "DP (제품 위험군 4)",
+      "key": "dp_product",
+      "ratio": 20.0,
+      "cost_mean": 10.278003675626005,
+      "cost_ci95": 0.3583040398700639,
+      "vs_dp_empirical_pct": -19.83125632741687
+    },
+    {
+      "method": "DP (제품 위험군 4)",
+      "key": "dp_product",
+      "ratio": 50.0,
+      "cost_mean": 14.3728003675626,
+      "cost_ci95": 0.4069251687604604,
+      "vs_dp_empirical_pct": -22.025829071630376
+    },
+    {
+      "method": "MC control",
+      "key": "mc",
+      "ratio": 2.0,
+      "cost_mean": 4.325476682747531,
+      "cost_ci95": 0.11666526870962231,
+      "vs_dp_empirical_pct": 4.227397782989901
+    },
+    {
+      "method": "MC control",
+      "key": "mc",
+      "ratio": 5.0,
+      "cost_mean": 6.767045715598438,
+      "cost_ci95": 0.8324844728390564,
+      "vs_dp_empirical_pct": 4.726858899326155
+    },
+    {
+      "method": "MC control",
+      "key": "mc",
+      "ratio": 10.0,
+      "cost_mean": 12.847312198483802,
+      "cost_ci95": 8.491269667581955,
+      "vs_dp_empirical_pct": 38.92093103511952
+    },
+    {
+      "method": "MC control",
+      "key": "mc",
+      "ratio": 20.0,
+      "cost_mean": 25.0,
+      "cost_ci95": 0.0,
+      "vs_dp_empirical_pct": 95.12899903124193
+    },
+    {
+      "method": "MC control",
+      "key": "mc",
+      "ratio": 50.0,
+      "cost_mean": 25.0,
+      "cost_ci95": 0.0,
+      "vs_dp_empirical_pct": 35.6768456188146
+    },
+    {
+      "method": "SARSA",
+      "key": "sarsa",
+      "ratio": 2.0,
+      "cost_mean": 4.259832299563518,
+      "cost_ci95": 0.09662675845325679,
+      "vs_dp_empirical_pct": 2.6456557864348618
+    },
+    {
+      "method": "SARSA",
+      "key": "sarsa",
+      "ratio": 5.0,
+      "cost_mean": 6.9547323684815066,
+      "cost_ci95": 0.6605212666320978,
+      "vs_dp_empirical_pct": 7.872079506093828
+    },
+    {
+      "method": "SARSA",
+      "key": "sarsa",
+      "ratio": 10.0,
+      "cost_mean": 9.851355387089363,
+      "cost_ci95": 1.2092538012640368,
+      "vs_dp_empirical_pct": 6.355829664493076
+    },
+    {
+      "method": "SARSA",
+      "key": "sarsa",
+      "ratio": 20.0,
+      "cost_mean": 20.5864001837813,
+      "cost_ci95": 7.524406789163583,
+      "vs_dp_empirical_pct": 60.71597313810669
+    },
+    {
+      "method": "SARSA",
+      "key": "sarsa",
+      "ratio": 50.0,
+      "cost_mean": 25.0,
+      "cost_ci95": 0.0,
+      "vs_dp_empirical_pct": 35.6768456188146
+    },
+    {
+      "method": "Q-learning",
+      "key": "qlearning",
+      "ratio": 2.0,
+      "cost_mean": 5.177486790719044,
+      "cost_ci95": 0.0919687962875555,
+      "vs_dp_empirical_pct": 24.762192786224496
+    },
+    {
+      "method": "Q-learning",
+      "key": "qlearning",
+      "ratio": 5.0,
+      "cost_mean": 7.2407075580059725,
+      "cost_ci95": 0.9229664730214452,
+      "vs_dp_empirical_pct": 12.301961581922257
+    },
+    {
+      "method": "Q-learning",
+      "key": "qlearning",
+      "ratio": 10.0,
+      "cost_mean": 11.363714679531359,
+      "cost_ci95": 1.8887776883297571,
+      "vs_dp_empirical_pct": 22.820565569291613
+    },
+    {
+      "method": "Q-learning",
+      "key": "qlearning",
+      "ratio": 20.0,
+      "cost_mean": 15.21100390535263,
+      "cost_ci95": 2.167309183385482,
+      "vs_dp_empirical_pct": 18.7931860245125
+    },
+    {
+      "method": "Q-learning",
+      "key": "qlearning",
+      "ratio": 50.0,
+      "cost_mean": 19.006811394440614,
+      "cost_ci95": 0.5932389326124166,
+      "vs_dp_empirical_pct": 3.158182483692884
+    },
+    {
+      "method": "Double Q-learning",
+      "key": "double_q",
+      "ratio": 2.0,
+      "cost_mean": 4.42995635194119,
+      "cost_ci95": 0.4630162028085371,
+      "vs_dp_empirical_pct": 6.792397841012887
+    },
+    {
+      "method": "Double Q-learning",
+      "key": "double_q",
+      "ratio": 5.0,
+      "cost_mean": 7.0476567884217785,
+      "cost_ci95": 0.796821214675462,
+      "vs_dp_empirical_pct": 9.113830546081264
+    },
+    {
+      "method": "Double Q-learning",
+      "key": "double_q",
+      "ratio": 10.0,
+      "cost_mean": 9.472719963243739,
+      "cost_ci95": 0.3921266673655982,
+      "vs_dp_empirical_pct": 2.3416098100352833
+    },
+    {
+      "method": "Double Q-learning",
+      "key": "double_q",
+      "ratio": 20.0,
+      "cost_mean": 25.0,
+      "cost_ci95": 0.0,
+      "vs_dp_empirical_pct": 95.12899903124193
+    },
+    {
+      "method": "Double Q-learning",
+      "key": "double_q",
+      "ratio": 50.0,
+      "cost_mean": 25.0,
+      "cost_ci95": 0.0,
+      "vs_dp_empirical_pct": 35.6768456188146
+    },
+    {
+      "method": "MC control (α 0.01, 50만)",
+      "key": "mc:a0.01-500k",
+      "ratio": 2.0,
+      "cost_mean": 4.253066850447967,
+      "cost_ci95": 0.09565163810652536,
+      "vs_dp_empirical_pct": 2.4871929384699953
+    },
+    {
+      "method": "MC control (α 0.01, 50만)",
+      "key": "mc:a0.01-500k",
+      "ratio": 5.0,
+      "cost_mean": 6.835584654261429,
+      "cost_ci95": 0.16114091972739655,
+      "vs_dp_empirical_pct": 6.05427018727521
+    },
+    {
+      "method": "MC control (α 0.01, 50만)",
+      "key": "mc:a0.01-500k",
+      "ratio": 10.0,
+      "cost_mean": 9.65835056283023,
+      "cost_ci95": 0.24729664173664584,
+      "vs_dp_empirical_pct": 4.391616596262584
+    },
+    {
+      "method": "MC control (α 0.01, 50만)",
+      "key": "mc:a0.01-500k",
+      "ratio": 20.0,
+      "cost_mean": 13.03225361819435,
+      "cost_ci95": 0.637379559191787,
+      "vs_dp_empirical_pct": 1.6561784496167895
+    },
+    {
+      "method": "MC control (α 0.01, 50만)",
+      "key": "mc:a0.01-500k",
+      "ratio": 50.0,
+      "cost_mean": 25.0,
+      "cost_ci95": 0.0,
+      "vs_dp_empirical_pct": 35.6768456188146
+    },
+    {
+      "method": "SARSA (α 0.01, 50만)",
+      "key": "sarsa:a0.01-500k",
+      "ratio": 2.0,
+      "cost_mean": 4.284838042729152,
+      "cost_ci95": 0.21716968023163546,
+      "vs_dp_empirical_pct": 3.204174358625354
+    },
+    {
+      "method": "SARSA (α 0.01, 50만)",
+      "key": "sarsa:a0.01-500k",
+      "ratio": 5.0,
+      "cost_mean": 7.080013783597519,
+      "cost_ci95": 0.5905311877265069,
+      "vs_dp_empirical_pct": 9.914134379250422
+    },
+    {
+      "method": "SARSA (α 0.01, 50만)",
+      "key": "sarsa:a0.01-500k",
+      "ratio": 10.0,
+      "cost_mean": 10.044256834367102,
+      "cost_ci95": 0.8282807179196633,
+      "vs_dp_empirical_pct": 8.536087669390193
+    },
+    {
+      "method": "SARSA (α 0.01, 50만)",
+      "key": "sarsa:a0.01-500k",
+      "ratio": 20.0,
+      "cost_mean": 13.16466804502642,
+      "cost_ci95": 0.9057663725530221,
+      "vs_dp_empirical_pct": 2.671956098645385
+    },
+    {
+      "method": "SARSA (α 0.01, 50만)",
+      "key": "sarsa:a0.01-500k",
+      "ratio": 50.0,
+      "cost_mean": 23.718722719963246,
+      "cost_ci95": 3.557396032559194,
+      "vs_dp_empirical_pct": 28.672085687638933
+    },
+    {
+      "method": "Q-learning (α 0.01, 50만)",
+      "key": "qlearning:a0.01-500k",
+      "ratio": 2.0,
+      "cost_mean": 4.45109120147025,
+      "cost_ci95": 0.44217803564999636,
+      "vs_dp_empirical_pct": 7.291030660997405
+    },
+    {
+      "method": "Q-learning (α 0.01, 50만)",
+      "key": "qlearning:a0.01-500k",
+      "ratio": 5.0,
+      "cost_mean": 6.962485642085918,
+      "cost_ci95": 0.5744453218472139,
+      "vs_dp_empirical_pct": 7.9671547449142235
+    },
+    {
+      "method": "Q-learning (α 0.01, 50만)",
+      "key": "qlearning:a0.01-500k",
+      "ratio": 10.0,
+      "cost_mean": 10.318240294050081,
+      "cost_ci95": 0.7822955964153329,
+      "vs_dp_empirical_pct": 11.5037630390738
+    },
+    {
+      "method": "Q-learning (α 0.01, 50만)",
+      "key": "qlearning:a0.01-500k",
+      "ratio": 20.0,
+      "cost_mean": 13.760843096714911,
+      "cost_ci95": 0.597924166314717,
+      "vs_dp_empirical_pct": 7.477964047158022
+    },
+    {
+      "method": "Q-learning (α 0.01, 50만)",
+      "key": "qlearning:a0.01-500k",
+      "ratio": 50.0,
+      "cost_mean": 19.4776016540317,
+      "cost_ci95": 1.3414924252889018,
+      "vs_dp_empirical_pct": 5.680718823857016
+    },
+    {
+      "method": "Double Q (α 0.01, 50만)",
+      "key": "double_q:a0.01-500k",
+      "ratio": 2.0,
+      "cost_mean": 4.282804962095107,
+      "cost_ci95": 0.1554935365726399,
+      "vs_dp_empirical_pct": 3.177760955350828
+    },
+    {
+      "method": "Double Q (α 0.01, 50만)",
+      "key": "double_q:a0.01-500k",
+      "ratio": 5.0,
+      "cost_mean": 7.220468642315645,
+      "cost_ci95": 0.7042424337487351,
+      "vs_dp_empirical_pct": 12.010717050580988
+    },
+    {
+      "method": "Double Q (α 0.01, 50만)",
+      "key": "double_q:a0.01-500k",
+      "ratio": 10.0,
+      "cost_mean": 9.60240064323455,
+      "cost_ci95": 0.42418736140638535,
+      "vs_dp_empirical_pct": 3.7665169416471445
+    },
+    {
+      "method": "Double Q (α 0.01, 50만)",
+      "key": "double_q:a0.01-500k",
+      "ratio": 20.0,
+      "cost_mean": 13.320985527222604,
+      "cost_ci95": 0.9599105274546025,
+      "vs_dp_empirical_pct": 3.8571394370705208
+    },
+    {
+      "method": "Double Q (α 0.01, 50만)",
+      "key": "double_q:a0.01-500k",
+      "ratio": 50.0,
+      "cost_mean": 25.0,
+      "cost_ci95": 0.0,
+      "vs_dp_empirical_pct": 35.6768456188146
+    },
+    {
+      "method": "DQN (확장 state)",
+      "key": "dqn",
+      "ratio": 2.0,
+      "cost_mean": 3.365747760165403,
+      "cost_ci95": 0.11640517328881136,
+      "vs_dp_empirical_pct": -18.907017962506266
+    },
+    {
+      "method": "DQN (확장 state)",
+      "key": "dqn",
+      "ratio": 5.0,
+      "cost_mean": 5.618986905582356,
+      "cost_ci95": 0.22944214175767044,
+      "vs_dp_empirical_pct": -12.895736563413346
+    },
+    {
+      "method": "DQN (확장 state)",
+      "key": "dqn",
+      "ratio": 10.0,
+      "cost_mean": 9.003790489317712,
+      "cost_ci95": 0.2732731483720335,
+      "vs_dp_empirical_pct": -2.7161932232074992
+    },
+    {
+      "method": "DQN (확장 state)",
+      "key": "dqn",
+      "ratio": 20.0,
+      "cost_mean": 11.720939581897541,
+      "cost_ci95": 1.638540276215457,
+      "vs_dp_empirical_pct": -8.391841165292208
+    },
+    {
+      "method": "DQN (확장 state)",
+      "key": "dqn",
+      "ratio": 50.0,
+      "cost_mean": 13.97638410291753,
+      "cost_ci95": 2.5257094561274864,
+      "vs_dp_empirical_pct": -24.16377921781152
+    },
+    {
+      "method": "REINFORCE (확장 state)",
+      "key": "reinforce",
+      "ratio": 2.0,
+      "cost_mean": 4.294509533654951,
+      "cost_ci95": 0.1056124559805104,
+      "vs_dp_empirical_pct": 3.475868102306387
+    },
+    {
+      "method": "REINFORCE (확장 state)",
+      "key": "reinforce",
+      "ratio": 5.0,
+      "cost_mean": 5.580323914541696,
+      "cost_ci95": 0.2609597248839966,
+      "vs_dp_empirical_pct": -13.486839668284484
+    },
+    {
+      "method": "REINFORCE (확장 state)",
+      "key": "reinforce",
+      "ratio": 10.0,
+      "cost_mean": 7.441109579600277,
+      "cost_ci95": 0.2967142902650342,
+      "vs_dp_empirical_pct": -19.612815634871513
+    },
+    {
+      "method": "REINFORCE (확장 state)",
+      "key": "reinforce",
+      "ratio": 20.0,
+      "cost_mean": 9.251240523776705,
+      "cost_ci95": 0.3331862236389702,
+      "vs_dp_empirical_pct": -27.837891047013226
+    },
+    {
+      "method": "REINFORCE (확장 state)",
+      "key": "reinforce",
+      "ratio": 50.0,
+      "cost_mean": 12.152986446129106,
+      "cost_ci95": 0.4191654896013287,
+      "vs_dp_empirical_pct": -34.06783070278892
+    },
+    {
+      "method": "A2C (확장 state)",
+      "key": "a2c",
+      "ratio": 2.0,
+      "cost_mean": 4.294509533654951,
+      "cost_ci95": 0.1056124559805104,
+      "vs_dp_empirical_pct": 3.475868102306387
+    },
+    {
+      "method": "A2C (확장 state)",
+      "key": "a2c",
+      "ratio": 5.0,
+      "cost_mean": 5.639467034229267,
+      "cost_ci95": 0.21295359875729877,
+      "vs_dp_empirical_pct": -12.570383568354458
+    },
+    {
+      "method": "A2C (확장 state)",
+      "key": "a2c",
+      "ratio": 10.0,
+      "cost_mean": 7.893119687571788,
+      "cost_ci95": 0.9291764042740678,
+      "vs_dp_empirical_pct": -14.848380885792546
+    },
+    {
+      "method": "A2C (확장 state)",
+      "key": "a2c",
+      "ratio": 20.0,
+      "cost_mean": 10.338973121984838,
+      "cost_ci95": 1.248892985610769,
+      "vs_dp_empirical_pct": -19.39089870623885
+    },
+    {
+      "method": "A2C (확장 state)",
+      "key": "a2c",
+      "ratio": 50.0,
+      "cost_mean": 14.617378819205147,
+      "cost_ci95": 1.3295338839977748,
+      "vs_dp_empirical_pct": -20.732466015194813
+    }
+  ],
+  "failrate_vs_dp_product": [
+    {
+      "key": "a2c",
+      "ratio": 2.0,
+      "rel_mean": 23.709891712462927,
+      "rel_ci": 1.846740741820184,
+      "n": 5
+    },
+    {
+      "key": "a2c",
+      "ratio": 5.0,
+      "rel_mean": -0.6834892672963666,
+      "rel_ci": 0.6287826882631141,
+      "n": 5
+    },
+    {
+      "key": "a2c",
+      "ratio": 10.0,
+      "rel_mean": 1.7935744744702877,
+      "rel_ci": 8.14893323771116,
+      "n": 5
+    },
+    {
+      "key": "a2c",
+      "ratio": 20.0,
+      "rel_mean": 0.5823460096919788,
+      "rel_ci": 11.584414042286928,
+      "n": 5
+    },
+    {
+      "key": "a2c",
+      "ratio": 50.0,
+      "rel_mean": 1.6815186009736973,
+      "rel_ci": 8.404462648906328,
+      "n": 5
+    },
+    {
+      "key": "dp_empirical",
+      "ratio": 2.0,
+      "rel_mean": 19.552049823051117,
+      "rel_ci": 0.9978066899913098,
+      "n": 5
+    },
+    {
+      "key": "dp_empirical",
+      "ratio": 5.0,
+      "rel_mean": 13.606377821139812,
+      "rel_ci": 1.2902539938459496,
+      "n": 5
+    },
+    {
+      "key": "dp_empirical",
+      "ratio": 10.0,
+      "rel_mean": 19.56319752528573,
+      "rel_ci": 0.8112083722483837,
+      "n": 5
+    },
+    {
+      "key": "dp_empirical",
+      "ratio": 20.0,
+      "rel_mean": 24.74298044786729,
+      "rel_ci": 1.2082120281827984,
+      "n": 5
+    },
+    {
+      "key": "dp_empirical",
+      "ratio": 50.0,
+      "rel_mean": 28.25177818586804,
+      "rel_ci": 1.020330585924354,
+      "n": 5
+    },
+    {
+      "key": "dp_product",
+      "ratio": 2.0,
+      "rel_mean": 0.0,
+      "rel_ci": 0.0,
+      "n": 5
+    },
+    {
+      "key": "dp_product",
+      "ratio": 5.0,
+      "rel_mean": 0.0,
+      "rel_ci": 0.0,
+      "n": 5
+    },
+    {
+      "key": "dp_product",
+      "ratio": 10.0,
+      "rel_mean": 0.0,
+      "rel_ci": 0.0,
+      "n": 5
+    },
+    {
+      "key": "dp_product",
+      "ratio": 20.0,
+      "rel_mean": 0.0,
+      "rel_ci": 0.0,
+      "n": 5
+    },
+    {
+      "key": "dp_product",
+      "ratio": 50.0,
+      "rel_mean": 0.0,
+      "rel_ci": 0.0,
+      "n": 5
+    },
+    {
+      "key": "dqn",
+      "ratio": 2.0,
+      "rel_mean": -3.050314163596166,
+      "rel_ci": 2.3751000556608775,
+      "n": 5
+    },
+    {
+      "key": "dqn",
+      "ratio": 5.0,
+      "rel_mean": -1.0505323312990078,
+      "rel_ci": 0.48239939926330827,
+      "n": 5
+    },
+    {
+      "key": "dqn",
+      "ratio": 10.0,
+      "rel_mean": 16.317316732165985,
+      "rel_ci": 1.923625409901174,
+      "n": 5
+    },
+    {
+      "key": "dqn",
+      "ratio": 20.0,
+      "rel_mean": 14.186247373884203,
+      "rel_ci": 17.796980469147766,
+      "n": 5
+    },
+    {
+      "key": "dqn",
+      "ratio": 50.0,
+      "rel_mean": -2.738729223851297,
+      "rel_ci": 17.417064190063403,
+      "n": 5
+    },
+    {
+      "key": "reinforce",
+      "ratio": 2.0,
+      "rel_mean": 23.709891712462927,
+      "rel_ci": 1.846740741820184,
+      "n": 5
+    },
+    {
+      "key": "reinforce",
+      "ratio": 5.0,
+      "rel_mean": -1.7308838131244797,
+      "rel_ci": 2.412683934840714,
+      "n": 5
+    },
+    {
+      "key": "reinforce",
+      "ratio": 10.0,
+      "rel_mean": -3.8907765271035784,
+      "rel_ci": 1.150885218996922,
+      "n": 5
+    },
+    {
+      "key": "reinforce",
+      "ratio": 20.0,
+      "rel_mean": -9.98607489761003,
+      "rel_ci": 1.3921723524079934,
+      "n": 5
+    },
+    {
+      "key": "reinforce",
+      "ratio": 50.0,
+      "rel_mean": -15.434562249470414,
+      "rel_ci": 2.479551638272428,
+      "n": 5
+    }
+  ],
+  "failrate_metrics": {
+    "a2c@2": {
+      "cost_per_lot": [
+        4.294509533654951,
+        0.1056124559805104
+      ],
+      "inspection_rate": [
+        0.0,
+        0.0
+      ],
+      "escape_rate": [
+        1.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        1.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        0.0,
+        0.0
+      ]
+    },
+    "a2c@5": {
+      "cost_per_lot": [
+        5.639467034229267,
+        0.21295359875729877
+      ],
+      "inspection_rate": [
+        0.08637583275901677,
+        0.002375090636952535
+      ],
+      "escape_rate": [
+        0.3240242680810145,
+        0.017532309502619043
+      ],
+      "lot_escape_rate": [
+        0.7038346407342806,
+        0.01612688951318256
+      ],
+      "full_inspection_rate": [
+        0.08447048012864691,
+        0.001951233964974816
+      ]
+    },
+    "a2c@10": {
+      "cost_per_lot": [
+        7.893119687571788,
+        0.9291764042740678
+      ],
+      "inspection_rate": [
+        0.15618883528600963,
+        0.028239240531180335
+      ],
+      "escape_rate": [
+        0.18509794735198373,
+        0.06836008249344223
+      ],
+      "lot_escape_rate": [
+        0.5114622681417044,
+        0.1073577841881282
+      ],
+      "full_inspection_rate": [
+        0.14444061566735586,
+        0.025343498244243094
+      ]
+    },
+    "a2c@20": {
+      "cost_per_lot": [
+        10.338973121984838,
+        1.248892985610769
+      ],
+      "inspection_rate": [
+        0.22992464966689638,
+        0.031241973871533945
+      ],
+      "escape_rate": [
+        0.10679447669086273,
+        0.04414294301007811
+      ],
+      "lot_escape_rate": [
+        0.31860232865700105,
+        0.07119986482338987
+      ],
+      "full_inspection_rate": [
+        0.2213071444980473,
+        0.026800186796137136
+      ]
+    },
+    "a2c@50": {
+      "cost_per_lot": [
+        14.617378819205147,
+        1.3295338839977748
+      ],
+      "inspection_rate": [
+        0.2723588329887434,
+        0.01904436883846479
+      ],
+      "escape_rate": [
+        0.07277795821052079,
+        0.015697719977504698
+      ],
+      "lot_escape_rate": [
+        0.24080192363387226,
+        0.028370152832458594
+      ],
+      "full_inspection_rate": [
+        0.26328968527452334,
+        0.014601367103021403
+      ]
+    },
+    "double_q@2": {
+      "cost_per_lot": [
+        4.42995635194119,
+        0.4630162028085371
+      ],
+      "inspection_rate": [
+        0.111166551803354,
+        0.02259372997864382
+      ],
+      "escape_rate": [
+        0.38402656927680534,
+        0.034963599601583274
+      ],
+      "lot_escape_rate": [
+        0.7941251061875805,
+        0.016528234846334013
+      ],
+      "full_inspection_rate": [
+        0.05369859866758557,
+        0.005679404304076774
+      ]
+    },
+    "double_q@5": {
+      "cost_per_lot": [
+        7.0476567884217785,
+        0.796821214675462
+      ],
+      "inspection_rate": [
+        0.17778727314495751,
+        0.054727860510687835
+      ],
+      "escape_rate": [
+        0.24286349757179004,
+        0.06253377693541637
+      ],
+      "lot_escape_rate": [
+        0.6609922096819509,
+        0.0712268810655795
+      ],
+      "full_inspection_rate": [
+        0.0868826096944636,
+        0.019608621336768876
+      ]
+    },
+    "double_q@10": {
+      "cost_per_lot": [
+        9.472719963243739,
+        0.3921266673655982
+      ],
+      "inspection_rate": [
+        0.17198943257523544,
+        0.03445315684595435
+      ],
+      "escape_rate": [
+        0.24096481029305822,
+        0.051409148711983994
+      ],
+      "lot_escape_rate": [
+        0.6294771352423103,
+        0.056139468505641395
+      ],
+      "full_inspection_rate": [
+        0.10488169078796232,
+        0.01490254533669839
+      ]
+    },
+    "double_q@20": {
+      "cost_per_lot": [
+        25.0,
+        0.0
+      ],
+      "inspection_rate": [
+        1.0,
+        0.0
+      ],
+      "escape_rate": [
+        0.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        0.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        1.0,
+        0.0
+      ]
+    },
+    "double_q@50": {
+      "cost_per_lot": [
+        25.0,
+        0.0
+      ],
+      "inspection_rate": [
+        1.0,
+        0.0
+      ],
+      "escape_rate": [
+        0.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        0.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        1.0,
+        0.0
+      ]
+    },
+    "double_q:a0.01-500k@2": {
+      "cost_per_lot": [
+        4.282804962095107,
+        0.1554935365726399
+      ],
+      "inspection_rate": [
+        0.10535584654261429,
+        0.0032165550522032216
+      ],
+      "escape_rate": [
+        0.3838789794476076,
+        0.033257541225570154
+      ],
+      "lot_escape_rate": [
+        0.7912632766492604,
+        0.02661461028642693
+      ],
+      "full_inspection_rate": [
+        0.05453710084998851,
+        0.007262614046319606
+      ]
+    },
+    "double_q:a0.01-500k@5": {
+      "cost_per_lot": [
+        7.220468642315645,
+        0.7042424337487351
+      ],
+      "inspection_rate": [
+        0.17738525155065474,
+        0.05315932122450064
+      ],
+      "escape_rate": [
+        0.2595872332979813,
+        0.0609435261831049
+      ],
+      "lot_escape_rate": [
+        0.6948653727720713,
+        0.07815725060146857
+      ],
+      "full_inspection_rate": [
+        0.07494831150930392,
+        0.018942320384162614
+      ]
+    },
+    "double_q:a0.01-500k@10": {
+      "cost_per_lot": [
+        9.60240064323455,
+        0.42418736140638535
+      ],
+      "inspection_rate": [
+        0.22094417643004824,
+        0.054850560556334464
+      ],
+      "escape_rate": [
+        0.19004901714622574,
+        0.05067016894677654
+      ],
+      "lot_escape_rate": [
+        0.5802060784221919,
+        0.07796495649838069
+      ],
+      "full_inspection_rate": [
+        0.11102687801516195,
+        0.02736270596296914
+      ]
+    },
+    "double_q:a0.01-500k@20": {
+      "cost_per_lot": [
+        13.320985527222604,
+        0.9599105274546025
+      ],
+      "inspection_rate": [
+        0.2914518722719963,
+        0.11204294831851137
+      ],
+      "escape_rate": [
+        0.14110351882733407,
+        0.0716517824316286
+      ],
+      "lot_escape_rate": [
+        0.47619439290645504,
+        0.12485683015051731
+      ],
+      "full_inspection_rate": [
+        0.14601424305076957,
+        0.039648514526824316
+      ]
+    },
+    "double_q:a0.01-500k@50": {
+      "cost_per_lot": [
+        25.0,
+        0.0
+      ],
+      "inspection_rate": [
+        1.0,
+        0.0
+      ],
+      "escape_rate": [
+        0.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        0.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        1.0,
+        0.0
+      ]
+    },
+    "dp_betabinom@2": {
+      "cost_per_lot": [
+        4.151458764070755,
+        0.11888071294806549
+      ],
+      "inspection_rate": [
+        0.09821180794854123,
+        0.0011510310363389534
+      ],
+      "escape_rate": [
+        0.39479154764987,
+        0.01933121088117331
+      ],
+      "lot_escape_rate": [
+        0.7950741665770631,
+        0.009251692595409092
+      ],
+      "full_inspection_rate": [
+        0.054387778543533195,
+        0.0013530276784821226
+      ]
+    },
+    "dp_betabinom@5": {
+      "cost_per_lot": [
+        6.78263266712612,
+        0.18797539191198118
+      ],
+      "inspection_rate": [
+        0.16954330346887203,
+        0.0032679684113062816
+      ],
+      "escape_rate": [
+        0.23694015428955106,
+        0.01089804974667958
+      ],
+      "lot_escape_rate": [
+        0.6624523345700697,
+        0.01672686035343013
+      ],
+      "full_inspection_rate": [
+        0.0859407305306685,
+        0.0037370543922788098
+      ]
+    },
+    "dp_betabinom@10": {
+      "cost_per_lot": [
+        9.453193200091892,
+        0.27075706525689774
+      ],
+      "inspection_rate": [
+        0.23129565816678155,
+        0.0038223307311142014
+      ],
+      "escape_rate": [
+        0.17095943660561355,
+        0.009307058848964269
+      ],
+      "lot_escape_rate": [
+        0.5525857595405587,
+        0.01646588964387923
+      ],
+      "full_inspection_rate": [
+        0.11269239604870204,
+        0.004406120087199042
+      ]
+    },
+    "dp_betabinom@20": {
+      "cost_per_lot": [
+        12.908178267861246,
+        0.34304370118542193
+      ],
+      "inspection_rate": [
+        0.3314339535952217,
+        0.005734232257908586
+      ],
+      "escape_rate": [
+        0.10769470116792068,
+        0.008289706947414415
+      ],
+      "lot_escape_rate": [
+        0.42309728836497273,
+        0.017468919082123786
+      ],
+      "full_inspection_rate": [
+        0.1473696301401332,
+        0.005649104355395846
+      ]
+    },
+    "dp_betabinom@50": {
+      "cost_per_lot": [
+        18.40497358143809,
+        0.535017074114767
+      ],
+      "inspection_rate": [
+        0.4541176200321617,
+        0.005351148197308605
+      ],
+      "escape_rate": [
+        0.06570243854878188,
+        0.004418779655834738
+      ],
+      "lot_escape_rate": [
+        0.3097031234508803,
+        0.012934460564138326
+      ],
+      "full_inspection_rate": [
+        0.19723179416494369,
+        0.00786933558427733
+      ]
+    },
+    "dp_binomial@2": {
+      "cost_per_lot": [
+        4.294509533654951,
+        0.1056124559805104
+      ],
+      "inspection_rate": [
+        0.0,
+        0.0
+      ],
+      "escape_rate": [
+        1.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        1.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        0.0,
+        0.0
+      ]
+    },
+    "dp_binomial@5": {
+      "cost_per_lot": [
+        10.736273834137375,
+        0.2640311399512766
+      ],
+      "inspection_rate": [
+        0.0,
+        0.0
+      ],
+      "escape_rate": [
+        1.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        1.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        0.0,
+        0.0
+      ]
+    },
+    "dp_binomial@10": {
+      "cost_per_lot": [
+        21.47254766827475,
+        0.5280622799025532
+      ],
+      "inspection_rate": [
+        0.0,
+        0.0
+      ],
+      "escape_rate": [
+        1.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        1.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        0.0,
+        0.0
+      ]
+    },
+    "dp_binomial@20": {
+      "cost_per_lot": [
+        25.0,
+        0.0
+      ],
+      "inspection_rate": [
+        1.0,
+        0.0
+      ],
+      "escape_rate": [
+        0.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        0.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        1.0,
+        0.0
+      ]
+    },
+    "dp_binomial@50": {
+      "cost_per_lot": [
+        25.0,
+        0.0
+      ],
+      "inspection_rate": [
+        1.0,
+        0.0
+      ],
+      "escape_rate": [
+        0.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        0.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        1.0,
+        0.0
+      ]
+    },
+    "dp_empirical@2": {
+      "cost_per_lot": [
+        4.15057431656329,
+        0.11941454500375567
+      ],
+      "inspection_rate": [
+        0.09696990581208362,
+        0.0011611538875139923
+      ],
+      "escape_rate": [
+        0.40179775613936697,
+        0.020708646944137477
+      ],
+      "lot_escape_rate": [
+        0.7968488366531506,
+        0.008823349130893714
+      ],
+      "full_inspection_rate": [
+        0.05399724328049621,
+        0.001168932042971862
+      ]
+    },
+    "dp_empirical@5": {
+      "cost_per_lot": [
+        6.4513094417643,
+        0.27247102127778156
+      ],
+      "inspection_rate": [
+        0.11139949460142429,
+        0.0012236095584696855
+      ],
+      "escape_rate": [
+        0.341334981271666,
+        0.01703572181774633
+      ],
+      "lot_escape_rate": [
+        0.742386698674616,
+        0.01029717309049216
+      ],
+      "full_inspection_rate": [
+        0.06814840339995405,
+        0.0012129129902670856
+      ]
+    },
+    "dp_empirical@10": {
+      "cost_per_lot": [
+        9.256237077877326,
+        0.3199927288980002
+      ],
+      "inspection_rate": [
+        0.1788550424994257,
+        0.003090855170436735
+      ],
+      "escape_rate": [
+        0.2228104789610806,
+        0.010097670950298832
+      ],
+      "lot_escape_rate": [
+        0.621694561017972,
+        0.014387746679210642
+      ],
+      "full_inspection_rate": [
+        0.09773719274063865,
+        0.0013562185645858138
+      ]
+    },
+    "dp_empirical@20": {
+      "cost_per_lot": [
+        12.821341603491845,
+        0.4749522608636513
+      ],
+      "inspection_rate": [
+        0.28502917528141514,
+        0.004407846511323345
+      ],
+      "escape_rate": [
+        0.13261713514708603,
+        0.008581401262470947
+      ],
+      "lot_escape_rate": [
+        0.47576064879491425,
+        0.015772967442581207
+      ],
+      "full_inspection_rate": [
+        0.13582586721801057,
+        0.004146158503055786
+      ]
+    },
+    "dp_empirical@50": {
+      "cost_per_lot": [
+        18.43227659085688,
+        0.4638924079196122
+      ],
+      "inspection_rate": [
+        0.4913227659085688,
+        0.005281352470530926
+      ],
+      "escape_rate": [
+        0.05729360921049479,
+        0.003814200813363095
+      ],
+      "lot_escape_rate": [
+        0.2818696566392115,
+        0.011162991629689397
+      ],
+      "full_inspection_rate": [
+        0.20519182173213876,
+        0.008252113235204582
+      ]
+    },
+    "dp_product@2": {
+      "cost_per_lot": [
+        3.4723294279807027,
+        0.1296098077605265
+      ],
+      "inspection_rate": [
+        0.06410429588789342,
+        0.0017514652813547392
+      ],
+      "escape_rate": [
+        0.43513191347795593,
+        0.025949382026303904
+      ],
+      "lot_escape_rate": [
+        0.8157840250131562,
+        0.011690083471390096
+      ],
+      "full_inspection_rate": [
+        0.050953365495060875,
+        0.0020310443254209333
+      ]
+    },
+    "dp_product@5": {
+      "cost_per_lot": [
+        5.678325292901448,
+        0.21401642990160893
+      ],
+      "inspection_rate": [
+        0.12620721341603494,
+        0.0037764734486503727
+      ],
+      "escape_rate": [
+        0.23495503037218413,
+        0.013816755619065603
+      ],
+      "lot_escape_rate": [
+        0.6789356612415751,
+        0.01692459611390942
+      ],
+      "full_inspection_rate": [
+        0.08328738800827015,
+        0.0029845942332718356
+      ]
+    },
+    "dp_product@10": {
+      "cost_per_lot": [
+        7.742258212726855,
+        0.29174828891889387
+      ],
+      "inspection_rate": [
+        0.18078152997932462,
+        0.003832031095390663
+      ],
+      "escape_rate": [
+        0.15005447647450873,
+        0.008961940545619943
+      ],
+      "lot_escape_rate": [
+        0.516006893349862,
+        0.01296670805917721
+      ],
+      "full_inspection_rate": [
+        0.12854353319549736,
+        0.005196009942249386
+      ]
+    },
+    "dp_product@20": {
+      "cost_per_lot": [
+        10.278003675626005,
+        0.3583040398700639
+      ],
+      "inspection_rate": [
+        0.2582692396048702,
+        0.005689200139363285
+      ],
+      "escape_rate": [
+        0.0889700973057766,
+        0.006340640135859746
+      ],
+      "lot_escape_rate": [
+        0.37321179900740925,
+        0.013329959698313734
+      ],
+      "full_inspection_rate": [
+        0.17563749138525156,
+        0.004938859927227918
+      ]
+    },
+    "dp_product@50": {
+      "cost_per_lot": [
+        14.3728003675626,
+        0.4069251687604604
+      ],
+      "inspection_rate": [
+        0.3885118309212038,
+        0.016028586858418792
+      ],
+      "escape_rate": [
+        0.043425007203108976,
+        0.006795650054789443
+      ],
+      "lot_escape_rate": [
+        0.23648718179533085,
+        0.025541783535892103
+      ],
+      "full_inspection_rate": [
+        0.21660923501033774,
+        0.006503883001475651
+      ]
+    },
+    "dqn@2": {
+      "cost_per_lot": [
+        3.365747760165403,
+        0.11640517328881136
+      ],
+      "inspection_rate": [
+        0.0591895244658856,
+        0.00697213218235981
+      ],
+      "escape_rate": [
+        0.43947894315776165,
+        0.03131278840997287
+      ],
+      "lot_escape_rate": [
+        0.8168515740214408,
+        0.01404020557935036
+      ],
+      "full_inspection_rate": [
+        0.052917528141511606,
+        0.005172271651821386
+      ]
+    },
+    "dqn@5": {
+      "cost_per_lot": [
+        5.618986905582356,
+        0.22944214175767044
+      ],
+      "inspection_rate": [
+        0.07921617275442223,
+        0.0031293192524569215
+      ],
+      "escape_rate": [
+        0.3387774965029318,
+        0.018380895073854864
+      ],
+      "lot_escape_rate": [
+        0.7377110336800012,
+        0.019850519594085896
+      ],
+      "full_inspection_rate": [
+        0.07367332873880084,
+        0.0032190339218725788
+      ]
+    },
+    "dqn@10": {
+      "cost_per_lot": [
+        9.003790489317712,
+        0.2732731483720335
+      ],
+      "inspection_rate": [
+        0.10479669193659544,
+        0.0316434402310997
+      ],
+      "escape_rate": [
+        0.29717615529850144,
+        0.04166783689389436
+      ],
+      "lot_escape_rate": [
+        0.6564920630120653,
+        0.08050476033351917
+      ],
+      "full_inspection_rate": [
+        0.09754192510912015,
+        0.017325344929708858
+      ]
+    },
+    "dqn@20": {
+      "cost_per_lot": [
+        11.720939581897541,
+        1.638540276215457
+      ],
+      "inspection_rate": [
+        0.1915851137146795,
+        0.045880949345445135
+      ],
+      "escape_rate": [
+        0.16130307590903104,
+        0.06323284986022833
+      ],
+      "lot_escape_rate": [
+        0.41555901481430596,
+        0.09824216166045543
+      ],
+      "full_inspection_rate": [
+        0.1808293131173903,
+        0.04482469612759732
+      ]
+    },
+    "dqn@50": {
+      "cost_per_lot": [
+        13.97638410291753,
+        2.5257094561274864
+      ],
+      "inspection_rate": [
+        0.3183707787732598,
+        0.11015614809625482
+      ],
+      "escape_rate": [
+        0.05608487971610643,
+        0.010727631890823052
+      ],
+      "lot_escape_rate": [
+        0.21723587682452913,
+        0.03779930283770863
+      ],
+      "full_inspection_rate": [
+        0.29117849758787046,
+        0.10469029500362328
+      ]
+    },
+    "fixed_slots:1-13-25@2": {
+      "cost_per_lot": [
+        6.835056283023202,
+        0.12558675638509487
+      ],
+      "inspection_rate": [
+        0.24703698598667584,
+        0.005209978622680597
+      ],
+      "escape_rate": [
+        0.15351464727359931,
+        0.012869723904253857
+      ],
+      "lot_escape_rate": [
+        0.49444310598900404,
+        0.026541446606465364
+      ],
+      "full_inspection_rate": [
+        0.14436021134849528,
+        0.005920430253046142
+      ]
+    },
+    "fixed_slots:1-13-25@5": {
+      "cost_per_lot": [
+        7.823753733057662,
+        0.15780520869848738
+      ],
+      "inspection_rate": [
+        0.24703698598667584,
+        0.005209978622680597
+      ],
+      "escape_rate": [
+        0.15351464727359931,
+        0.012869723904253857
+      ],
+      "lot_escape_rate": [
+        0.49444310598900404,
+        0.026541446606465364
+      ],
+      "full_inspection_rate": [
+        0.14436021134849528,
+        0.005920430253046142
+      ]
+    },
+    "fixed_slots:1-13-25@10": {
+      "cost_per_lot": [
+        9.471582816448429,
+        0.263133671455314
+      ],
+      "inspection_rate": [
+        0.24703698598667584,
+        0.005209978622680597
+      ],
+      "escape_rate": [
+        0.15351464727359931,
+        0.012869723904253857
+      ],
+      "lot_escape_rate": [
+        0.49444310598900404,
+        0.026541446606465364
+      ],
+      "full_inspection_rate": [
+        0.14436021134849528,
+        0.005920430253046142
+      ]
+    },
+    "fixed_slots:1-13-25@20": {
+      "cost_per_lot": [
+        12.767240983229955,
+        0.5168277014864939
+      ],
+      "inspection_rate": [
+        0.24703698598667584,
+        0.005209978622680597
+      ],
+      "escape_rate": [
+        0.15351464727359931,
+        0.012869723904253857
+      ],
+      "lot_escape_rate": [
+        0.49444310598900404,
+        0.026541446606465364
+      ],
+      "full_inspection_rate": [
+        0.14436021134849528,
+        0.005920430253046142
+      ]
+    },
+    "fixed_slots:1-13-25@50": {
+      "cost_per_lot": [
+        22.654215483574543,
+        1.316931408281307
+      ],
+      "inspection_rate": [
+        0.24703698598667584,
+        0.005209978622680597
+      ],
+      "escape_rate": [
+        0.15351464727359931,
+        0.012869723904253857
+      ],
+      "lot_escape_rate": [
+        0.49444310598900404,
+        0.026541446606465364
+      ],
+      "full_inspection_rate": [
+        0.14436021134849528,
+        0.005920430253046142
+      ]
+    },
+    "full_inspection@2": {
+      "cost_per_lot": [
+        25.0,
+        0.0
+      ],
+      "inspection_rate": [
+        1.0,
+        0.0
+      ],
+      "escape_rate": [
+        0.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        0.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        1.0,
+        0.0
+      ]
+    },
+    "full_inspection@5": {
+      "cost_per_lot": [
+        25.0,
+        0.0
+      ],
+      "inspection_rate": [
+        1.0,
+        0.0
+      ],
+      "escape_rate": [
+        0.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        0.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        1.0,
+        0.0
+      ]
+    },
+    "full_inspection@10": {
+      "cost_per_lot": [
+        25.0,
+        0.0
+      ],
+      "inspection_rate": [
+        1.0,
+        0.0
+      ],
+      "escape_rate": [
+        0.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        0.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        1.0,
+        0.0
+      ]
+    },
+    "full_inspection@20": {
+      "cost_per_lot": [
+        25.0,
+        0.0
+      ],
+      "inspection_rate": [
+        1.0,
+        0.0
+      ],
+      "escape_rate": [
+        0.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        0.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        1.0,
+        0.0
+      ]
+    },
+    "full_inspection@50": {
+      "cost_per_lot": [
+        25.0,
+        0.0
+      ],
+      "inspection_rate": [
+        1.0,
+        0.0
+      ],
+      "escape_rate": [
+        0.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        0.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        1.0,
+        0.0
+      ]
+    },
+    "mc@2": {
+      "cost_per_lot": [
+        4.325476682747531,
+        0.11666526870962231
+      ],
+      "inspection_rate": [
+        0.024363886974500346,
+        0.06764499473394375
+      ],
+      "escape_rate": [
+        0.8640704331856973,
+        0.37740098043322706
+      ],
+      "lot_escape_rate": [
+        0.9374367622259697,
+        0.17370339528303222
+      ],
+      "full_inspection_rate": [
+        0.017045715598437858,
+        0.047326493637876464
+      ]
+    },
+    "mc@5": {
+      "cost_per_lot": [
+        6.767045715598438,
+        0.8324844728390564
+      ],
+      "inspection_rate": [
+        0.1467741787273145,
+        0.06810119597607533
+      ],
+      "escape_rate": [
+        0.28962884016627266,
+        0.08713662229924257
+      ],
+      "lot_escape_rate": [
+        0.661478159554103,
+        0.10250044014488703
+      ],
+      "full_inspection_rate": [
+        0.0969216632207673,
+        0.03123432640019442
+      ]
+    },
+    "mc@10": {
+      "cost_per_lot": [
+        12.847312198483802,
+        8.491269667581955
+      ],
+      "inspection_rate": [
+        0.36364208591775793,
+        0.451361513900554
+      ],
+      "escape_rate": [
+        0.17539797152210845,
+        0.15309829783045614
+      ],
+      "lot_escape_rate": [
+        0.4660004594361383,
+        0.3435060257245014
+      ],
+      "full_inspection_rate": [
+        0.2942912933609005,
+        0.4908881966370427
+      ]
+    },
+    "mc@20": {
+      "cost_per_lot": [
+        25.0,
+        0.0
+      ],
+      "inspection_rate": [
+        1.0,
+        0.0
+      ],
+      "escape_rate": [
+        0.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        0.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        1.0,
+        0.0
+      ]
+    },
+    "mc@50": {
+      "cost_per_lot": [
+        25.0,
+        0.0
+      ],
+      "inspection_rate": [
+        1.0,
+        0.0
+      ],
+      "escape_rate": [
+        0.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        0.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        1.0,
+        0.0
+      ]
+    },
+    "mc:a0.01-500k@2": {
+      "cost_per_lot": [
+        4.253066850447967,
+        0.09565163810652536
+      ],
+      "inspection_rate": [
+        0.03836067080174592,
+        0.06522221270364273
+      ],
+      "escape_rate": [
+        0.7699188268286337,
+        0.3913709871996908
+      ],
+      "lot_escape_rate": [
+        0.9159156786763235,
+        0.142967654991128
+      ],
+      "full_inspection_rate": [
+        0.022788881231334712,
+        0.03874689663513064
+      ]
+    },
+    "mc:a0.01-500k@5": {
+      "cost_per_lot": [
+        6.835584654261429,
+        0.16114091972739655
+      ],
+      "inspection_rate": [
+        0.16059315414656558,
+        0.041383668309668165
+      ],
+      "escape_rate": [
+        0.26201907058841906,
+        0.08534019895004737
+      ],
+      "lot_escape_rate": [
+        0.6367295745869268,
+        0.07325415514313804
+      ],
+      "full_inspection_rate": [
+        0.1034688720422697,
+        0.01804492084656812
+      ]
+    },
+    "mc:a0.01-500k@10": {
+      "cost_per_lot": [
+        9.65835056283023,
+        0.24729664173664584
+      ],
+      "inspection_rate": [
+        0.2165109120147025,
+        0.0658362594884012
+      ],
+      "escape_rate": [
+        0.1980363170826825,
+        0.0850985457226281
+      ],
+      "lot_escape_rate": [
+        0.5594744833714842,
+        0.08921267923537841
+      ],
+      "full_inspection_rate": [
+        0.12630369859866758,
+        0.028836097645181982
+      ]
+    },
+    "mc:a0.01-500k@20": {
+      "cost_per_lot": [
+        13.03225361819435,
+        0.637379559191787
+      ],
+      "inspection_rate": [
+        0.34065150470939576,
+        0.059873815850556164
+      ],
+      "escape_rate": [
+        0.10520444371926466,
+        0.025671619384666756
+      ],
+      "lot_escape_rate": [
+        0.4117229206557041,
+        0.06160964746187787
+      ],
+      "full_inspection_rate": [
+        0.16815988973121984,
+        0.02017560674431081
+      ]
+    },
+    "mc:a0.01-500k@50": {
+      "cost_per_lot": [
+        25.0,
+        0.0
+      ],
+      "inspection_rate": [
+        1.0,
+        0.0
+      ],
+      "escape_rate": [
+        0.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        0.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        1.0,
+        0.0
+      ]
+    },
+    "monitor:k3@2": {
+      "cost_per_lot": [
+        6.77799218929474,
+        0.09494303402803596
+      ],
+      "inspection_rate": [
+        0.12,
+        0.0
+      ],
+      "escape_rate": [
+        0.8797203642817563,
+        0.0008078489855402084
+      ],
+      "lot_escape_rate": [
+        0.9619645464794513,
+        0.0031062330290007423
+      ],
+      "full_inspection_rate": [
+        0.0,
+        0.0
+      ]
+    },
+    "monitor:k3@5": {
+      "cost_per_lot": [
+        12.444980473236848,
+        0.23735758507008925
+      ],
+      "inspection_rate": [
+        0.12,
+        0.0
+      ],
+      "escape_rate": [
+        0.8797203642817563,
+        0.0008078489855402084
+      ],
+      "lot_escape_rate": [
+        0.9619645464794513,
+        0.0031062330290007423
+      ],
+      "full_inspection_rate": [
+        0.0,
+        0.0
+      ]
+    },
+    "monitor:k3@10": {
+      "cost_per_lot": [
+        21.889960946473696,
+        0.4747151701401785
+      ],
+      "inspection_rate": [
+        0.12,
+        0.0
+      ],
+      "escape_rate": [
+        0.8797203642817563,
+        0.0008078489855402084
+      ],
+      "lot_escape_rate": [
+        0.9619645464794513,
+        0.0031062330290007423
+      ],
+      "full_inspection_rate": [
+        0.0,
+        0.0
+      ]
+    },
+    "monitor:k3@20": {
+      "cost_per_lot": [
+        40.7799218929474,
+        0.949430340280357
+      ],
+      "inspection_rate": [
+        0.12,
+        0.0
+      ],
+      "escape_rate": [
+        0.8797203642817563,
+        0.0008078489855402084
+      ],
+      "lot_escape_rate": [
+        0.9619645464794513,
+        0.0031062330290007423
+      ],
+      "full_inspection_rate": [
+        0.0,
+        0.0
+      ]
+    },
+    "monitor:k3@50": {
+      "cost_per_lot": [
+        97.44980473236849,
+        2.373575850700894
+      ],
+      "inspection_rate": [
+        0.12,
+        0.0
+      ],
+      "escape_rate": [
+        0.8797203642817563,
+        0.0008078489855402084
+      ],
+      "lot_escape_rate": [
+        0.9619645464794513,
+        0.0031062330290007423
+      ],
+      "full_inspection_rate": [
+        0.0,
+        0.0
+      ]
+    },
+    "qlearning@2": {
+      "cost_per_lot": [
+        5.177486790719044,
+        0.0919687962875555
+      ],
+      "inspection_rate": [
+        0.1566818286239375,
+        0.0051262862543075575
+      ],
+      "escape_rate": [
+        0.2933707271147788,
+        0.03412554229606599
+      ],
+      "lot_escape_rate": [
+        0.7559269369402936,
+        0.03298239623956663
+      ],
+      "full_inspection_rate": [
+        0.059407305306685046,
+        0.008376912107404556
+      ]
+    },
+    "qlearning@5": {
+      "cost_per_lot": [
+        7.2407075580059725,
+        0.9229664730214452
+      ],
+      "inspection_rate": [
+        0.1883648058810016,
+        0.0678721233270861
+      ],
+      "escape_rate": [
+        0.2361741080957235,
+        0.08238401581119731
+      ],
+      "lot_escape_rate": [
+        0.6600321383697458,
+        0.06869807624580972
+      ],
+      "full_inspection_rate": [
+        0.08135768435561681,
+        0.012793149186856105
+      ]
+    },
+    "qlearning@10": {
+      "cost_per_lot": [
+        11.363714679531359,
+        1.8887776883297571
+      ],
+      "inspection_rate": [
+        0.3502113484952906,
+        0.10874008248862599
+      ],
+      "escape_rate": [
+        0.12133540851943621,
+        0.04036232413316514
+      ],
+      "lot_escape_rate": [
+        0.4648123157233927,
+        0.08295941630001365
+      ],
+      "full_inspection_rate": [
+        0.11897541925109119,
+        0.01481829574402942
+      ]
+    },
+    "qlearning@20": {
+      "cost_per_lot": [
+        15.21100390535263,
+        2.167309183385482
+      ],
+      "inspection_rate": [
+        0.4796737881920515,
+        0.1884817130334382
+      ],
+      "escape_rate": [
+        0.07500638223376446,
+        0.06220430592185764
+      ],
+      "lot_escape_rate": [
+        0.31930360829886284,
+        0.15537455273196843
+      ],
+      "full_inspection_rate": [
+        0.17696990581208363,
+        0.038480054579396884
+      ]
+    },
+    "qlearning@50": {
+      "cost_per_lot": [
+        19.006811394440614,
+        0.5932389326124166
+      ],
+      "inspection_rate": [
+        0.5164176430048243,
+        0.15265827737921348
+      ],
+      "escape_rate": [
+        0.056397202653218306,
+        0.03490828258698989
+      ],
+      "lot_escape_rate": [
+        0.2700385101845858,
+        0.11411105004520587
+      ],
+      "full_inspection_rate": [
+        0.20802894555478982,
+        0.029234888040174094
+      ]
+    },
+    "qlearning:a0.01-500k@2": {
+      "cost_per_lot": [
+        4.45109120147025,
+        0.44217803564999636
+      ],
+      "inspection_rate": [
+        0.11405559384332645,
+        0.028970690919355627
+      ],
+      "escape_rate": [
+        0.372398687023068,
+        0.0667457691060958
+      ],
+      "lot_escape_rate": [
+        0.7999292126376505,
+        0.04138684884156616
+      ],
+      "full_inspection_rate": [
+        0.05065472088215024,
+        0.010305092033844327
+      ]
+    },
+    "qlearning:a0.01-500k@5": {
+      "cost_per_lot": [
+        6.962485642085918,
+        0.5744453218472139
+      ],
+      "inspection_rate": [
+        0.17207397197335172,
+        0.04450969336289564
+      ],
+      "escape_rate": [
+        0.24776916115152745,
+        0.054758751838225726
+      ],
+      "lot_escape_rate": [
+        0.6694842255878681,
+        0.048770658595412346
+      ],
+      "full_inspection_rate": [
+        0.08187456926257754,
+        0.008822188925180151
+      ]
+    },
+    "qlearning:a0.01-500k@10": {
+      "cost_per_lot": [
+        10.318240294050081,
+        0.7822955964153329
+      ],
+      "inspection_rate": [
+        0.2968049620951068,
+        0.04716620962826651
+      ],
+      "escape_rate": [
+        0.13494563882833394,
+        0.02369501993198115
+      ],
+      "lot_escape_rate": [
+        0.5068896827126866,
+        0.050979289607734214
+      ],
+      "full_inspection_rate": [
+        0.11330117160578912,
+        0.018105183848787832
+      ]
+    },
+    "qlearning:a0.01-500k@20": {
+      "cost_per_lot": [
+        13.760843096714911,
+        0.597924166314717
+      ],
+      "inspection_rate": [
+        0.4112837123822651,
+        0.04960483789718247
+      ],
+      "escape_rate": [
+        0.08106769182761561,
+        0.01628093430187771
+      ],
+      "lot_escape_rate": [
+        0.3581803824605583,
+        0.034845665672978726
+      ],
+      "full_inspection_rate": [
+        0.17252469561222145,
+        0.01917226905458699
+      ]
+    },
+    "qlearning:a0.01-500k@50": {
+      "cost_per_lot": [
+        19.4776016540317,
+        1.3414924252889018
+      ],
+      "inspection_rate": [
+        0.6434504939122445,
+        0.1080854971952464
+      ],
+      "escape_rate": [
+        0.031659891859834595,
+        0.013889939721993204
+      ],
+      "lot_escape_rate": [
+        0.1804022028074404,
+        0.062046403391818286
+      ],
+      "full_inspection_rate": [
+        0.23418332184700205,
+        0.02121221821768369
+      ]
+    },
+    "random_k:k1@2": {
+      "cost_per_lot": [
+        4.4681139444061575,
+        0.13750525766735291
+      ],
+      "inspection_rate": [
+        0.12291109579600276,
+        0.0019195223947227691
+      ],
+      "escape_rate": [
+        0.32477039833944893,
+        0.014938265940386856
+      ],
+      "lot_escape_rate": [
+        0.6976023733905811,
+        0.008952897330279685
+      ],
+      "full_inspection_rate": [
+        0.08636572478750287,
+        0.001999502494502893
+      ]
+    },
+    "random_k:k1@5": {
+      "cost_per_lot": [
+        6.561118768665288,
+        0.2766802997309626
+      ],
+      "inspection_rate": [
+        0.12291109579600276,
+        0.0019195223947227691
+      ],
+      "escape_rate": [
+        0.32477039833944893,
+        0.014938265940386856
+      ],
+      "lot_escape_rate": [
+        0.6976023733905811,
+        0.008952897330279685
+      ],
+      "full_inspection_rate": [
+        0.08636572478750287,
+        0.001999502494502893
+      ]
+    },
+    "random_k:k1@10": {
+      "cost_per_lot": [
+        10.049460142430508,
+        0.5098279649947733
+      ],
+      "inspection_rate": [
+        0.12291109579600276,
+        0.0019195223947227691
+      ],
+      "escape_rate": [
+        0.32477039833944893,
+        0.014938265940386856
+      ],
+      "lot_escape_rate": [
+        0.6976023733905811,
+        0.008952897330279685
+      ],
+      "full_inspection_rate": [
+        0.08636572478750287,
+        0.001999502494502893
+      ]
+    },
+    "random_k:k1@20": {
+      "cost_per_lot": [
+        17.026142889960948,
+        0.9767497012747202
+      ],
+      "inspection_rate": [
+        0.12291109579600276,
+        0.0019195223947227691
+      ],
+      "escape_rate": [
+        0.32477039833944893,
+        0.014938265940386856
+      ],
+      "lot_escape_rate": [
+        0.6976023733905811,
+        0.008952897330279685
+      ],
+      "full_inspection_rate": [
+        0.08636572478750287,
+        0.001999502494502893
+      ]
+    },
+    "random_k:k1@50": {
+      "cost_per_lot": [
+        37.95619113255226,
+        2.378097686046823
+      ],
+      "inspection_rate": [
+        0.12291109579600276,
+        0.0019195223947227691
+      ],
+      "escape_rate": [
+        0.32477039833944893,
+        0.014938265940386856
+      ],
+      "lot_escape_rate": [
+        0.6976023733905811,
+        0.008952897330279685
+      ],
+      "full_inspection_rate": [
+        0.08636572478750287,
+        0.001999502494502893
+      ]
+    },
+    "random_k:k3@2": {
+      "cost_per_lot": [
+        6.700183781300252,
+        0.1337980802873155
+      ],
+      "inspection_rate": [
+        0.23965816678152999,
+        0.004071876747058518
+      ],
+      "escape_rate": [
+        0.1650288632639507,
+        0.008892539147880785
+      ],
+      "lot_escape_rate": [
+        0.5239770128824454,
+        0.014117757365224295
+      ],
+      "full_inspection_rate": [
+        0.1359751895244659,
+        0.004627132667111946
+      ]
+    },
+    "random_k:k3@5": {
+      "cost_per_lot": [
+        7.763278198943257,
+        0.18930551117269453
+      ],
+      "inspection_rate": [
+        0.23965816678152999,
+        0.004071876747058518
+      ],
+      "escape_rate": [
+        0.1650288632639507,
+        0.008892539147880785
+      ],
+      "lot_escape_rate": [
+        0.5239770128824454,
+        0.014117757365224295
+      ],
+      "full_inspection_rate": [
+        0.1359751895244659,
+        0.004627132667111946
+      ]
+    },
+    "random_k:k3@10": {
+      "cost_per_lot": [
+        9.535102228348265,
+        0.288783898198218
+      ],
+      "inspection_rate": [
+        0.23965816678152999,
+        0.004071876747058518
+      ],
+      "escape_rate": [
+        0.1650288632639507,
+        0.008892539147880785
+      ],
+      "lot_escape_rate": [
+        0.5239770128824454,
+        0.014117757365224295
+      ],
+      "full_inspection_rate": [
+        0.1359751895244659,
+        0.004627132667111946
+      ]
+    },
+    "random_k:k3@20": {
+      "cost_per_lot": [
+        13.07875028715828,
+        0.49474444375311644
+      ],
+      "inspection_rate": [
+        0.23965816678152999,
+        0.004071876747058518
+      ],
+      "escape_rate": [
+        0.1650288632639507,
+        0.008892539147880785
+      ],
+      "lot_escape_rate": [
+        0.5239770128824454,
+        0.014117757365224295
+      ],
+      "full_inspection_rate": [
+        0.1359751895244659,
+        0.004627132667111946
+      ]
+    },
+    "random_k:k3@50": {
+      "cost_per_lot": [
+        23.70969446358833,
+        1.1220312938058148
+      ],
+      "inspection_rate": [
+        0.23965816678152999,
+        0.004071876747058518
+      ],
+      "escape_rate": [
+        0.1650288632639507,
+        0.008892539147880785
+      ],
+      "lot_escape_rate": [
+        0.5239770128824454,
+        0.014117757365224295
+      ],
+      "full_inspection_rate": [
+        0.1359751895244659,
+        0.004627132667111946
+      ]
+    },
+    "random_k:k5@2": {
+      "cost_per_lot": [
+        8.782793475763842,
+        0.15108973996767766
+      ],
+      "inspection_rate": [
+        0.33293820353779,
+        0.005876094649701148
+      ],
+      "escape_rate": [
+        0.10702213519715031,
+        0.008182772847993265
+      ],
+      "lot_escape_rate": [
+        0.41838313962812224,
+        0.016986296859905003
+      ],
+      "full_inspection_rate": [
+        0.1661727544222375,
+        0.007345118312126453
+      ]
+    },
+    "random_k:k5@5": {
+      "cost_per_lot": [
+        9.471801056742475,
+        0.16739115683595834
+      ],
+      "inspection_rate": [
+        0.33293820353779,
+        0.005876094649701148
+      ],
+      "escape_rate": [
+        0.10702213519715031,
+        0.008182772847993265
+      ],
+      "lot_escape_rate": [
+        0.41838313962812224,
+        0.016986296859905003
+      ],
+      "full_inspection_rate": [
+        0.1661727544222375,
+        0.007345118312126453
+      ]
+    },
+    "random_k:k5@10": {
+      "cost_per_lot": [
+        10.620147025040202,
+        0.21336800337634765
+      ],
+      "inspection_rate": [
+        0.33293820353779,
+        0.005876094649701148
+      ],
+      "escape_rate": [
+        0.10702213519715031,
+        0.008182772847993265
+      ],
+      "lot_escape_rate": [
+        0.41838313962812224,
+        0.016986296859905003
+      ],
+      "full_inspection_rate": [
+        0.1661727544222375,
+        0.007345118312126453
+      ]
+    },
+    "random_k:k5@20": {
+      "cost_per_lot": [
+        12.916838961635653,
+        0.3372505740792321
+      ],
+      "inspection_rate": [
+        0.33293820353779,
+        0.005876094649701148
+      ],
+      "escape_rate": [
+        0.10702213519715031,
+        0.008182772847993265
+      ],
+      "lot_escape_rate": [
+        0.41838313962812224,
+        0.016986296859905003
+      ],
+      "full_inspection_rate": [
+        0.1661727544222375,
+        0.007345118312126453
+      ]
+    },
+    "random_k:k5@50": {
+      "cost_per_lot": [
+        19.806914771422008,
+        0.764181101206712
+      ],
+      "inspection_rate": [
+        0.33293820353779,
+        0.005876094649701148
+      ],
+      "escape_rate": [
+        0.10702213519715031,
+        0.008182772847993265
+      ],
+      "lot_escape_rate": [
+        0.41838313962812224,
+        0.016986296859905003
+      ],
+      "full_inspection_rate": [
+        0.1661727544222375,
+        0.007345118312126453
+      ]
+    },
+    "reinforce@2": {
+      "cost_per_lot": [
+        4.294509533654951,
+        0.1056124559805104
+      ],
+      "inspection_rate": [
+        0.0,
+        0.0
+      ],
+      "escape_rate": [
+        1.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        1.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        0.0,
+        0.0
+      ]
+    },
+    "reinforce@5": {
+      "cost_per_lot": [
+        5.580323914541696,
+        0.2609597248839966
+      ],
+      "inspection_rate": [
+        0.09320376751665518,
+        0.026368195575266443
+      ],
+      "escape_rate": [
+        0.30249761348287973,
+        0.07987776429657191
+      ],
+      "lot_escape_rate": [
+        0.7018803687915706,
+        0.07649468784168803
+      ],
+      "full_inspection_rate": [
+        0.08022053756030324,
+        0.016429786989859613
+      ]
+    },
+    "reinforce@10": {
+      "cost_per_lot": [
+        7.441109579600277,
+        0.2967142902650342
+      ],
+      "inspection_rate": [
+        0.19144635883298874,
+        0.029120870124452095
+      ],
+      "escape_rate": [
+        0.12326880523855437,
+        0.03770584276392634
+      ],
+      "lot_escape_rate": [
+        0.4477138655515581,
+        0.10113984810949689
+      ],
+      "full_inspection_rate": [
+        0.14646220997013554,
+        0.031140643929979502
+      ]
+    },
+    "reinforce@20": {
+      "cost_per_lot": [
+        9.251240523776705,
+        0.3331862236389702
+      ],
+      "inspection_rate": [
+        0.2688963932919825,
+        0.02673884022596445
+      ],
+      "escape_rate": [
+        0.058872697116190434,
+        0.012848628424299697
+      ],
+      "lot_escape_rate": [
+        0.24953206366960243,
+        0.0369518606457414
+      ],
+      "full_inspection_rate": [
+        0.22507466115322766,
+        0.019977977908771264
+      ]
+    },
+    "reinforce@50": {
+      "cost_per_lot": [
+        12.152986446129106,
+        0.4191654896013287
+      ],
+      "inspection_rate": [
+        0.3231973351711463,
+        0.04439852930743271
+      ],
+      "escape_rate": [
+        0.03805773876430234,
+        0.01089221385298968
+      ],
+      "lot_escape_rate": [
+        0.1855487694632412,
+        0.04396738718337564
+      ],
+      "full_inspection_rate": [
+        0.2541350792556857,
+        0.03635019650261999
+      ]
+    },
+    "release_all@2": {
+      "cost_per_lot": [
+        4.294509533654951,
+        0.1056124559805104
+      ],
+      "inspection_rate": [
+        0.0,
+        0.0
+      ],
+      "escape_rate": [
+        1.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        1.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        0.0,
+        0.0
+      ]
+    },
+    "release_all@5": {
+      "cost_per_lot": [
+        10.736273834137375,
+        0.2640311399512766
+      ],
+      "inspection_rate": [
+        0.0,
+        0.0
+      ],
+      "escape_rate": [
+        1.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        1.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        0.0,
+        0.0
+      ]
+    },
+    "release_all@10": {
+      "cost_per_lot": [
+        21.47254766827475,
+        0.5280622799025532
+      ],
+      "inspection_rate": [
+        0.0,
+        0.0
+      ],
+      "escape_rate": [
+        1.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        1.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        0.0,
+        0.0
+      ]
+    },
+    "release_all@20": {
+      "cost_per_lot": [
+        42.9450953365495,
+        1.0561245598051063
+      ],
+      "inspection_rate": [
+        0.0,
+        0.0
+      ],
+      "escape_rate": [
+        1.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        1.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        0.0,
+        0.0
+      ]
+    },
+    "release_all@50": {
+      "cost_per_lot": [
+        107.36273834137378,
+        2.640311399512763
+      ],
+      "inspection_rate": [
+        0.0,
+        0.0
+      ],
+      "escape_rate": [
+        1.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        1.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        0.0,
+        0.0
+      ]
+    },
+    "rule_tuned@2": {
+      "cost_per_lot": [
+        4.294509533654951,
+        0.1056124559805104
+      ],
+      "inspection_rate": [
+        0.0,
+        0.0
+      ],
+      "escape_rate": [
+        1.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        1.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        0.0,
+        0.0
+      ]
+    },
+    "rule_tuned@5": {
+      "cost_per_lot": [
+        6.561118768665288,
+        0.2766802997309626
+      ],
+      "inspection_rate": [
+        0.12291109579600276,
+        0.0019195223947227691
+      ],
+      "escape_rate": [
+        0.32477039833944893,
+        0.014938265940386856
+      ],
+      "lot_escape_rate": [
+        0.6976023733905811,
+        0.008952897330279685
+      ],
+      "full_inspection_rate": [
+        0.08636572478750287,
+        0.001999502494502893
+      ]
+    },
+    "rule_tuned@10": {
+      "cost_per_lot": [
+        9.314966689639329,
+        0.32924973765278825
+      ],
+      "inspection_rate": [
+        0.18648793935217092,
+        0.0036013426446903567
+      ],
+      "escape_rate": [
+        0.21666208370126766,
+        0.009914383516644953
+      ],
+      "lot_escape_rate": [
+        0.5947564891263275,
+        0.013901211934195773
+      ],
+      "full_inspection_rate": [
+        0.11574776016540318,
+        0.0039145028746634305
+      ]
+    },
+    "rule_tuned@20": {
+      "cost_per_lot": [
+        12.834562370778775,
+        0.470853833532283
+      ],
+      "inspection_rate": [
+        0.2879104066161268,
+        0.004262373927471442
+      ],
+      "escape_rate": [
+        0.13124677214456723,
+        0.008597955344532553
+      ],
+      "lot_escape_rate": [
+        0.4669177564956418,
+        0.015382276965294565
+      ],
+      "full_inspection_rate": [
+        0.15227429359062714,
+        0.005074254675561214
+      ]
+    },
+    "rule_tuned@50": {
+      "cost_per_lot": [
+        18.487353549276364,
+        0.44673055042767
+      ],
+      "inspection_rate": [
+        0.4983041580519183,
+        0.0371150866650672
+      ],
+      "escape_rate": [
+        0.05623231810238777,
+        0.011923591342587728
+      ],
+      "lot_escape_rate": [
+        0.2773916729610923,
+        0.035238418335354536
+      ],
+      "full_inspection_rate": [
+        0.20638640018378132,
+        0.009741381674984912
+      ]
+    },
+    "sarsa@2": {
+      "cost_per_lot": [
+        4.259832299563518,
+        0.09662675845325679
+      ],
+      "inspection_rate": [
+        0.08552216861934298,
+        0.059460138047555046
+      ],
+      "escape_rate": [
+        0.4948776223620982,
+        0.35143368886396026
+      ],
+      "lot_escape_rate": [
+        0.8252504771714637,
+        0.1217672586223421
+      ],
+      "full_inspection_rate": [
+        0.045600735125201006,
+        0.031710110377670186
+      ]
+    },
+    "sarsa@5": {
+      "cost_per_lot": [
+        6.9547323684815066,
+        0.6605212666320978
+      ],
+      "inspection_rate": [
+        0.16655593843326438,
+        0.057208483219583633
+      ],
+      "escape_rate": [
+        0.26026790372416597,
+        0.07426083118086763
+      ],
+      "lot_escape_rate": [
+        0.652741343009818,
+        0.061974405523990174
+      ],
+      "full_inspection_rate": [
+        0.09357914082242132,
+        0.01583819573619616
+      ]
+    },
+    "sarsa@10": {
+      "cost_per_lot": [
+        9.851355387089363,
+        1.2092538012640368
+      ],
+      "inspection_rate": [
+        0.24112979554330347,
+        0.094438173923142
+      ],
+      "escape_rate": [
+        0.17765159470436548,
+        0.057494677021841224
+      ],
+      "lot_escape_rate": [
+        0.5512504743403795,
+        0.09550699026894723
+      ],
+      "full_inspection_rate": [
+        0.11540317022742937,
+        0.021364738339659173
+      ]
+    },
+    "sarsa@20": {
+      "cost_per_lot": [
+        20.5864001837813,
+        7.524406789163583
+      ],
+      "inspection_rate": [
+        0.7367479898920285,
+        0.4568732051706086
+      ],
+      "escape_rate": [
+        0.05091280076234678,
+        0.09568900669777773
+      ],
+      "lot_escape_rate": [
+        0.18112115992239736,
+        0.3175972634944276
+      ],
+      "full_inspection_rate": [
+        0.6590512290374455,
+        0.5798431289237939
+      ]
+    },
+    "sarsa@50": {
+      "cost_per_lot": [
+        25.0,
+        0.0
+      ],
+      "inspection_rate": [
+        1.0,
+        0.0
+      ],
+      "escape_rate": [
+        0.0,
+        0.0
+      ],
+      "lot_escape_rate": [
+        0.0,
+        0.0
+      ],
+      "full_inspection_rate": [
+        1.0,
+        0.0
+      ]
+    },
+    "sarsa:a0.01-500k@2": {
+      "cost_per_lot": [
+        4.284838042729152,
+        0.21716968023163546
+      ],
+      "inspection_rate": [
+        0.10493085228577992,
+        0.0023111224864988834
+      ],
+      "escape_rate": [
+        0.3865840904254331,
+        0.04066280327326263
+      ],
+      "lot_escape_rate": [
+        0.829323836448301,
+        0.07354816930320855
+      ],
+      "full_inspection_rate": [
+        0.04356765449115553,
+        0.02061293496814725
+      ]
+    },
+    "sarsa:a0.01-500k@5": {
+      "cost_per_lot": [
+        7.080013783597519,
+        0.5905311877265069
+      ],
+      "inspection_rate": [
+        0.16431932000918908,
+        0.06119967534482061
+      ],
+      "escape_rate": [
+        0.27615354408194687,
+        0.08830231454742221
+      ],
+      "lot_escape_rate": [
+        0.6951699523375672,
+        0.06983940827264232
+      ],
+      "full_inspection_rate": [
+        0.07590167700436481,
+        0.013828195884123878
+      ]
+    },
+    "sarsa:a0.01-500k@10": {
+      "cost_per_lot": [
+        10.044256834367102,
+        0.8282807179196633
+      ],
+      "inspection_rate": [
+        0.25662899150011487,
+        0.08473058277569737
+      ],
+      "escape_rate": [
+        0.1684993079915279,
+        0.060473629425889575
+      ],
+      "lot_escape_rate": [
+        0.5463087058080309,
+        0.06952219299223975
+      ],
+      "full_inspection_rate": [
+        0.11338157592464966,
+        0.010415579376397435
+      ]
+    },
+    "sarsa:a0.01-500k@20": {
+      "cost_per_lot": [
+        13.16466804502642,
+        0.9057663725530221
+      ],
+      "inspection_rate": [
+        0.34753779002986446,
+        0.08557284350460663
+      ],
+      "escape_rate": [
+        0.10427388557918071,
+        0.032778720488629495
+      ],
+      "lot_escape_rate": [
+        0.40997650884319514,
+        0.07256406982684914
+      ],
+      "full_inspection_rate": [
+        0.16320928095566276,
+        0.027119749556023115
+      ]
+    },
+    "sarsa:a0.01-500k@50": {
+      "cost_per_lot": [
+        23.718722719963246,
+        3.557396032559194
+      ],
+      "inspection_rate": [
+        0.9047103147254767,
+        0.26456658025628854
+      ],
+      "escape_rate": [
+        0.01035097192224622,
+        0.02873890532756031
+      ],
+      "lot_escape_rate": [
+        0.05501222493887531,
+        0.15273842265758034
+      ],
+      "full_inspection_rate": [
+        0.839811624167241,
+        0.4447542319904483
+      ]
+    },
+    "sprt_tuned@2": {
+      "cost_per_lot": [
+        4.244624396967609,
+        0.12136249536753174
+      ],
+      "inspection_rate": [
+        0.11029588789340683,
+        0.0008576421613094763
+      ],
+      "escape_rate": [
+        0.3461399337739583,
+        0.01720988654494768
+      ],
+      "lot_escape_rate": [
+        0.7407306542183061,
+        0.01004222586863716
+      ],
+      "full_inspection_rate": [
+        0.07025040202159431,
+        0.000839834402915009
+      ]
+    },
+    "sprt_tuned@5": {
+      "cost_per_lot": [
+        6.474419940271076,
+        0.28027025067285877
+      ],
+      "inspection_rate": [
+        0.11101447277739492,
+        0.001046395057863128
+      ],
+      "escape_rate": [
+        0.3443530480464403,
+        0.01910036553511226
+      ],
+      "lot_escape_rate": [
+        0.7375291313379544,
+        0.013475671032275755
+      ],
+      "full_inspection_rate": [
+        0.07129565816678153,
+        0.0015530376803504357
+      ]
+    },
+    "sprt_tuned@10": {
+      "cost_per_lot": [
+        9.352193889271767,
+        0.3285001583333076
+      ],
+      "inspection_rate": [
+        0.184122214564668,
+        0.023767240757867614
+      ],
+      "escape_rate": [
+        0.2210660675999983,
+        0.025178337335440972
+      ],
+      "lot_escape_rate": [
+        0.6241449256350841,
+        0.02472604106268522
+      ],
+      "full_inspection_rate": [
+        0.0996209510682288,
+        0.005041326982803773
+      ]
+    },
+    "sprt_tuned@20": {
+      "cost_per_lot": [
+        12.834562370778775,
+        0.470853833532283
+      ],
+      "inspection_rate": [
+        0.2879104066161268,
+        0.004262373927471442
+      ],
+      "escape_rate": [
+        0.13124677214456723,
+        0.008597955344532553
+      ],
+      "lot_escape_rate": [
+        0.4669177564956418,
+        0.015382276965294565
+      ],
+      "full_inspection_rate": [
+        0.15227429359062714,
+        0.005074254675561214
+      ]
+    },
+    "sprt_tuned@50": {
+      "cost_per_lot": [
+        18.433494141971057,
+        0.5550777751309809
+      ],
+      "inspection_rate": [
+        0.46807718814610616,
+        0.042764172845497495
+      ],
+      "escape_rate": [
+        0.0628196115184037,
+        0.010411999980112328
+      ],
+      "lot_escape_rate": [
+        0.3011339410609432,
+        0.03387194073126623
+      ],
+      "full_inspection_rate": [
+        0.19689869055823572,
+        0.007233673413902829
+      ]
+    }
+  },
+  "features": [
+    {
+      "key": "dp_empirical",
+      "ratio": 5.0,
+      "rel_mean": 0.0,
+      "rel_ci": 0.0,
+      "n": 5
+    },
+    {
+      "key": "dp_empirical",
+      "ratio": 10.0,
+      "rel_mean": 0.0,
+      "rel_ci": 0.0,
+      "n": 5
+    },
+    {
+      "key": "dp_empirical",
+      "ratio": 20.0,
+      "rel_mean": 0.0,
+      "rel_ci": 0.0,
+      "n": 5
+    },
+    {
+      "key": "dp_product",
+      "ratio": 5.0,
+      "rel_mean": -5.446006603138345,
+      "rel_ci": 1.557402635498672,
+      "n": 5
+    },
+    {
+      "key": "dp_product",
+      "ratio": 10.0,
+      "rel_mean": -5.024428919672646,
+      "rel_ci": 1.3560393278597485,
+      "n": 5
+    },
+    {
+      "key": "dp_product",
+      "ratio": 20.0,
+      "rel_mean": -8.966976430517812,
+      "rel_ci": 1.0314742571794737,
+      "n": 5
+    },
+    {
+      "key": "reinforce:all",
+      "ratio": 5.0,
+      "rel_mean": -2.8118870647846954,
+      "rel_ci": 4.380368862384245,
+      "n": 5
+    },
+    {
+      "key": "reinforce:all",
+      "ratio": 10.0,
+      "rel_mean": -4.857185278399525,
+      "rel_ci": 2.742239536030328,
+      "n": 5
+    },
+    {
+      "key": "reinforce:all",
+      "ratio": 20.0,
+      "rel_mean": -7.305630252565413,
+      "rel_ci": 1.770474525528301,
+      "n": 5
+    },
+    {
+      "key": "reinforce:count",
+      "ratio": 5.0,
+      "rel_mean": 0.5016575782612631,
+      "rel_ci": 0.6440749061641441,
+      "n": 5
+    },
+    {
+      "key": "reinforce:count",
+      "ratio": 10.0,
+      "rel_mean": 0.7871369837254849,
+      "rel_ci": 1.8848929132782675,
+      "n": 5
+    },
+    {
+      "key": "reinforce:count",
+      "ratio": 20.0,
+      "rel_mean": 2.118203034343109,
+      "rel_ci": 3.987837321056875,
+      "n": 5
+    },
+    {
+      "key": "reinforce:count+failrate",
+      "ratio": 5.0,
+      "rel_mean": 0.4057062373584719,
+      "rel_ci": 0.8602649208129431,
+      "n": 5
+    },
+    {
+      "key": "reinforce:count+failrate",
+      "ratio": 10.0,
+      "rel_mean": -0.014621017942531012,
+      "rel_ci": 1.546484802928233,
+      "n": 5
+    },
+    {
+      "key": "reinforce:count+failrate",
+      "ratio": 20.0,
+      "rel_mean": -3.0115400871892617,
+      "rel_ci": 1.9651104397034118,
+      "n": 5
+    },
+    {
+      "key": "reinforce:count+pattern",
+      "ratio": 5.0,
+      "rel_mean": 0.2907966383162641,
+      "rel_ci": 0.6070081781077133,
+      "n": 5
+    },
+    {
+      "key": "reinforce:count+pattern",
+      "ratio": 10.0,
+      "rel_mean": 0.011746679441706487,
+      "rel_ci": 1.4559385588994387,
+      "n": 5
+    },
+    {
+      "key": "reinforce:count+pattern",
+      "ratio": 20.0,
+      "rel_mean": 0.3174853995070426,
+      "rel_ci": 1.4483432656412927,
+      "n": 5
+    },
+    {
+      "key": "reinforce:count+pattern+failrate",
+      "ratio": 5.0,
+      "rel_mean": 0.30595090691196924,
+      "rel_ci": 0.9563758278492613,
+      "n": 5
+    },
+    {
+      "key": "reinforce:count+pattern+failrate",
+      "ratio": 10.0,
+      "rel_mean": 0.27000410757729965,
+      "rel_ci": 2.109948686474393,
+      "n": 5
+    },
+    {
+      "key": "reinforce:count+pattern+failrate",
+      "ratio": 20.0,
+      "rel_mean": -2.256300335141934,
+      "rel_ci": 2.048689444210381,
+      "n": 5
+    },
+    {
+      "key": "reinforce:count+product",
+      "ratio": 5.0,
+      "rel_mean": -4.558707011440416,
+      "rel_ci": 0.9820877835951766,
+      "n": 5
+    },
+    {
+      "key": "reinforce:count+product",
+      "ratio": 10.0,
+      "rel_mean": -3.541303951924013,
+      "rel_ci": 1.435821466312937,
+      "n": 5
+    },
+    {
+      "key": "reinforce:count+product",
+      "ratio": 20.0,
+      "rel_mean": -4.164697791181886,
+      "rel_ci": 7.80339658400696,
+      "n": 5
+    }
+  ],
+  "hparams": {
+    "a2c:ent0": [
+      14.665685164212912,
+      0.911477997622179
+    ],
+    "a2c:ent0.01": [
+      13.857531143827861,
+      0.4876035058571854
+    ],
+    "a2c:ent0.05": [
+      13.783182332955832,
+      0.7939848074747795
+    ],
+    "double_q:alpha0.01": [
+      14.791676104190262,
+      0.6722024187028972
+    ],
+    "double_q:alpha0.05": [
+      18.772763306908267,
+      7.064649326975149
+    ],
+    "double_q:alpha0.2": [
+      25.0,
+      0.0
+    ],
+    "dqn:lr0.0001": [
+      13.567836919592299,
+      0.6297612281005048
+    ],
+    "dqn:lr0.0005": [
+      14.075651189127973,
+      1.1914360431777713
+    ],
+    "dqn:lr0.002": [
+      13.79428086070215,
+      0.6702803642922366
+    ],
+    "dqn:vanilla": [
+      13.725311438278595,
+      0.717360804442953
+    ],
+    "qlearning:alpha0.01": [
+      16.136523216308042,
+      1.1498542202654383
+    ],
+    "qlearning:alpha0.05": [
+      15.843318233295582,
+      1.4878392168120922
+    ],
+    "qlearning:alpha0.2": [
+      16.59739524348811,
+      1.909526263190583
+    ],
+    "qlearning:eps0.3-0.05": [
+      16.19739524348811,
+      1.6258882667059948
+    ],
+    "qlearning:eps0.8-0.05": [
+      15.843318233295582,
+      1.4878392168120922
+    ],
+    "qlearning:eps0.8-0.2": [
+      16.456851642129106,
+      2.7385611875073166
+    ],
+    "qlearning:gamma0.8": [
+      22.97604756511891,
+      0.6389418000519976
+    ],
+    "qlearning:gamma0.95": [
+      17.21211778029445,
+      1.4671396363730589
+    ],
+    "qlearning:gamma1": [
+      15.843318233295582,
+      1.4878392168120922
+    ],
+    "reinforce:ent0": [
+      14.087882219705548,
+      1.7793624093371803
+    ],
+    "reinforce:ent0.01": [
+      13.741053227633069,
+      0.924607488905092
+    ],
+    "reinforce:ent0.05": [
+      13.488391845979615,
+      0.7940901612972836
+    ]
+  },
+  "order": {
+    "qlearning:index-last0": [
+      16.77304643261608,
+      1.2038827844001103
+    ],
+    "qlearning:index-last1": [
+      17.403850509626274,
+      2.662364660394464
+    ],
+    "qlearning:random-last0": [
+      15.843318233295582,
+      1.4878392168120922
+    ],
+    "qlearning:random-last1": [
+      16.616591166477917,
+      1.1478764355519417
+    ]
+  }
+}
