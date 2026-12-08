@@ -401,6 +401,7 @@ def related_slide(deck: Deck) -> None:
             [Run("고전적 순차 검정과 데이터", bold=True)],
             "Wald, Sequential Tests of Statistical Hypotheses, Ann. Math. Statist. 1945 (SPRT)",
             "Wu, Jang, Chen, Wafer Map Failure Pattern Recognition and Similarity Ranking for Large-Scale Data Sets, IEEE TSM 2015 (WM-811K)",
+            "Kaggle 노트북 loozin/wm-811k-wafermap: 패턴 웨이퍼 25,519장을 59차원 특징(밀도·Radon·기하) + One-vs-One LinearSVC로 분류(test 정확도 79%). 웨이퍼 단위 분류라 로트 정보는 쓰지 않는다",
         ],
         MARGIN,
         BODY_TOP,

@@ -156,6 +156,7 @@ tests/           회귀 테스트 (환경 참조 구현 대조, DP 값 검증, �
 - US Patent 11,740,560, "Method for determining an inspection strategy for a group of substrates in a semiconductor manufacturing process."
 - "A Reinforcement Learning Framework for Good die in bad neighborhood," DATE.
 - M.-J. Wu, J.-S. R. Jang, J.-L. Chen, "Wafer Map Failure Pattern Recognition and Similarity Ranking for Large-Scale Data Sets," *IEEE Trans. Semiconductor Manufacturing* 28(1), 2015. (WM-811K)
+- Kaggle 노트북 [loozin/wm-811k-wafermap](https://www.kaggle.com/code/loozin/wm-811k-wafermap): 패턴 웨이퍼 25,519장을 59차원 손 특징(영역 밀도·Radon 변환·기하)과 One-vs-One LinearSVC로 분류한다(test 정확도 79%). 웨이퍼 단위 분류이고 `lotName`·`waferIndex`는 쓰지 않는다.
 - A. Wald, "Sequential Tests of Statistical Hypotheses," *Annals of Mathematical Statistics* 16(2), 1945. (SPRT)
 
 위 Dekhovich 등의 연구는 **웨이퍼 한 장 안에서** 어디를 측정할지 고른다. 이 프로젝트는 **로트(25장) 단위로** 몇 장을 검사하고 언제 로트를 통과·보류할지 고르는 다른 문제다.
