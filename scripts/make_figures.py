@@ -316,10 +316,10 @@ def plot_learning_curves(df: pd.DataFrame, path: Path, ratio: float) -> None:
         ax.axhline(ref, color=plotstyle.INK_2, linestyle="--", linewidth=1.2, label="DP (경험적 사전)")
         ax.axhline(ctx, color=plotstyle.INK_2, linestyle=":", linewidth=1.2, label="DP (제품 위험군)")
         ax.set_title(title)
-        ax.set_xlabel("학습 에피소드 (로트) 수")
+        ax.set_xlabel("학습 에피소드 (상자) 수")
         ax.xaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v / 1000:.0f}k"))
         ax.legend(fontsize=8.5)
-    axes[0, 0].set_ylabel(f"val 로트당 평균 비용 (비율 {ratio:g})")
+    axes[0, 0].set_ylabel(f"val 상자당 평균 비용 (비율 {ratio:g})")
     axes[0, 0].set_ylim(min(ref, ctx) * 0.85, 25.5 if ratio >= 10 else ref * 1.6)
     plotstyle.save(fig, path)
 
@@ -414,11 +414,11 @@ def plot_deep_policy(df: pd.DataFrame, key: str, ratio: float, path: Path) -> di
         ax.text(1.02, y, f"평균 {m:.1f}장 검사", va="center", fontsize=9, color=plotstyle.INK_2)
     ax.set_yticks(ys, [f"{name} (n={n})" for name, n, _, _ in rows])
     ax.set_xlim(0, 1.0)
-    ax.set_xlabel("로트 비율")
-    ax.set_title("첫 웨이퍼의 패턴에 따른 로트 최종 처리")
+    ax.set_xlabel("상자 비율")
+    ax.set_title("첫 웨이퍼의 패턴에 따른 상자 최종 처리")
     ax.legend(fontsize=8.5, loc="lower left", bbox_to_anchor=(0.0, 1.06), ncol=2, borderaxespad=0)
     ax.title.set_position((0.5, 1.14))
-    fig.suptitle(f"{LABELS[key]}이 배운 정책 (비용 비율 {ratio:g}, seed 0 test 로트)", fontsize=12, fontweight="bold", y=1.06)
+    fig.suptitle(f"{LABELS[key]}이 배운 정책 (비용 비율 {ratio:g}, seed 0 test 상자)", fontsize=12, fontweight="bold", y=1.06)
     plotstyle.save(fig, path)
     return {
         "first_action_by_prior_bin": {f"{bins[int(i)]:.3f}": [float(v) for v in share.loc[i]] for i in share.index},
@@ -439,7 +439,7 @@ def plot_variants(df: pd.DataFrame, path: Path, title: str, label_of: dict[str, 
         ax.set_xticks(range(len(keys)), [label_of.get(k, k) for k in keys], rotation=25, ha="right")
         ax.set_title(panel_title, pad=10)
         ax.set_xlim(-0.6, len(keys) - 0.1)
-    np.atleast_1d(axes)[0].set_ylabel("test 로트당 평균 비용")
+    np.atleast_1d(axes)[0].set_ylabel("test 상자당 평균 비용")
     fig.suptitle(title, fontsize=12, fontweight="bold", y=1.08)
     plotstyle.save(fig, path)
 

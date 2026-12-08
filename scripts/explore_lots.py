@@ -74,9 +74,9 @@ def plot_lot_sizes(frame: pd.DataFrame, out: Path) -> dict[str, float]:
     hist = sizes.value_counts().reindex(range(1, LOT_SIZE + 1), fill_value=0)
     fig, ax = plt.subplots(figsize=(7.5, 3.6))
     ax.bar(hist.index, hist.values, color=plotstyle.SERIES[0], width=0.8)
-    ax.set_xlabel("로트당 웨이퍼 수")
-    ax.set_ylabel("로트 수")
-    ax.set_title(f"로트 크기 분포 (전체 {sizes.size:,}개 로트, 25장 로트 {np.mean(sizes == LOT_SIZE):.1%})")
+    ax.set_xlabel("상자당 웨이퍼 수")
+    ax.set_ylabel("상자 수")
+    ax.set_title(f"상자 크기 분포 (전체 {sizes.size:,}개 상자, 25장 상자 {np.mean(sizes == LOT_SIZE):.1%})")
     ax.set_xticks([1, 5, 10, 15, 20, 25])
     plotstyle.save(fig, out / "fig_lot_size.png")
     return {"lots": int(sizes.size), "mean": float(sizes.mean()), "median": float(sizes.median()), "frac_25": float(np.mean(sizes == LOT_SIZE))}
@@ -93,13 +93,13 @@ def plot_label_coverage(frame: pd.DataFrame, out: Path) -> dict[str, float]:
     axes[0].barh(names[::-1], values[::-1], color=[plotstyle.MUTED, plotstyle.MUTED, plotstyle.SERIES[0]])
     for i, v in enumerate(values[::-1]):
         axes[0].text(v, i, f" {v:,}", va="center", color=plotstyle.INK_2)
-    axes[0].set_title("로트별 라벨 상태")
-    axes[0].set_xlabel("로트 수")
+    axes[0].set_title("상자별 라벨 상태")
+    axes[0].set_xlabel("상자 수")
     axes[0].set_xlim(0, max(values) * 1.25)
     axes[1].hist(partial.values, bins=np.linspace(0, 1, 26), color=plotstyle.SERIES[1])
-    axes[1].set_title("일부 라벨 로트의 라벨 비율")
-    axes[1].set_xlabel("로트 안에서 라벨이 붙은 웨이퍼 비율")
-    axes[1].set_ylabel("로트 수")
+    axes[1].set_title("일부 라벨 상자의 라벨 비율")
+    axes[1].set_xlabel("상자 안에서 라벨이 붙은 웨이퍼 비율")
+    axes[1].set_ylabel("상자 수")
     plotstyle.save(fig, out / "fig_label_coverage.png")
     return {"fully_labeled_lots": full, "partially_labeled_lots": int(partial.size), "unlabeled_lots": none, "partial_labeled_fraction_median": float(partial.median())}
 
@@ -113,13 +113,13 @@ def plot_defects_per_lot(results: dict[str, npt.NDArray[np.bool_]], titles: dict
         observed = np.bincount(counts, minlength=n + 1) / counts.size
         p = counts.mean() / n
         alpha, beta = fit_beta_binomial(counts, n)
-        ax.bar(k, observed, color=plotstyle.SERIES[0], width=0.8, label="실제 로트")
+        ax.bar(k, observed, color=plotstyle.SERIES[0], width=0.8, label="실제 상자")
         ax.plot(k, stats.binom.pmf(k, n, p), color=plotstyle.SERIES[1], marker="o", markersize=4, label=f"이항분포 (p={p:.3f}, 독립 가정)")
         ax.plot(k, beta_binomial_pmf(n, alpha, beta), color=plotstyle.SERIES[2], marker="s", markersize=4, label=f"베타-이항 적합 (a={alpha:.2f}, b={beta:.2f})")
         ax.set_yscale("log")
         ax.set_ylim(1e-4, 1.0)
-        ax.set_xlabel("로트(25장) 안의 불량 웨이퍼 수")
-        ax.set_ylabel("로트 비율 (로그)")
+        ax.set_xlabel("상자(25장) 안의 불량 웨이퍼 수")
+        ax.set_ylabel("상자 비율 (로그)")
         ax.set_title(titles[name])
         ax.legend(loc="upper right", fontsize=9)
     plotstyle.save(fig, out / "fig_defects_per_lot.png")
@@ -139,13 +139,13 @@ def plot_conditional(
     base = [summaries[n]["p_defect"] for n in names]
     cond = [summaries[n]["p_defect_given_same_lot_defect"] for n in names]
     ax.bar(x - 0.18, base, width=0.34, color=plotstyle.MUTED, label="P(불량)")
-    ax.bar(x + 0.18, cond, width=0.34, color=plotstyle.SERIES[0], label="P(불량 | 같은 로트 다른 웨이퍼 불량)")
+    ax.bar(x + 0.18, cond, width=0.34, color=plotstyle.SERIES[0], label="P(불량 | 같은 상자 다른 웨이퍼 불량)")
     for xi, b, c in zip(x, base, cond, strict=True):
         ax.text(xi - 0.18, b, f"{b:.1%}", ha="center", va="bottom", fontsize=9, color=plotstyle.INK_2)
         ax.text(xi + 0.18, c, f"{c:.1%}", ha="center", va="bottom", fontsize=9, color=plotstyle.INK_2)
     ax.set_xticks(x, [titles[n].split(" (")[0] for n in names])
     ax.set_ylim(0, 1)
-    ax.set_title("같은 로트 안 불량 상관")
+    ax.set_title("같은 상자 안 불량 상관")
     ax.legend(loc="upper left", fontsize=9)
     counts = defect.sum(axis=1, keepdims=True)
     rest = (counts - defect) / (defect.shape[1] - 1)
@@ -165,8 +165,8 @@ def plot_conditional(
         ax.text(v["p_other_defect"], y, f" {v['p_other_defect']:.1%}  (n={v['wafers']:,})", va="center", fontsize=9, color=plotstyle.INK_2)
     ax.set_yticks(ys, [name for name, _ in ordered])
     ax.set_xlim(0, 1.15)
-    ax.set_xlabel("같은 로트 나머지 24장 중 불량 비율")
-    ax.set_title("웨이퍼 i의 패턴별 같은 로트 나머지 불량률 (라벨 기준)")
+    ax.set_xlabel("같은 상자 나머지 24장 중 불량 비율")
+    ax.set_title("웨이퍼 i의 패턴별 같은 상자 나머지 불량률 (라벨 기준)")
     plotstyle.save(fig, out / "fig_conditional.png")
     return rows
 
@@ -180,7 +180,7 @@ def plot_order_offset(defect: npt.NDArray[np.bool_], out: Path, seed: int = 0) -
     by_random = [float(shuffled[:, k:][shuffled[:, :-k]].mean()) for k in offsets]
     fig, ax = plt.subplots(figsize=(7.5, 3.6))
     ax.plot(offsets, by_index, color=plotstyle.SERIES[0], marker="o", markersize=4, label="waferIndex 순서")
-    ax.plot(offsets, by_random, color=plotstyle.SERIES[1], marker="s", markersize=4, label="로트마다 무작위로 섞은 순서")
+    ax.plot(offsets, by_random, color=plotstyle.SERIES[1], marker="s", markersize=4, label="상자마다 무작위로 섞은 순서")
     ax.axhline(float(defect.mean()), color=plotstyle.MUTED, linestyle="--", linewidth=1.2, label="P(불량)")
     ax.set_xlabel("웨이퍼 간격 k")
     ax.set_ylabel("P(웨이퍼 i+k 불량 | 웨이퍼 i 불량)")
@@ -262,7 +262,7 @@ def plot_example_lot(store: WaferStore, lot_ids: npt.NDArray[np.int64], defect: 
         ax.imshow(store.wafer_map(int(i)), cmap=cmap, vmin=0, vmax=2, interpolation="nearest")
         name = PATTERN_NAMES[int(store.label[i])]
         ax.set_title(f"#{int(store.wafer_index[i])} {name}", fontsize=9, color=plotstyle.NEGATIVE if store.label[i] > 0 else plotstyle.INK_2)
-    fig.suptitle(f"한 로트({store.lot_names[lot]})의 웨이퍼 25장: 불량 {int(counts[pick])}장", fontsize=13, fontweight="bold")
+    fig.suptitle(f"한 상자({store.lot_names[lot]})의 웨이퍼 25장: 불량 {int(counts[pick])}장", fontsize=13, fontweight="bold")
     plotstyle.save(fig, out / "fig_example_lot.png")
     return lot
 
@@ -312,8 +312,8 @@ def main() -> None:
     label_defect, label_label, label_lots = lot_matrix(store, "label")
     fail_defect, _, _ = lot_matrix(store, "failrate")
     titles = {
-        "label": f"라벨 기준 (패턴 있음 = 불량, {label_defect.shape[0]:,}개 로트)",
-        "failrate": f"die 불량률 > {SETTINGS['failrate'].threshold} 기준 ({fail_defect.shape[0]:,}개 로트)",
+        "label": f"라벨 기준 (패턴 있음 = 불량, {label_defect.shape[0]:,}개 상자)",
+        "failrate": f"die 불량률 > {SETTINGS['failrate'].threshold} 기준 ({fail_defect.shape[0]:,}개 상자)",
     }
     matrices = {"label": label_defect, "failrate": fail_defect}
     correlation = {name: correlation_summary(m) for name, m in matrices.items()}
