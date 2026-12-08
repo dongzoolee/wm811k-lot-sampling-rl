@@ -121,7 +121,7 @@
       "vs_dp_empirical_pct": 408.3193657984145
     },
     {
-      "method": "무작위 1장 + 보류",
+      "method": "무작위 1장 + HOLD",
       "key": "random_k:k1",
       "ratio": 2.0,
       "cost_mean": 5.932389580973952,
@@ -129,7 +129,7 @@
       "vs_dp_empirical_pct": 18.27219659423253
     },
     {
-      "method": "무작위 1장 + 보류",
+      "method": "무작위 1장 + HOLD",
       "key": "random_k:k1",
       "ratio": 5.0,
       "cost_mean": 9.166308040770101,
@@ -137,7 +137,7 @@
       "vs_dp_empirical_pct": 6.096513745282275
     },
     {
-      "method": "무작위 1장 + 보류",
+      "method": "무작위 1장 + HOLD",
       "key": "random_k:k1",
       "ratio": 10.0,
       "cost_mean": 14.556172140430352,
@@ -145,7 +145,7 @@
       "vs_dp_empirical_pct": 0.848343760214545
     },
     {
-      "method": "무작위 1장 + 보류",
+      "method": "무작위 1장 + HOLD",
       "key": "random_k:k1",
       "ratio": 20.0,
       "cost_mean": 25.33590033975085,
@@ -153,7 +153,7 @@
       "vs_dp_empirical_pct": 14.143660634428494
     },
     {
-      "method": "무작위 1장 + 보류",
+      "method": "무작위 1장 + HOLD",
       "key": "random_k:k1",
       "ratio": 50.0,
       "cost_mean": 57.67508493771235,
@@ -161,7 +161,7 @@
       "vs_dp_empirical_pct": 130.7003397508494
     },
     {
-      "method": "무작위 3장 + 보류",
+      "method": "무작위 3장 + HOLD",
       "key": "random_k:k3",
       "ratio": 2.0,
       "cost_mean": 8.949150622876557,
@@ -169,7 +169,7 @@
       "vs_dp_empirical_pct": 78.41921689163027
     },
     {
-      "method": "무작위 3장 + 보류",
+      "method": "무작위 3장 + HOLD",
       "key": "random_k:k3",
       "ratio": 5.0,
       "cost_mean": 11.345753114382784,
@@ -177,7 +177,7 @@
       "vs_dp_empirical_pct": 31.32767353375122
     },
     {
-      "method": "무작위 3장 + 보류",
+      "method": "무작위 3장 + HOLD",
       "key": "random_k:k3",
       "ratio": 10.0,
       "cost_mean": 15.3400906002265,
@@ -185,7 +185,7 @@
       "vs_dp_empirical_pct": 6.293703948441714
     },
     {
-      "method": "무작위 3장 + 보류",
+      "method": "무작위 3장 + HOLD",
       "key": "random_k:k3",
       "ratio": 20.0,
       "cost_mean": 23.328765571913927,
@@ -193,7 +193,7 @@
       "vs_dp_empirical_pct": 5.131224724820345
     },
     {
-      "method": "무작위 3장 + 보류",
+      "method": "무작위 3장 + HOLD",
       "key": "random_k:k3",
       "ratio": 50.0,
       "cost_mean": 47.294790486976225,
@@ -201,7 +201,7 @@
       "vs_dp_empirical_pct": 89.17916194790486
     },
     {
-      "method": "무작위 5장 + 보류",
+      "method": "무작위 5장 + HOLD",
       "key": "random_k:k5",
       "ratio": 2.0,
       "cost_mean": 11.612344280860702,
@@ -209,7 +209,7 @@
       "vs_dp_empirical_pct": 131.51354585151458
     },
     {
-      "method": "무작위 5장 + 보류",
+      "method": "무작위 5장 + HOLD",
       "key": "random_k:k5",
       "ratio": 5.0,
       "cost_mean": 13.421007927519819,
@@ -217,7 +217,7 @@
       "vs_dp_empirical_pct": 55.360105502281705
     },
     {
-      "method": "무작위 5장 + 보류",
+      "method": "무작위 5장 + HOLD",
       "key": "random_k:k5",
       "ratio": 10.0,
       "cost_mean": 16.435447338618346,
@@ -225,7 +225,7 @@
       "vs_dp_empirical_pct": 13.905768394822863
     },
     {
-      "method": "무작위 5장 + 보류",
+      "method": "무작위 5장 + HOLD",
       "key": "random_k:k5",
       "ratio": 20.0,
       "cost_mean": 22.464326160815403,
@@ -233,7 +233,7 @@
       "vs_dp_empirical_pct": 1.2417763641934854
     },
     {
-      "method": "무작위 5장 + 보류",
+      "method": "무작위 5장 + HOLD",
       "key": "random_k:k5",
       "ratio": 50.0,
       "cost_mean": 40.55096262740657,
@@ -241,7 +241,7 @@
       "vs_dp_empirical_pct": 62.20385050962627
     },
     {
-      "method": "1·13·25번 + 보류",
+      "method": "1·13·25번 + HOLD",
       "key": "fixed_slots:1-13-25",
       "ratio": 2.0,
       "cost_mean": 9.211551528878823,
@@ -249,7 +249,7 @@
       "vs_dp_empirical_pct": 83.61592809221344
     },
     {
-      "method": "1·13·25번 + 보류",
+      "method": "1·13·25번 + HOLD",
       "key": "fixed_slots:1-13-25",
       "ratio": 5.0,
       "cost_mean": 11.48788221970555,
@@ -257,7 +257,7 @@
       "vs_dp_empirical_pct": 32.99438563313446
     },
     {
-      "method": "1·13·25번 + 보류",
+      "method": "1·13·25번 + HOLD",
       "key": "fixed_slots:1-13-25",
       "ratio": 10.0,
       "cost_mean": 15.281766704416762,
@@ -265,7 +265,7 @@
       "vs_dp_empirical_pct": 5.902167274719163
     },
     {
-      "method": "1·13·25번 + 보류",
+      "method": "1·13·25번 + HOLD",
       "key": "fixed_slots:1-13-25",
       "ratio": 20.0,
       "cost_mean": 22.869535673839188,
@@ -273,7 +273,7 @@
       "vs_dp_empirical_pct": 3.041905851875497
     },
     {
-      "method": "1·13·25번 + 보류",
+      "method": "1·13·25번 + HOLD",
       "key": "fixed_slots:1-13-25",
       "ratio": 50.0,
       "cost_mean": 45.63284258210646,
@@ -4154,7 +4154,7 @@
       "vs_dp_empirical_pct": 428.8406959026315
     },
     {
-      "method": "무작위 1장 + 보류",
+      "method": "무작위 1장 + HOLD",
       "key": "random_k:k1",
       "ratio": 2.0,
       "cost_mean": 4.4681139444061575,
@@ -4162,7 +4162,7 @@
       "vs_dp_empirical_pct": 7.64822448667672
     },
     {
-      "method": "무작위 1장 + 보류",
+      "method": "무작위 1장 + HOLD",
       "key": "random_k:k1",
       "ratio": 5.0,
       "cost_mean": 6.561118768665288,
@@ -4170,7 +4170,7 @@
       "vs_dp_empirical_pct": 1.7023378071379813
     },
     {
-      "method": "무작위 1장 + 보류",
+      "method": "무작위 1장 + HOLD",
       "key": "random_k:k1",
       "ratio": 10.0,
       "cost_mean": 10.049460142430508,
@@ -4178,7 +4178,7 @@
       "vs_dp_empirical_pct": 8.551093781368971
     },
     {
-      "method": "무작위 1장 + 보류",
+      "method": "무작위 1장 + HOLD",
       "key": "random_k:k1",
       "ratio": 20.0,
       "cost_mean": 17.026142889960948,
@@ -4186,7 +4186,7 @@
       "vs_dp_empirical_pct": 32.80985864701631
     },
     {
-      "method": "무작위 1장 + 보류",
+      "method": "무작위 1장 + HOLD",
       "key": "random_k:k1",
       "ratio": 50.0,
       "cost_mean": 37.95619113255226,
@@ -4194,7 +4194,7 @@
       "vs_dp_empirical_pct": 105.95403611021952
     },
     {
-      "method": "무작위 3장 + 보류",
+      "method": "무작위 3장 + HOLD",
       "key": "random_k:k3",
       "ratio": 2.0,
       "cost_mean": 6.700183781300252,
@@ -4202,7 +4202,7 @@
       "vs_dp_empirical_pct": 61.456161210034125
     },
     {
-      "method": "무작위 3장 + 보류",
+      "method": "무작위 3장 + HOLD",
       "key": "random_k:k3",
       "ratio": 5.0,
       "cost_mean": 7.763278198943257,
@@ -4210,7 +4210,7 @@
       "vs_dp_empirical_pct": 20.394205440077727
     },
     {
-      "method": "무작위 3장 + 보류",
+      "method": "무작위 3장 + HOLD",
       "key": "random_k:k3",
       "ratio": 10.0,
       "cost_mean": 9.535102228348265,
@@ -4218,7 +4218,7 @@
       "vs_dp_empirical_pct": 3.0226536526732994
     },
     {
-      "method": "무작위 3장 + 보류",
+      "method": "무작위 3장 + HOLD",
       "key": "random_k:k3",
       "ratio": 20.0,
       "cost_mean": 13.07875028715828,
@@ -4226,7 +4226,7 @@
       "vs_dp_empirical_pct": 2.007739161265092
     },
     {
-      "method": "무작위 3장 + 보류",
+      "method": "무작위 3장 + HOLD",
       "key": "random_k:k3",
       "ratio": 50.0,
       "cost_mean": 23.70969446358833,
@@ -4234,7 +4234,7 @@
       "vs_dp_empirical_pct": 28.599952082668988
     },
     {
-      "method": "무작위 5장 + 보류",
+      "method": "무작위 5장 + HOLD",
       "key": "random_k:k5",
       "ratio": 2.0,
       "cost_mean": 8.782793475763842,
@@ -4242,7 +4242,7 @@
       "vs_dp_empirical_pct": 111.65035971587383
     },
     {
-      "method": "무작위 5장 + 보류",
+      "method": "무작위 5장 + HOLD",
       "key": "random_k:k5",
       "ratio": 5.0,
       "cost_mean": 9.471801056742475,
@@ -4250,7 +4250,7 @@
       "vs_dp_empirical_pct": 46.91185890903326
     },
     {
-      "method": "무작위 5장 + 보류",
+      "method": "무작위 5장 + HOLD",
       "key": "random_k:k5",
       "ratio": 10.0,
       "cost_mean": 10.620147025040202,
@@ -4258,7 +4258,7 @@
       "vs_dp_empirical_pct": 14.77057988321262
     },
     {
-      "method": "무작위 5장 + 보류",
+      "method": "무작위 5장 + HOLD",
       "key": "random_k:k5",
       "ratio": 20.0,
       "cost_mean": 12.916838961635653,
@@ -4266,7 +4266,7 @@
       "vs_dp_empirical_pct": 0.7726624861883913
     },
     {
-      "method": "무작위 5장 + 보류",
+      "method": "무작위 5장 + HOLD",
       "key": "random_k:k5",
       "ratio": 50.0,
       "cost_mean": 19.806914771422008,
@@ -4274,7 +4274,7 @@
       "vs_dp_empirical_pct": 7.442653011017716
     },
     {
-      "method": "1·13·25번 + 보류",
+      "method": "1·13·25번 + HOLD",
       "key": "fixed_slots:1-13-25",
       "ratio": 2.0,
       "cost_mean": 6.835056283023202,
@@ -4282,7 +4282,7 @@
       "vs_dp_empirical_pct": 64.70618238519778
     },
     {
-      "method": "1·13·25번 + 보류",
+      "method": "1·13·25번 + HOLD",
       "key": "fixed_slots:1-13-25",
       "ratio": 5.0,
       "cost_mean": 7.823753733057662,
@@ -4290,7 +4290,7 @@
       "vs_dp_empirical_pct": 21.33796902231643
     },
     {
-      "method": "1·13·25번 + 보류",
+      "method": "1·13·25번 + HOLD",
       "key": "fixed_slots:1-13-25",
       "ratio": 10.0,
       "cost_mean": 9.471582816448429,
@@ -4298,7 +4298,7 @@
       "vs_dp_empirical_pct": 2.3423908660450543
     },
     {
-      "method": "1·13·25번 + 보류",
+      "method": "1·13·25번 + HOLD",
       "key": "fixed_slots:1-13-25",
       "ratio": 20.0,
       "cost_mean": 12.767240983229955,
@@ -4306,7 +4306,7 @@
       "vs_dp_empirical_pct": -0.4211989317805087
     },
     {
-      "method": "1·13·25번 + 보류",
+      "method": "1·13·25번 + HOLD",
       "key": "fixed_slots:1-13-25",
       "ratio": 50.0,
       "cost_mean": 22.654215483574543,

@@ -45,10 +45,10 @@ LABELS: dict[str, str] = {
     "release_all": "검사 안 함",
     "full_inspection": "전수 검사",
     "monitor:k3": "고정 3장 (반응 없음)",
-    "random_k:k1": "무작위 1장 + 보류",
-    "random_k:k3": "무작위 3장 + 보류",
-    "random_k:k5": "무작위 5장 + 보류",
-    "fixed_slots:1-13-25": "1·13·25번 + 보류",
+    "random_k:k1": "무작위 1장 + HOLD",
+    "random_k:k3": "무작위 3장 + HOLD",
+    "random_k:k5": "무작위 5장 + HOLD",
+    "fixed_slots:1-13-25": "1·13·25번 + HOLD",
     "rule_tuned": "규칙 (m장, r개) 튜닝",
     "sprt_tuned": "SPRT 튜닝",
     "dp_binomial": "DP (독립 이항)",
@@ -205,7 +205,7 @@ def plot_pareto(df: pd.DataFrame, frontier: pd.DataFrame, path: Path, title: str
     fig, ax = plt.subplots(figsize=(9.5, 6.2))
     fam = frontier.groupby(["family", "param"])[["inspection_rate", "escape_rate"]].mean().reset_index()
     rk = fam[fam["family"] == "random_k"].sort_values("inspection_rate")
-    ax.plot(rk["inspection_rate"], rk["escape_rate"], color=plotstyle.MUTED, linewidth=1.2, linestyle=":", label="무작위 k장 + 보류 (k=0..25)")
+    ax.plot(rk["inspection_rate"], rk["escape_rate"], color=plotstyle.MUTED, linewidth=1.2, linestyle=":", label="무작위 k장 + HOLD (k=0..25)")
     sp = fam[fam["family"] == "sprt"].sort_values("inspection_rate")
     hull = pareto_front(sp["inspection_rate"].to_numpy(), sp["escape_rate"].to_numpy())
     ax.plot(hull[:, 0], hull[:, 1], color=plotstyle.MUTED, linewidth=1.2, linestyle="-.", label="SPRT 파라미터 전체의 파레토 경계")
@@ -408,7 +408,7 @@ def plot_deep_policy(df: pd.DataFrame, key: str, ratio: float, path: Path) -> di
     rows.sort(key=lambda r: r[2])
     ys = np.arange(len(rows))
     full = np.array([r[2] for r in rows])
-    ax.barh(ys, full, color=ACTION_COLORS[HOLD], height=0.7, label="25장 모두 검사 (보류)")
+    ax.barh(ys, full, color=ACTION_COLORS[HOLD], height=0.7, label="25장 모두 검사 (HOLD)")
     ax.barh(ys, 1.0 - full, left=full, color=ACTION_COLORS[RELEASE], height=0.7, label="중간에 통과")
     for y, (_, _, _, m) in zip(ys, rows, strict=True):
         ax.text(1.02, y, f"평균 {m:.1f}장 검사", va="center", fontsize=9, color=plotstyle.INK_2)
