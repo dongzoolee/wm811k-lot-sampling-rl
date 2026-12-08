@@ -4,7 +4,7 @@ CSEG516 강화학습 텀프로젝트 · 20201612 이동주
 
 반도체 팹은 웨이퍼 25장을 한 로트로 묶어 같은 장비에 함께 흘려보낸다. 검사 장비는 비싸고 느려서 로트마다 몇 장만 골라 검사한다. 이 프로젝트는 실제 팹 웨이퍼맵 데이터셋 WM-811K로 **"한 장 더 검사할지(INSPECT), 남은 웨이퍼를 통과시킬지(RELEASE), 로트를 전수 검사로 보낼지(HOLD)"**를 고르는 강화학습 환경을 만들고, 고정 샘플링·SPRT·모델 기반 DP·표 형식 RL·신경망 RL을 비교한다.
 
-- 보고서(PPT): [`report/lot_sampling_rl_report.pptx`](report/lot_sampling_rl_report.pptx) · PDF: [`report/lot_sampling_rl_report.pdf`](report/lot_sampling_rl_report.pdf)
+- 보고서: Figma Slides로 관리한다. 제출용 PPT·PDF는 Figma에서 내보낸다.
 - 학습된 신경망 가중치: [`results/models/`](results/models/) (아래 [모델 내려받기](#학습된-모델-내려받기))
 
 ## 핵심 결과
@@ -115,11 +115,10 @@ uv pip install --python .venv/bin/python -r requirements.txt
 .venv/bin/python -m scripts.explore_lots
 .venv/bin/python -m scripts.run_experiments main order hparams features failrate --workers 7
 .venv/bin/python -m scripts.make_figures
-.venv/bin/python -m report.make_slides
 .venv/bin/python -m pytest -q
 ```
 
-`run_experiments`는 작업마다 `results/<실험>/runs/<작업>.json`을 쓰고 이미 있는 작업은 건너뛴다(`--rerun`으로 다시 실행). Apple M3 CPU 7프로세스로 1,430개 작업이 약 1시간 40분 걸린다. 특정 방법만 돌리려면 `--only qlearning dqn`처럼 쓴다. PPT의 PDF 내보내기에는 LibreOffice(`soffice`)와 Pretendard 폰트가 필요하다.
+`run_experiments`는 작업마다 `results/<실험>/runs/<작업>.json`을 쓰고 이미 있는 작업은 건너뛴다(`--rerun`으로 다시 실행). Apple M3 CPU 7프로세스로 1,430개 작업이 약 1시간 40분 걸린다. 특정 방법만 돌리려면 `--only qlearning dqn`처럼 쓴다.
 
 ## 학습된 모델 내려받기
 
@@ -143,7 +142,6 @@ print(evaluate(policy, split.test, cost_ratio=10.0).as_dict())
 wm811k/          WM-811K 로더(옛 pandas pickle 호환), 압축 캐시, 로트 단위 분할 (다른 프로젝트에서도 재사용)
 lotrl/           환경(LotInspectionEnv, 벡터화 LotBatch), 정책, 로트 불량 모델, DP, 표 형식·신경망 에이전트, 평가
 scripts/         explore_lots.py (1단계 분석), run_experiments.py (실험), make_figures.py (표·그림)
-report/          PPT 생성 스크립트와 보고서
 results/         eda/ (데이터 분석), <실험>/runs/*.json (실행별 결과), figures/ (표·그림), models/ (신경망 가중치)
 tests/           회귀 테스트 (환경 참조 구현 대조, DP 값 검증, 분할 무결성, 에이전트 수렴)
 ```
