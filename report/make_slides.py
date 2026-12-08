@@ -59,37 +59,59 @@ def title_slide(deck: Deck) -> None:
 def background_slides(deck: Deck, eda: dict[str, Any]) -> None:
     slide = deck.content(
         "문제: 비싼 검사 장비로 로트의 몇 장만 볼 수 있다",
-        "웨이퍼 25장이 한 상자(로트)로 같은 장비를 함께 거친다. 장비 이상이 생기면 같은 로트가 함께 망가지는 경향이 있다. 검사는 비싸서 몇 장만 본다.",
+        "쿠키 비유로 시작하면 쉽다. 같은 오븐에서 구운 25판 중 몇 판만 맛볼 때, 첫 판이 탔으면 더 맛보거나 전부 버리고 멀쩡하면 일찍 출하한다. 맛보는 개수를 상황에 맞게 바꾸는 것이 이 프로젝트다.",
     )
     add_image(slide, EDA / "fig_example_lot.png", MARGIN, BODY_TOP, Inches(7.4), Inches(3.0), align="left")
+    add_text(
+        slide,
+        "그림: WM-811K의 실제 로트 하나(웨이퍼 25장). 빨간 점이 불량 die, 제목이 빨간 8장이 불량 웨이퍼",
+        MARGIN,
+        Inches(4.55),
+        Inches(7.4),
+        Inches(0.4),
+        size=11,
+        color=MUTED,
+    )
     add_paragraphs(
         slide,
         [
-            [Run("웨이퍼", bold=True), Run(": 칩(die) 수백~수천 개를 한꺼번에 만드는 지름 30cm 실리콘 판")],
-            [Run("로트(lot)", bold=True), Run(": 웨이퍼 25장 묶음. 한 상자(FOUP)에 담겨 같은 장비를 비슷한 시간대에 거친다")],
-            [Run("검사 샘플링", bold=True), Run(": 검사 장비가 비싸고 느려서 로트에서 몇 장만 골라 본다. 보통 1·13·25번처럼 위치를 고정한다")],
-            [Run("고정 샘플링의 한계", bold=True), Run(": 불량 로트를 놓치거나 멀쩡한 로트에 검사를 낭비한다")],
+            [Run("상황", bold=True, color=ACCENT, size=18)],
+            "웨이퍼(칩 수백~수천 개가 박힌 실리콘 판) 25장을 한 상자(로트)에 담아 같은 장비를 함께 거치게 한다",
+            "그래서 장비에 문제가 생기면 같은 로트가 한꺼번에 망가지기 쉽다",
+            [Run("문제", bold=True, color=ACCENT, size=18)],
+            "검사 장비는 비싸고 느려서 25장 중 몇 장만 본다. 보통 1·13·25번처럼 위치를 정해 둔다",
+            "그러면 불량 로트인데 고른 웨이퍼가 멀쩡해서 통과시키거나, 멀쩡한 로트에도 똑같이 검사를 쓴다",
         ],
         MARGIN + Inches(7.7),
         BODY_TOP,
         CONTENT_W - Inches(7.7),
-        Inches(4.5),
+        Inches(4.8),
         size=15,
+        headers=(0, 3),
     )
     add_text(
         slide,
         [
             Run("목표", bold=True, color=ACCENT),
-            Run("  검사 결과를 보면서 '한 장 더 볼지, 통과시킬지, 로트 전체를 잡아 둘지'를 고르는 정책을 학습해 같은 검사량으로 불량을 더 많이 잡는다"),
+            Run(
+                "  한 장씩 결과를 보며 한 장 더 볼지(INSPECT), 남은 웨이퍼를 통과시킬지(RELEASE), 로트를 전수 검사할지(HOLD)를 그때그때 고르는 규칙을 강화학습으로 배워 같은 검사량으로 불량을 더 많이 잡는다"
+            ),
         ],
         MARGIN,
         Inches(5.0),
         Inches(7.3),
-        Inches(1.4),
+        Inches(1.2),
         size=16,
     )
     add_text(
-        slide, "그림: WM-811K의 실제 로트 하나. 빨간 점이 불량 die, 제목이 빨간 웨이퍼가 패턴 불량 웨이퍼", MARGIN, Inches(4.55), Inches(7.4), Inches(0.4), size=11, color=MUTED
+        slide,
+        "비유: 같은 오븐에서 구운 쿠키 25판 중 몇 판만 맛본다. 첫 판이 탔으면 더 맛보거나 전부 버리고, 멀쩡하면 일찍 출하한다",
+        MARGIN,
+        Inches(6.3),
+        Inches(7.3),
+        Inches(0.6),
+        size=13,
+        color=INK_2,
     )
 
     slide = deck.content(
