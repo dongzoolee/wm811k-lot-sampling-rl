@@ -150,7 +150,6 @@ tests/           회귀 테스트 (환경 참조 구현 대조, DP 값 검증, �
 
 - A. Dekhovich, O. Soloviev, M. Verhaegen, "Sequential wafer map inspection via feedback loop with reinforcement learning," *Expert Systems with Applications* 275:126996, 2025.
 - A. Dekhovich, O. Soloviev, "SupConWI-RL," ICCV Workshops, 2025.
-- A. Dekhovich, Smith, O. Soloviev, "UFLD," arXiv:2610.40421, 2026. (MixedWM38에서 웨이퍼 한 장 안의 패치 169개 중 다음 패치를 PPO로 고르고 conformal prediction으로 멈춤)
 - US Patent 11,740,560, "Method for determining an inspection strategy for a group of substrates in a semiconductor manufacturing process."
 - "A Reinforcement Learning Framework for Good die in bad neighborhood," DATE.
 - M.-J. Wu, J.-S. R. Jang, J.-L. Chen, "Wafer Map Failure Pattern Recognition and Similarity Ranking for Large-Scale Data Sets," *IEEE Trans. Semiconductor Manufacturing* 28(1), 2015. (WM-811K)

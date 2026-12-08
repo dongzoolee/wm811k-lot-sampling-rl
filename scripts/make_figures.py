@@ -552,7 +552,8 @@ def main() -> None:
             ("Q-learning ε 스케줄", ["qlearning:eps0.3-0.05", "qlearning:eps0.8-0.05", "qlearning:eps0.8-0.2"]),
             ("Q-learning 할인율 γ", ["qlearning:gamma1", "qlearning:gamma0.95", "qlearning:gamma0.8"]),
             ("DQN 학습률 / 타깃", ["dqn:lr0.0001", "dqn:lr0.0005", "dqn:lr0.002", "dqn:vanilla"]),
-            ("엔트로피 계수", ["reinforce:ent0", "reinforce:ent0.01", "reinforce:ent0.05", "a2c:ent0", "a2c:ent0.01", "a2c:ent0.05"]),
+            ("REINFORCE 엔트로피 계수", ["reinforce:ent0", "reinforce:ent0.01", "reinforce:ent0.05"]),
+            ("A2C 엔트로피 계수", ["a2c:ent0", "a2c:ent0.01", "a2c:ent0.05"]),
         ]
         plot_variants(df, out / "fig_hparams.png", "하이퍼파라미터 비교 (라벨 기준, 비용 비율 10, test, 평균 ± 95% CI)", label_of, panels)
         summary["hparams"] = {key: mean_ci(g["test_cost_per_lot"].to_numpy()) for key, g in df.groupby("key")}
