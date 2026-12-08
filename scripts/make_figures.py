@@ -81,17 +81,17 @@ GROUPS: dict[str, str] = {
     "dp_betabinom": "모델 기반 DP",
     "dp_empirical": "모델 기반 DP",
     "dp_product": "모델 기반 DP",
-    "mc": "표 형식 RL",
-    "sarsa": "표 형식 RL",
-    "qlearning": "표 형식 RL",
-    "double_q": "표 형식 RL",
-    "mc:a0.01-500k": "표 형식 RL",
-    "sarsa:a0.01-500k": "표 형식 RL",
-    "qlearning:a0.01-500k": "표 형식 RL",
-    "double_q:a0.01-500k": "표 형식 RL",
-    "dqn": "신경망 RL",
-    "reinforce": "신경망 RL",
-    "a2c": "신경망 RL",
+    "mc": "Tabular RL",
+    "sarsa": "Tabular RL",
+    "qlearning": "Tabular RL",
+    "double_q": "Tabular RL",
+    "mc:a0.01-500k": "Tabular RL",
+    "sarsa:a0.01-500k": "Tabular RL",
+    "qlearning:a0.01-500k": "Tabular RL",
+    "double_q:a0.01-500k": "Tabular RL",
+    "dqn": "Deep RL",
+    "reinforce": "Deep RL",
+    "a2c": "Deep RL",
 }
 METRICS = ("cost_per_lot", "inspection_rate", "escape_rate", "lot_escape_rate", "full_inspection_rate")
 ACTION_COLORS: tuple[str, str, str] = (plotstyle.SERIES[0], plotstyle.SERIES[2], plotstyle.SERIES[1])
@@ -262,8 +262,8 @@ def plot_relative(df: pd.DataFrame, path: Path, title: str, keys: list[str], row
                 "고정 규칙": plotstyle.MUTED,
                 "튜닝 규칙": plotstyle.SERIES[3],
                 "모델 기반 DP": plotstyle.INK_2,
-                "표 형식 RL": plotstyle.SERIES[0],
-                "신경망 RL": plotstyle.SERIES[1],
+                "Tabular RL": plotstyle.SERIES[0],
+                "Deep RL": plotstyle.SERIES[1],
             }[group]
             if m > LIMIT:
                 ax.plot(LIMIT * 0.97, y, marker=">", color=color, markersize=6)
@@ -277,7 +277,7 @@ def plot_relative(df: pd.DataFrame, path: Path, title: str, keys: list[str], row
         ax.set_xlabel("DP (경험적 사전) 대비 비용 %")
     handles = [
         Patch(color=c, label=g)
-        for g, c in (("튜닝 규칙", plotstyle.SERIES[3]), ("모델 기반 DP", plotstyle.INK_2), ("표 형식 RL", plotstyle.SERIES[0]), ("신경망 RL", plotstyle.SERIES[1]))
+        for g, c in (("튜닝 규칙", plotstyle.SERIES[3]), ("모델 기반 DP", plotstyle.INK_2), ("Tabular RL", plotstyle.SERIES[0]), ("Deep RL", plotstyle.SERIES[1]))
     ]
     fig.legend(handles=handles, loc="lower center", ncol=4, bbox_to_anchor=(0.5, -0.04), fontsize=9)
     fig.suptitle(title, fontsize=12, fontweight="bold", y=1.03)
@@ -299,9 +299,9 @@ def plot_learning_curves(df: pd.DataFrame, path: Path, ratio: float) -> None:
     ctx = df[(df["key"] == "dp_product") & (df["ratio"] == ratio)]["val_cost_per_lot"].mean()
     slow = [f"{m}:a0.01-500k" for m in ("mc", "sarsa", "qlearning", "double_q")]
     panels = [
-        (["mc", "sarsa", "qlearning", "double_q"], "표 형식 RL (α 0.05, 15만 에피소드)"),
-        (slow, "표 형식 RL (α 0.01, 50만 에피소드)"),
-        (["dqn", "reinforce", "a2c"], "신경망 RL (확장 state)"),
+        (["mc", "sarsa", "qlearning", "double_q"], "Tabular RL (α 0.05, 15만 에피소드)"),
+        (slow, "Tabular RL (α 0.01, 50만 에피소드)"),
+        (["dqn", "reinforce", "a2c"], "Deep RL (확장 state)"),
     ]
     panels = [(keys, title) for keys, title in panels if any(not df[(df["key"] == k) & (df["ratio"] == ratio)].empty for k in keys)]
     fig, axes = plt.subplots(1, len(panels), figsize=(5.6 * len(panels), 4.2), sharey=True, squeeze=False)

@@ -2,7 +2,7 @@
 
 CSEG516 강화학습 텀프로젝트 · 20201612 이동주
 
-반도체 팹은 웨이퍼 25장을 한 로트로 묶어 같은 장비에 함께 흘려보낸다. 검사 장비는 비싸고 느려서 로트마다 몇 장만 골라 검사한다. 이 프로젝트는 실제 팹 웨이퍼맵 데이터셋 WM-811K로 **"한 장 더 검사할지(INSPECT), 남은 웨이퍼를 통과시킬지(RELEASE), 로트를 전수 검사로 보낼지(HOLD)"**를 고르는 강화학습 환경을 만들고, 고정 샘플링·SPRT·모델 기반 DP·표 형식 RL·신경망 RL을 비교한다.
+반도체 팹은 웨이퍼 25장을 한 로트로 묶어 같은 장비에 함께 흘려보낸다. 검사 장비는 비싸고 느려서 로트마다 몇 장만 골라 검사한다. 이 프로젝트는 실제 팹 웨이퍼맵 데이터셋 WM-811K로 **"한 장 더 검사할지(INSPECT), 남은 웨이퍼를 통과시킬지(RELEASE), 로트를 전수 검사로 보낼지(HOLD)"**를 고르는 강화학습 환경을 만들고, 고정 샘플링·SPRT·모델 기반 DP·Tabular RL·Deep RL을 비교한다.
 
 - 보고서: Figma Slides로 관리한다. 제출용 PPT·PDF는 Figma에서 내보낸다.
 - 학습된 신경망 가중치: [`results/models/`](results/models/) (아래 [모델 내려받기](#학습된-모델-내려받기))
@@ -31,8 +31,8 @@ CSEG516 강화학습 텀프로젝트 · 20201612 이동주
 1. **적응형이 고정 샘플링을 이긴다.** 1·13·25번 고정 샘플링 + 불량이면 보류는 (t, d) 최적 DP보다 비율 5에서 33.0%, 비율 10에서 5.9% 비싸다. 비율 50에서는 불량 1~2장짜리 로트를 샘플링으로 못 잡아 전수 검사가 최적이다.
 2. **모델이 틀리면 DP도 진다.** 로트 불량 장수의 경험적 분포를 쓴 DP가 (t, d) 정책 중 최적이다. 베타-이항 DP는 0장·25장에 몰린 U자 분포를 못 맞춰 비율 5에서 19.1% 비싸고, 독립 이항 DP는 '전부 통과' 아니면 '전수 검사'로 퇴화한다.
 3. **튜닝한 고전 방법은 강하다.** 비율마다 val로 튜닝한 규칙(m장, r개)과 SPRT는 경험적 DP와 0.4~1.5% 차이다.
-4. **표 형식 RL은 분산 큰 보상에 약하다.** α 0.05·15만 에피소드에서는 DP보다 오래 검사하고(비율 10: Q-learning +9.7%), 비율 20에서 MC·SARSA·Double Q가 전수 검사로 무너진다. α 0.01·50만 에피소드면 비율 2~10에서 MC +0.5~1.8%, Double Q +1.2~3.1%까지 다가가지만 비율 20의 붕괴는 남는다. 시작 상태 가치를 비율 20·50에서 Q-learning만 실제보다 낮은 비용으로 추정한다(-5.7%, -2.7%, 최대화 편향). Double Q-learning은 0 근처다.
-5. **신경망 RL은 (t, d) DP보다 싸지만, 이득은 제품 정보에서 온다.** 확장 state의 DQN은 비율 2에서 -14.5%, REINFORCE는 비율 20에서 -7.3%다. state 구성 실험에서 제품 정보만 더해도 이득의 대부분이 나오고, 패턴·die 불량률만으로는 기준 DP와 같다. 제품 위험군 4개로 나눈 DP와는 유의한 차이가 없다.
+4. **Tabular RL은 분산 큰 보상에 약하다.** α 0.05·15만 에피소드에서는 DP보다 오래 검사하고(비율 10: Q-learning +9.7%), 비율 20에서 MC·SARSA·Double Q가 전수 검사로 무너진다. α 0.01·50만 에피소드면 비율 2~10에서 MC +0.5~1.8%, Double Q +1.2~3.1%까지 다가가지만 비율 20의 붕괴는 남는다. 시작 상태 가치를 비율 20·50에서 Q-learning만 실제보다 낮은 비용으로 추정한다(-5.7%, -2.7%, 최대화 편향). Double Q-learning은 0 근처다.
+5. **Deep RL은 (t, d) DP보다 싸지만, 이득은 제품 정보에서 온다.** 확장 state의 DQN은 비율 2에서 -14.5%, REINFORCE는 비율 20에서 -7.3%다. state 구성 실험에서 제품 정보만 더해도 이득의 대부분이 나오고, 패턴·die 불량률만으로는 기준 DP와 같다. 제품 위험군 4개로 나눈 DP와는 유의한 차이가 없다.
 6. **die 불량률 기준에서는 RL이 제품 위험군 DP도 이긴다.** REINFORCE가 비율 10·20·50에서 제품 위험군 DP보다 3.9 ± 1.2%, 10.0 ± 1.4%, 15.4 ± 2.5% 싸다(같은 seed 짝 비교). 검사한 웨이퍼의 연속 불량률이 로트 위험을 알려 주는데, 손으로 만든 모델은 이를 못 쓴다.
 7. **웨이퍼 순서와 직전 결과는 쓸모없다.** waferIndex 순서·직전 결과를 state에 넣어도 이득이 없다(로트 안 웨이퍼의 교환 가능성과 일치). 할인율 γ < 1은 해롭다(Q-learning γ 0.8: 22.98 vs γ 1: 15.84).
 
@@ -75,7 +75,7 @@ WM-811K(`LSWMD.pkl`)는 웨이퍼맵 811,457장, 로트 46,293개다. die마다 
 | 에피소드 | 25장 로트 1개. 웨이퍼 순서는 로트마다 무작위로 섞는다 |
 | 행동 | `INSPECT` 다음 웨이퍼 검사 · `RELEASE` 남은 웨이퍼 통과 · `HOLD` 남은 웨이퍼 전수 검사 |
 | 보상 | INSPECT `-c_insp` · RELEASE `-c_escape × 놓친 불량 장수` · HOLD `-c_insp × 남은 장수`. `c_insp = 1`, 비율 `c_escape / c_insp ∈ {2, 5, 10, 20, 50}` |
-| 표 형식 state | (검사한 장 수 t, 찾은 불량 수 d), 351개 |
+| Tabular state | (검사한 장 수 t, 찾은 불량 수 d), 351개 |
 | 확장 state (23차원) | t/25, d/25, d/t, t=0 여부, 직전 결과 one-hot · 찾은 패턴 종류 8비트 · 검사한 웨이퍼의 평균·최대 die 불량률과 동심원 4구간 불량률 · 제품(die 수) 사전 불량률과 log(die 수) |
 | 불량 웨이퍼 | 주 실험: `failureType`이 none이 아닌 웨이퍼. 보조 실험: die 불량률 > 0.2 (라벨 없는 로트 포함 21,762로트) |
 
@@ -88,8 +88,8 @@ WM-811K(`LSWMD.pkl`)는 웨이퍼맵 811,457장, 로트 46,293개다. die마다 
 | 고정 규칙 | 검사 안 함, 전수 검사, 고정 3장(반응 없음), 무작위 k장(k=1,3,5) + 불량이면 보류, 1·13·25번 + 보류 |
 | 튜닝 규칙 | 처음 m장 검사 후 불량 r개 이상이면 HOLD (m, r을 val로 튜닝) · SPRT (θ0, θ1은 train 로트의 2성분 이항 혼합, α·β·최대 검사 수를 val로 튜닝) |
 | 모델 기반 DP | 로트 불량 장수 K의 사전분포(이항 / 베타-이항 / 경험적 / 제품 위험군 4개별 경험적) → 초기하 사후분포로 전이 확률 → **Value Iteration** (lec2) |
-| 표 형식 RL | MC control (lec3), SARSA · Q-learning (lec4), Double Q-learning. α 0.05·15만 에피소드와 α 0.01·50만 에피소드 두 설정 |
-| 신경망 RL | DQN (Double DQN, lec6), REINFORCE with baseline (lec7), A2C (lec8) |
+| Tabular RL | MC control (lec3), SARSA · Q-learning (lec4), Double Q-learning. α 0.05·15만 에피소드와 α 0.01·50만 에피소드 두 설정 |
+| Deep RL | DQN (Double DQN, lec6), REINFORCE with baseline (lec7), A2C (lec8) |
 
 모든 알고리즘은 `lotrl/`에 직접 구현했다(강의 예제 코드 스타일을 따르되 인터넷 코드를 가져오지 않음).
 
@@ -134,13 +134,13 @@ split = load_split_lots(SETTINGS["label"])
 print(evaluate(policy, split.test, cost_ratio=10.0).as_dict())
 ```
 
-표 형식 정책(DP, Q-learning 등)은 각 실행 JSON의 `table` 필드(26×26, 행 t·열 d, 0=INSPECT 1=RELEASE 2=HOLD)에 들어 있다.
+Tabular 정책(DP, Q-learning 등)은 각 실행 JSON의 `table` 필드(26×26, 행 t·열 d, 0=INSPECT 1=RELEASE 2=HOLD)에 들어 있다.
 
 ## 저장소 구조
 
 ```
 wm811k/          WM-811K 로더(옛 pandas pickle 호환), 압축 캐시, 로트 단위 분할 (다른 프로젝트에서도 재사용)
-lotrl/           환경(LotInspectionEnv, 벡터화 LotBatch), 정책, 로트 불량 모델, DP, 표 형식·신경망 에이전트, 평가
+lotrl/           환경(LotInspectionEnv, 벡터화 LotBatch), 정책, 로트 불량 모델, DP, Tabular·Deep RL 에이전트, 평가
 scripts/         explore_lots.py (1단계 분석), run_experiments.py (실험), make_figures.py (표·그림)
 results/         eda/ (데이터 분석), <실험>/runs/*.json (실행별 결과), figures/ (표·그림), models/ (신경망 가중치)
 tests/           회귀 테스트 (환경 참조 구현 대조, DP 값 검증, 분할 무결성, 에이전트 수렴)
