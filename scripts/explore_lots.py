@@ -224,9 +224,9 @@ def plot_fail_rate(frame: pd.DataFrame, threshold: float, out: Path) -> dict[str
         box.set_edgecolor("white")
     for median in parts["medians"]:
         median.set_color(plotstyle.INK)
-    ax.axhline(threshold, color=plotstyle.NEGATIVE, linestyle="--", linewidth=1.2, label=f"die 불량률 임계값 {threshold:.2f}")
-    ax.set_ylabel("웨이퍼의 die 불량률")
-    ax.set_title("패턴 라벨별 die 불량률 (상자: 25~75%, 수염: 1.5 IQR)")
+    ax.axhline(threshold, color=plotstyle.NEGATIVE, linestyle="--", linewidth=1.2, label=f"불량 칩 비율 임계값 {threshold:.2f}")
+    ax.set_ylabel("웨이퍼의 불량 칩 비율")
+    ax.set_title("패턴 라벨별 불량 칩 비율 (상자: 25~75%, 수염: 1.5 IQR)")
     ax.legend(fontsize=9, loc="upper left")
     plt.setp(ax.get_xticklabels(), rotation=20)
     plotstyle.save(fig, out / "fig_failrate_by_label.png")
@@ -271,7 +271,7 @@ def write_markdown(summary: dict[str, object], out: Path) -> None:
     corr = summary["correlation"]
     assert isinstance(corr, dict)
     lines = [
-        "| 항목 | 라벨 기준 (전부 라벨된 25장 로트) | die 불량률 > 0.2 기준 (25장 로트) |",
+        "| 항목 | 라벨 기준 (전부 라벨된 25장 로트) | 불량 칩 비율 > 0.2 기준 (25장 로트) |",
         "| --- | --- | --- |",
     ]
     keys = [
@@ -313,7 +313,7 @@ def main() -> None:
     fail_defect, _, _ = lot_matrix(store, "failrate")
     titles = {
         "label": f"라벨 기준 (패턴 있음 = 불량, {label_defect.shape[0]:,}개 상자)",
-        "failrate": f"die 불량률 > {SETTINGS['failrate'].threshold} 기준 ({fail_defect.shape[0]:,}개 상자)",
+        "failrate": f"불량 칩 비율 > {SETTINGS['failrate'].threshold} 기준 ({fail_defect.shape[0]:,}개 상자)",
     }
     matrices = {"label": label_defect, "failrate": fail_defect}
     correlation = {name: correlation_summary(m) for name, m in matrices.items()}

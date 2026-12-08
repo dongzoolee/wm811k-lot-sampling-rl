@@ -500,7 +500,7 @@ def main() -> None:
         "reinforce",
         "a2c",
     ]
-    for exp, title in (("main", "라벨 기준 (패턴 있음 = 불량)"), ("failrate", "die 불량률 > 0.2 기준")):
+    for exp, title in (("main", "라벨 기준 (패턴 있음 = 불량)"), ("failrate", "불량 칩 비율 > 0.2 기준")):
         if not (RESULTS / exp / "runs").exists():
             continue
         df = load_runs(exp)
