@@ -68,7 +68,7 @@ def background_slides(deck: Deck, eda: dict[str, Any]) -> None:
             [Run("웨이퍼", bold=True), Run(": 칩(die) 수백~수천 개를 한꺼번에 만드는 지름 30cm 실리콘 판")],
             [Run("로트(lot)", bold=True), Run(": 웨이퍼 25장 묶음. 한 상자(FOUP)에 담겨 같은 장비를 비슷한 시간대에 거친다")],
             [Run("검사 샘플링", bold=True), Run(": 검사 장비가 비싸고 느려서 로트에서 몇 장만 골라 본다. 보통 1·13·25번처럼 위치를 고정한다")],
-            [Run("고정 샘플링의 한계", bold=True), Run(": 불량 로트를 놓치거나, 멀쩡한 로트에 검사를 낭비한다")],
+            [Run("고정 샘플링의 한계", bold=True), Run(": 불량 로트를 놓치거나 멀쩡한 로트에 검사를 낭비한다")],
         ],
         MARGIN + Inches(7.7),
         BODY_TOP,
@@ -80,7 +80,7 @@ def background_slides(deck: Deck, eda: dict[str, Any]) -> None:
         slide,
         [
             Run("목표", bold=True, color=ACCENT),
-            Run("  검사 결과를 보면서 '한 장 더 볼지, 통과시킬지, 로트 전체를 잡아 둘지'를 고르는 정책을 학습해, 같은 검사량으로 불량을 더 많이 잡는다"),
+            Run("  검사 결과를 보면서 '한 장 더 볼지, 통과시킬지, 로트 전체를 잡아 둘지'를 고르는 정책을 학습해 같은 검사량으로 불량을 더 많이 잡는다"),
         ],
         MARGIN,
         Inches(5.0),
@@ -106,7 +106,7 @@ def background_slides(deck: Deck, eda: dict[str, Any]) -> None:
         slide,
         [
             Run("중요한 가정  ", bold=True, color=NEGATIVE),
-            Run("WM-811K는 공정이 끝난 뒤 모든 칩을 전기 테스트한 결과다. 이 프로젝트는 이 웨이퍼맵을 '공정 중간 검사 결과'의 대용으로 가정한다."),
+            Run("WM-811K는 공정이 끝난 뒤 모든 칩을 전기 테스트한 결과다. 이 프로젝트에서는 웨이퍼맵을 '공정 중간 검사 결과'의 대용으로 가정한다."),
         ],
         Inches(4.6),
         Inches(6.15),
@@ -132,7 +132,7 @@ def correlation_slides(deck: Deck, eda: dict[str, Any]) -> None:
             [Run("→ 몇 장만 봐도 로트 전체를 꽤 짐작할 수 있다 = 적응형 정책이 유리", bold=True)],
         ],
         "막대가 실제, 주황 선이 독립 가정의 이항분포, 초록 선이 베타-이항 적합이다. 로그 축이다. 실제 분포는 0장과 "
-        "25장 양 끝에 몰린 U자라 베타-이항도 잘 못 맞춘다. 이것이 뒤에서 베타-이항 DP가 경험적 DP보다 못한 이유다.",
+        "25장 양 끝에 몰린 U자라 베타-이항도 잘 못 맞춘다. 뒤에서 베타-이항 DP가 경험적 DP보다 못한 것도 이 때문이다.",
         image_width=8.0,
     )
     pattern = eda["pattern_conditional"]
@@ -152,7 +152,7 @@ def correlation_slides(deck: Deck, eda: dict[str, Any]) -> None:
             "제품(웨이퍼 크기)마다 불량률이 1%~100%로 크게 다르다",
             [Run("→ 확장 state(패턴·불량률·제품)를 쓰는 신경망 RL의 근거", bold=True)],
         ],
-        "왼쪽은 두 불량 기준 모두에서 조건부 확률이 크게 오른다는 것, 오른쪽은 첫 불량 웨이퍼의 패턴에 따라 같은 로트 나머지의 불량률이 6%~93%로 갈린다는 것을 보여준다.",
+        "왼쪽: 두 불량 기준 모두에서 조건부 확률이 크게 오른다. 오른쪽: 첫 불량 웨이퍼의 패턴에 따라 같은 로트 나머지의 불량률이 6%~93%로 갈린다.",
         image_width=8.6,
     )
     slide = deck.content("웨이퍼 순서는 상관없다: 로트 안 웨이퍼는 교환 가능", "waferIndex 순서로 k칸 떨어진 웨이퍼의 조건부 불량률이 k와 무관하고, 무작위로 섞은 순서와 같다.")
@@ -187,7 +187,7 @@ def design_slides(deck: Deck, sizes: dict[str, tuple[int, int, int]]) -> None:
     add_paragraphs(
         slide,
         [
-            [Run("로트 단위 분할 60 / 20 / 20", bold=True), Run(": 같은 로트가 train과 test에 섞이면 결과가 부풀어서, 웨이퍼가 아니라 로트 ID로 나눈다")],
+            [Run("로트 단위 분할 60 / 20 / 20", bold=True), Run(": 같은 로트가 train과 test에 섞이면 결과가 부풀어서 웨이퍼가 아니라 로트 ID로 나눈다")],
             [Run("seed 5개 = 분할 5개", bold=True), Run(": seed마다 로트 분할, 학습 난수, 평가 순서가 모두 바뀐다. 신뢰구간에 데이터 분할 변동까지 들어간다")],
             [Run("제품 사전 불량률", bold=True), Run(": 웨이퍼 die 수로 제품을 구분하고, train 로트만으로 불량률을 계산 (test 누수 없음)")],
             "일부만 라벨된 로트 6,077개는 라벨된 웨이퍼에 패턴이 더 많아(20% vs 12%) 선택 편향이 있어 뺀다",
@@ -231,7 +231,7 @@ def design_slides(deck: Deck, sizes: dict[str, tuple[int, int, int]]) -> None:
         add_paragraphs(slide, lines, left, BODY_TOP + Inches(0.6), width, Inches(4.0), size=15, bullet=False, space_after=7)
     add_text(
         slide,
-        "목적 = 로트당 기대 비용 최소화 (γ = 1, 최대 26스텝). HOLD는 남은 웨이퍼를 하나씩 INSPECT 하는 것과 비용이 같아서, 결과에서는 '25장 모두 검사된 로트'를 전수 검사로 센다.",
+        "목적 = 로트당 기대 비용 최소화 (γ = 1, 최대 26스텝). HOLD는 남은 웨이퍼를 하나씩 INSPECT 하는 것과 비용이 같아서 결과에서는 '25장 모두 검사된 로트'를 전수 검사로 센다.",
         MARGIN,
         Inches(6.1),
         CONTENT_W,
@@ -240,7 +240,7 @@ def design_slides(deck: Deck, sizes: dict[str, tuple[int, int, int]]) -> None:
         color=INK_2,
     )
 
-    slide = deck.content("비교한 방법: 규칙 → 모델 기반 DP → 표 형식 RL → 신경망 RL", "모든 방법이 같은 환경, 같은 test 에피소드에서 평가된다.")
+    slide = deck.content("비교한 방법: 규칙 → 모델 기반 DP → 표 형식 RL → 신경망 RL", "모든 방법을 같은 환경, 같은 test 에피소드에서 평가한다.")
     rows = [
         ["분류", "방법", "핵심"],
         ["고정 규칙", "검사 안 함, 전수 검사, 고정 3장(반응 없음), 무작위 k장 + 보류, 1·13·25번 + 보류", "현장에서 흔한 고정 샘플링"],
@@ -491,7 +491,7 @@ def results_slides(deck: Deck, summary: dict[str, Any]) -> None:
             f"표 형식 RL은 α 0.05에서 흔들리며 기준 DP 위에 머문다. α 0.01, 50만 에피소드면 DP에 다가간다 (test: MC {rel(main, 'mc:' + SLOW, 10.0)}, Double Q {rel(main, 'double_q:' + SLOW, 10.0)})",
             "신경망 RL은 제품 정보 덕분에 몇천 에피소드 만에 기준 DP 아래로 내려간다",
         ],
-        "가로선은 val에서의 DP 비용이다. 표 형식 RL의 큰 신뢰구간은 일부 seed가 전수 검사로 빠진 결과다.",
+        "가로선은 val 기준 DP 비용이다. 표 형식 RL의 큰 신뢰구간은 일부 seed가 전수 검사로 빠진 결과다.",
         image_height=3.9,
     )
     bias = summary.get("bias", {})
@@ -527,7 +527,7 @@ def results_slides(deck: Deck, summary: dict[str, Any]) -> None:
             f"첫 웨이퍼 패턴에 따라 처리가 갈린다: Edge-Ring이면 {full_share('Edge-Ring')}가 25장 전수 검사, 정상(none)이면 {full_share('none')}만 전수 검사하고 나머지는 중간에 통과",
             "REINFORCE는 더 단순하게 '저위험 제품은 통과, 고위험 제품은 전수 검사'로 수렴했다 (비용은 비슷)",
         ],
-        "왼쪽은 t=0에서의 첫 행동, 오른쪽은 첫 웨이퍼의 패턴별 로트 최종 처리다. seed 0, 비율 10, test 로트.",
+        "왼쪽은 t=0일 때 첫 행동, 오른쪽은 첫 웨이퍼의 패턴별 로트 최종 처리다. seed 0, 비율 10, test 로트.",
         image_height=3.8,
     )
     feats = {(r["key"], float(r["ratio"])): float(r["rel_mean"]) for r in summary.get("features", [])}
@@ -611,7 +611,7 @@ def discussion_slides(deck: Deck) -> None:
                 "왜 그런가",
                 [
                     "로트 안 불량은 강하게 몰려 있어(ICC 0.41) 몇 장으로 로트를 짐작할 수 있다",
-                    "하지만 escape 비용은 드물고 크다. 이런 보상의 분산이 표 형식 RL의 과검사·붕괴, PG의 조기 수렴(비율 2에서 '전부 통과')을 부른다",
+                    "하지만 escape 비용은 드물고 크다. 이런 보상은 분산이 커서 표 형식 RL은 과검사·붕괴로, PG는 조기 수렴(비율 2에서 '전부 통과')으로 간다",
                     "고전 방법(SPRT, 튜닝 규칙)은 비율마다 튜닝하면 DP와 1~2% 차이로 강하다",
                 ],
             ),
@@ -643,7 +643,7 @@ def discussion_slides(deck: Deck) -> None:
                 [
                     "웨이퍼맵 CNN 특징을 state에 넣기",
                     "하루 검사 장수 예산 같은 제약을 넣은 constrained RL",
-                    "로트 간 상관을 쓰는 연속 의사결정, 분포 이동(새 제품)에 대한 평가",
+                    "로트 간 상관을 쓰는 연속 의사결정, 분포 이동(새 제품) 상황 평가",
                 ],
             ),
         ],
