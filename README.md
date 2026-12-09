@@ -9,7 +9,7 @@ CSEG516 강화학습 텀프로젝트 · 20201612 이동주
 
 ## 핵심 결과
 
-라벨 기준(전부 라벨된 25장 로트 4,415개), test 로트당 평균 비용(검사 1장 = 1, 놓친 불량 1장 = 비용 비율), seed 5개 평균 ± 95% 신뢰구간. 굵은 글씨가 비율별 최저(비율 50은 전수 검사 25.00과 동률인 방법이 여럿). 전체 표: [`results/figures/table_main.md`](results/figures/table_main.md), 불량 칩 비율 기준: [`table_failrate.md`](results/figures/table_failrate.md).
+라벨 기준(전부 라벨된 25장 로트 4,415개), test 로트당 평균 비용(검사 1장 = 1, 통과된 불량 1장 = 비용 비율), seed 5개 평균 ± 95% 신뢰구간. 굵은 글씨가 비율별 최저(비율 50은 전수 검사 25.00과 동률인 방법이 여럿). 전체 표: [`results/figures/table_main.md`](results/figures/table_main.md), 불량 칩 비율 기준: [`table_failrate.md`](results/figures/table_failrate.md).
 
 | 방법 | 비율 2 | 비율 5 | 비율 10 | 비율 20 | 비율 50 |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -74,7 +74,7 @@ WM-811K(`LSWMD.pkl`)는 웨이퍼맵 811,457장, 로트 46,293개다. die마다 
 | --- | --- |
 | 에피소드 | 25장 로트 1개. 웨이퍼 순서는 로트마다 무작위로 섞는다 |
 | 행동 | `INSPECT` 다음 웨이퍼 검사 · `RELEASE` 남은 웨이퍼 통과 · `HOLD` 남은 웨이퍼 전수 검사 |
-| 보상 | INSPECT `-c_insp` · RELEASE `-c_escape × 놓친 불량 장수` · HOLD `-c_insp × 남은 장수`. `c_insp = 1`, 비율 `c_escape / c_insp ∈ {2, 5, 10, 20, 50}` |
+| 보상 | INSPECT `-c_insp` · RELEASE `-c_escape × 통과된 불량 장수` · HOLD `-c_insp × 남은 장수`. `c_insp = 1`, 비율 `c_escape / c_insp ∈ {2, 5, 10, 20, 50}` |
 | Tabular state | (검사한 장 수 t, 찾은 불량 수 d), 351개 |
 | 확장 state (23차원) | t/25, d/25, d/t, t=0 여부, 직전 결과 one-hot · 찾은 패턴 종류 8비트 · 검사한 웨이퍼의 평균·최대 불량 칩 비율과 동심원 4구간 불량률 · 제품(die 수) 사전 불량률과 log(die 수) |
 | 불량 웨이퍼 | 주 실험: `failureType`이 none이 아닌 웨이퍼. 보조 실험: 불량 칩 비율 > 0.2 (라벨 없는 로트 포함 21,762로트) |

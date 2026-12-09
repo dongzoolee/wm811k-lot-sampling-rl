@@ -226,7 +226,7 @@ def plot_pareto(df: pd.DataFrame, frontier: pd.DataFrame, path: Path, title: str
     ax.set_xlim(-0.02, 1.02)
     ax.set_ylim(-0.02, 1.02)
     ax.set_xlabel("검사율 (검사한 웨이퍼 / 전체 웨이퍼)")
-    ax.set_ylabel("escape rate (놓친 불량 웨이퍼 / 전체 불량 웨이퍼)")
+    ax.set_ylabel("escape rate (통과된 불량 웨이퍼 / 전체 불량 웨이퍼)")
     ax.set_title(title)
     ax.legend(fontsize=8.5, loc="upper right", ncol=2)
     ax.text(
