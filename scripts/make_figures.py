@@ -541,8 +541,17 @@ def main() -> None:
         rel = relative_to_reference(combined)
         summary["features"] = rel.to_dict(orient="records")
         feature_keys = [k for k in combined["key"].unique() if k.startswith(df["method"].iloc[0])]
-        label_of = {k: k.split(":", 1)[1] for k in feature_keys} | {"dp_product": "DP (제품 위험군)"}
-        plot_feature_ablation(rel, feature_keys + ["dp_product"], label_of, out / "fig_features.png", LABELS[str(df["method"].iloc[0])])
+        feature_names = {
+            "count": "검사·불량 장수만",
+            "count+product": "+ 제품",
+            "count+pattern": "+ 패턴",
+            "count+failrate": "+ 불량 칩 비율",
+            "count+pattern+failrate": "+ 패턴·불량 칩 비율",
+            "all": "전부 (패턴·불량 칩 비율·제품)",
+        }
+        label_of = {k: feature_names[k.split(":", 1)[1]] for k in feature_keys} | {"dp_product": LABELS["dp_product"]}
+        method_label = LABELS[str(df["method"].iloc[0])].split(" (")[0]
+        plot_feature_ablation(rel, feature_keys + ["dp_product"], label_of, out / "fig_features.png", method_label)
     if (RESULTS / "hparams" / "runs").exists():
         df = load_runs("hparams")
         label_of = {k: k.split(":", 1)[1] for k in df["key"].unique()}
