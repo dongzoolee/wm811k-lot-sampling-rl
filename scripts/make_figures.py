@@ -426,6 +426,18 @@ def plot_deep_policy(df: pd.DataFrame, key: str, ratio: float, path: Path) -> di
     }
 
 
+def hparam_label(name: str) -> str:
+    if name == "vanilla":
+        return "Double 없음"
+    prefixes = (("alpha", "α "), ("gamma", "γ "), ("ent", "엔트로피 "), ("lr", "lr "))
+    for prefix, label in prefixes:
+        if name.startswith(prefix):
+            return label + name[len(prefix):]
+    if name.startswith("eps"):
+        return "ε " + name[3:].replace("-", "→")
+    return name
+
+
 def plot_variants(df: pd.DataFrame, path: Path, title: str, label_of: dict[str, str], panels: list[tuple[str, list[str]]]) -> None:
     fig, axes = plt.subplots(1, len(panels), figsize=(3.6 * len(panels), 3.6), sharey=False)
     for ax, (panel_title, keys) in zip(np.atleast_1d(axes), panels, strict=True):
@@ -439,7 +451,7 @@ def plot_variants(df: pd.DataFrame, path: Path, title: str, label_of: dict[str, 
         ax.set_xticks(range(len(keys)), [label_of.get(k, k) for k in keys], rotation=25, ha="right")
         ax.set_title(panel_title, pad=10)
         ax.set_xlim(-0.6, len(keys) - 0.1)
-    np.atleast_1d(axes)[0].set_ylabel("test 상자당 평균 비용")
+    np.atleast_1d(axes)[0].set_ylabel("상자당 평균 비용")
     fig.suptitle(title, fontsize=12, fontweight="bold", y=1.08)
     plotstyle.save(fig, path)
 
@@ -554,13 +566,13 @@ def main() -> None:
         plot_feature_ablation(rel, feature_keys + ["dp_product"], label_of, out / "fig_features.png", method_label)
     if (RESULTS / "hparams" / "runs").exists():
         df = load_runs("hparams")
-        label_of = {k: k.split(":", 1)[1] for k in df["key"].unique()}
+        label_of = {k: hparam_label(k.split(":", 1)[1]) for k in df["key"].unique()}
         panels = [
             ("Q-learning 학습률 α", ["qlearning:alpha0.01", "qlearning:alpha0.05", "qlearning:alpha0.2"]),
             ("Double Q 학습률 α", ["double_q:alpha0.01", "double_q:alpha0.05", "double_q:alpha0.2"]),
             ("Q-learning ε 스케줄", ["qlearning:eps0.3-0.05", "qlearning:eps0.8-0.05", "qlearning:eps0.8-0.2"]),
             ("Q-learning 할인율 γ", ["qlearning:gamma1", "qlearning:gamma0.95", "qlearning:gamma0.8"]),
-            ("DQN 학습률 / 타깃", ["dqn:lr0.0001", "dqn:lr0.0005", "dqn:lr0.002", "dqn:vanilla"]),
+            ("DQN 학습률 / Double", ["dqn:lr0.0001", "dqn:lr0.0005", "dqn:lr0.002", "dqn:vanilla"]),
             ("REINFORCE 엔트로피 계수", ["reinforce:ent0", "reinforce:ent0.01", "reinforce:ent0.05"]),
             ("A2C 엔트로피 계수", ["a2c:ent0", "a2c:ent0.01", "a2c:ent0.05"]),
         ]
