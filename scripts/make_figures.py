@@ -459,11 +459,11 @@ def plot_bias(df: pd.DataFrame, path: Path) -> dict[str, Any]:
     for i, key in enumerate(("mc", "sarsa", "qlearning", "double_q")):
         sub = frame[frame["key"] == key].set_index("ratio").loc[ratios]
         x = np.arange(len(ratios)) + (i - 1.5) * width
-        ax.bar(x, sub["mean"], width=width * 0.92, color=plotstyle.SERIES[i], label=LABELS[key], yerr=sub["ci"], capsize=2, error_kw={"linewidth": 1, "ecolor": plotstyle.INK_2})
+        ax.bar(x, sub["mean"], width=width * 0.92, color=plotstyle.SERIES[i], label=LABELS[key].split(" (")[0], yerr=sub["ci"], capsize=2, error_kw={"linewidth": 1, "ecolor": plotstyle.INK_2})
     ax.axhline(0, color=plotstyle.INK_2, linewidth=0.8)
     ax.set_xticks(np.arange(len(ratios)), [f"비율 {r:g}" for r in ratios])
     ax.set_ylabel("(추정 비용 - 실제 비용) / 실제 비용 %")
-    ax.set_title("시작 상태 가치 추정 오차: 음수 = 비용을 낮게 봄 (낙관)")
+    ax.set_title("시작 상태 가치 추정 오차 (α 0.05·15만 에피소드): 음수 = 비용을 낮게 봄")
     ax.legend(fontsize=9, ncol=4)
     plotstyle.save(fig, path)
     return {f"{r.key}@{r.ratio:g}": [r.mean, r.ci] for r in frame.itertuples()}
