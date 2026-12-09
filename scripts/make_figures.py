@@ -396,7 +396,7 @@ def plot_deep_policy(df: pd.DataFrame, key: str, ratio: float, path: Path) -> di
     ax.set_xlabel("제품의 과거 불량률 (8분위 구간 하한)")
     ax.set_ylabel("t=0 첫 행동 비율")
     ax.set_ylim(0, 1.18)
-    ax.set_title("검사 전: 제품 위험도에 따른 첫 행동")
+    ax.set_title("검사 전: 제품의 과거 불량률에 따른 첫 행동")
     ax.legend(fontsize=8.5, loc="upper left", ncol=3, handlelength=1.0, columnspacing=0.8)
     ax = axes[1]
     inspected = frame[frame["first_action"] == INSPECT]
