@@ -121,7 +121,7 @@
       "vs_dp_empirical_pct": 408.3193657984145
     },
     {
-      "method": "무작위 1장 + 보류",
+      "method": "무작위 1장 + HOLD",
       "key": "random_k:k1",
       "ratio": 2.0,
       "cost_mean": 5.932389580973952,
@@ -129,7 +129,7 @@
       "vs_dp_empirical_pct": 18.27219659423253
     },
     {
-      "method": "무작위 1장 + 보류",
+      "method": "무작위 1장 + HOLD",
       "key": "random_k:k1",
       "ratio": 5.0,
       "cost_mean": 9.166308040770101,
@@ -137,7 +137,7 @@
       "vs_dp_empirical_pct": 6.096513745282275
     },
     {
-      "method": "무작위 1장 + 보류",
+      "method": "무작위 1장 + HOLD",
       "key": "random_k:k1",
       "ratio": 10.0,
       "cost_mean": 14.556172140430352,
@@ -145,7 +145,7 @@
       "vs_dp_empirical_pct": 0.848343760214545
     },
     {
-      "method": "무작위 1장 + 보류",
+      "method": "무작위 1장 + HOLD",
       "key": "random_k:k1",
       "ratio": 20.0,
       "cost_mean": 25.33590033975085,
@@ -153,7 +153,7 @@
       "vs_dp_empirical_pct": 14.143660634428494
     },
     {
-      "method": "무작위 1장 + 보류",
+      "method": "무작위 1장 + HOLD",
       "key": "random_k:k1",
       "ratio": 50.0,
       "cost_mean": 57.67508493771235,
@@ -161,7 +161,7 @@
       "vs_dp_empirical_pct": 130.7003397508494
     },
     {
-      "method": "무작위 3장 + 보류",
+      "method": "무작위 3장 + HOLD",
       "key": "random_k:k3",
       "ratio": 2.0,
       "cost_mean": 8.949150622876557,
@@ -169,7 +169,7 @@
       "vs_dp_empirical_pct": 78.41921689163027
     },
     {
-      "method": "무작위 3장 + 보류",
+      "method": "무작위 3장 + HOLD",
       "key": "random_k:k3",
       "ratio": 5.0,
       "cost_mean": 11.345753114382784,
@@ -177,7 +177,7 @@
       "vs_dp_empirical_pct": 31.32767353375122
     },
     {
-      "method": "무작위 3장 + 보류",
+      "method": "무작위 3장 + HOLD",
       "key": "random_k:k3",
       "ratio": 10.0,
       "cost_mean": 15.3400906002265,
@@ -185,7 +185,7 @@
       "vs_dp_empirical_pct": 6.293703948441714
     },
     {
-      "method": "무작위 3장 + 보류",
+      "method": "무작위 3장 + HOLD",
       "key": "random_k:k3",
       "ratio": 20.0,
       "cost_mean": 23.328765571913927,
@@ -193,7 +193,7 @@
       "vs_dp_empirical_pct": 5.131224724820345
     },
     {
-      "method": "무작위 3장 + 보류",
+      "method": "무작위 3장 + HOLD",
       "key": "random_k:k3",
       "ratio": 50.0,
       "cost_mean": 47.294790486976225,
@@ -201,7 +201,7 @@
       "vs_dp_empirical_pct": 89.17916194790486
     },
     {
-      "method": "무작위 5장 + 보류",
+      "method": "무작위 5장 + HOLD",
       "key": "random_k:k5",
       "ratio": 2.0,
       "cost_mean": 11.612344280860702,
@@ -209,7 +209,7 @@
       "vs_dp_empirical_pct": 131.51354585151458
     },
     {
-      "method": "무작위 5장 + 보류",
+      "method": "무작위 5장 + HOLD",
       "key": "random_k:k5",
       "ratio": 5.0,
       "cost_mean": 13.421007927519819,
@@ -217,7 +217,7 @@
       "vs_dp_empirical_pct": 55.360105502281705
     },
     {
-      "method": "무작위 5장 + 보류",
+      "method": "무작위 5장 + HOLD",
       "key": "random_k:k5",
       "ratio": 10.0,
       "cost_mean": 16.435447338618346,
@@ -225,7 +225,7 @@
       "vs_dp_empirical_pct": 13.905768394822863
     },
     {
-      "method": "무작위 5장 + 보류",
+      "method": "무작위 5장 + HOLD",
       "key": "random_k:k5",
       "ratio": 20.0,
       "cost_mean": 22.464326160815403,
@@ -233,7 +233,7 @@
       "vs_dp_empirical_pct": 1.2417763641934854
     },
     {
-      "method": "무작위 5장 + 보류",
+      "method": "무작위 5장 + HOLD",
       "key": "random_k:k5",
       "ratio": 50.0,
       "cost_mean": 40.55096262740657,
@@ -241,7 +241,7 @@
       "vs_dp_empirical_pct": 62.20385050962627
     },
     {
-      "method": "1·13·25번 + 보류",
+      "method": "1·13·25번 고정 + HOLD",
       "key": "fixed_slots:1-13-25",
       "ratio": 2.0,
       "cost_mean": 9.211551528878823,
@@ -249,7 +249,7 @@
       "vs_dp_empirical_pct": 83.61592809221344
     },
     {
-      "method": "1·13·25번 + 보류",
+      "method": "1·13·25번 고정 + HOLD",
       "key": "fixed_slots:1-13-25",
       "ratio": 5.0,
       "cost_mean": 11.48788221970555,
@@ -257,7 +257,7 @@
       "vs_dp_empirical_pct": 32.99438563313446
     },
     {
-      "method": "1·13·25번 + 보류",
+      "method": "1·13·25번 고정 + HOLD",
       "key": "fixed_slots:1-13-25",
       "ratio": 10.0,
       "cost_mean": 15.281766704416762,
@@ -265,7 +265,7 @@
       "vs_dp_empirical_pct": 5.902167274719163
     },
     {
-      "method": "1·13·25번 + 보류",
+      "method": "1·13·25번 고정 + HOLD",
       "key": "fixed_slots:1-13-25",
       "ratio": 20.0,
       "cost_mean": 22.869535673839188,
@@ -273,7 +273,7 @@
       "vs_dp_empirical_pct": 3.041905851875497
     },
     {
-      "method": "1·13·25번 + 보류",
+      "method": "1·13·25번 고정 + HOLD",
       "key": "fixed_slots:1-13-25",
       "ratio": 50.0,
       "cost_mean": 45.63284258210646,
@@ -441,7 +441,7 @@
       "vs_dp_empirical_pct": 10.381200453001131
     },
     {
-      "method": "DP (경험적 사전)",
+      "method": "DP(경험적)",
       "key": "dp_empirical",
       "ratio": 2.0,
       "cost_mean": 5.016364665911665,
@@ -449,7 +449,7 @@
       "vs_dp_empirical_pct": 0.0
     },
     {
-      "method": "DP (경험적 사전)",
+      "method": "DP(경험적)",
       "key": "dp_empirical",
       "ratio": 5.0,
       "cost_mean": 8.640033975084938,
@@ -457,7 +457,7 @@
       "vs_dp_empirical_pct": 0.0
     },
     {
-      "method": "DP (경험적 사전)",
+      "method": "DP(경험적)",
       "key": "dp_empirical",
       "ratio": 10.0,
       "cost_mean": 14.434937712344283,
@@ -465,7 +465,7 @@
       "vs_dp_empirical_pct": 0.0
     },
     {
-      "method": "DP (경험적 사전)",
+      "method": "DP(경험적)",
       "key": "dp_empirical",
       "ratio": 20.0,
       "cost_mean": 22.19065685164213,
@@ -473,7 +473,7 @@
       "vs_dp_empirical_pct": 0.0
     },
     {
-      "method": "DP (경험적 사전)",
+      "method": "DP(경험적)",
       "key": "dp_empirical",
       "ratio": 50.0,
       "cost_mean": 25.0,
@@ -521,7 +521,7 @@
       "vs_dp_empirical_pct": 0.3809739524348843
     },
     {
-      "method": "MC control",
+      "method": "MC control (α 0.05, 15만)",
       "key": "mc",
       "ratio": 2.0,
       "cost_mean": 5.217610419026047,
@@ -529,7 +529,7 @@
       "vs_dp_empirical_pct": 4.023410801411215
     },
     {
-      "method": "MC control",
+      "method": "MC control (α 0.05, 15만)",
       "key": "mc",
       "ratio": 5.0,
       "cost_mean": 9.821121177802944,
@@ -537,7 +537,7 @@
       "vs_dp_empirical_pct": 13.729025466094438
     },
     {
-      "method": "MC control",
+      "method": "MC control (α 0.05, 15만)",
       "key": "mc",
       "ratio": 10.0,
       "cost_mean": 19.096319365798415,
@@ -545,7 +545,7 @@
       "vs_dp_empirical_pct": 31.706751812291333
     },
     {
-      "method": "MC control",
+      "method": "MC control (α 0.05, 15만)",
       "key": "mc",
       "ratio": 20.0,
       "cost_mean": 25.0,
@@ -553,7 +553,7 @@
       "vs_dp_empirical_pct": 12.733969072782916
     },
     {
-      "method": "MC control",
+      "method": "MC control (α 0.05, 15만)",
       "key": "mc",
       "ratio": 50.0,
       "cost_mean": 25.0,
@@ -561,7 +561,7 @@
       "vs_dp_empirical_pct": 0.0
     },
     {
-      "method": "SARSA",
+      "method": "SARSA (α 0.05, 15만)",
       "key": "sarsa",
       "ratio": 2.0,
       "cost_mean": 5.139411098527747,
@@ -569,7 +569,7 @@
       "vs_dp_empirical_pct": 2.4587136687793887
     },
     {
-      "method": "SARSA",
+      "method": "SARSA (α 0.05, 15만)",
       "key": "sarsa",
       "ratio": 5.0,
       "cost_mean": 9.397848244620612,
@@ -577,7 +577,7 @@
       "vs_dp_empirical_pct": 8.845091912371563
     },
     {
-      "method": "SARSA",
+      "method": "SARSA (α 0.05, 15만)",
       "key": "sarsa",
       "ratio": 10.0,
       "cost_mean": 15.264439411098527,
@@ -585,7 +585,7 @@
       "vs_dp_empirical_pct": 5.728623147811129
     },
     {
-      "method": "SARSA",
+      "method": "SARSA (α 0.05, 15만)",
       "key": "sarsa",
       "ratio": 20.0,
       "cost_mean": 25.0,
@@ -593,7 +593,7 @@
       "vs_dp_empirical_pct": 12.733969072782916
     },
     {
-      "method": "SARSA",
+      "method": "SARSA (α 0.05, 15만)",
       "key": "sarsa",
       "ratio": 50.0,
       "cost_mean": 25.0,
@@ -601,7 +601,7 @@
       "vs_dp_empirical_pct": 0.0
     },
     {
-      "method": "Q-learning",
+      "method": "Q-learning (α 0.05, 15만)",
       "key": "qlearning",
       "ratio": 2.0,
       "cost_mean": 5.26092865232163,
@@ -609,7 +609,7 @@
       "vs_dp_empirical_pct": 4.88461071662035
     },
     {
-      "method": "Q-learning",
+      "method": "Q-learning (α 0.05, 15만)",
       "key": "qlearning",
       "ratio": 5.0,
       "cost_mean": 10.03748584371461,
@@ -617,7 +617,7 @@
       "vs_dp_empirical_pct": 16.21074081177718
     },
     {
-      "method": "Q-learning",
+      "method": "Q-learning (α 0.05, 15만)",
       "key": "qlearning",
       "ratio": 10.0,
       "cost_mean": 15.843318233295582,
@@ -625,7 +625,7 @@
       "vs_dp_empirical_pct": 9.736910646350477
     },
     {
-      "method": "Q-learning",
+      "method": "Q-learning (α 0.05, 15만)",
       "key": "qlearning",
       "ratio": 20.0,
       "cost_mean": 23.561551528878823,
@@ -633,7 +633,7 @@
       "vs_dp_empirical_pct": 6.204997889521584
     },
     {
-      "method": "Q-learning",
+      "method": "Q-learning (α 0.05, 15만)",
       "key": "qlearning",
       "ratio": 50.0,
       "cost_mean": 25.317157417893547,
@@ -641,7 +641,7 @@
       "vs_dp_empirical_pct": 1.2686296715741774
     },
     {
-      "method": "Double Q-learning",
+      "method": "Double Q (α 0.05, 15만)",
       "key": "double_q",
       "ratio": 2.0,
       "cost_mean": 5.086806342015856,
@@ -649,7 +649,7 @@
       "vs_dp_empirical_pct": 1.4034653659083807
     },
     {
-      "method": "Double Q-learning",
+      "method": "Double Q (α 0.05, 15만)",
       "key": "double_q",
       "ratio": 5.0,
       "cost_mean": 8.982446206115515,
@@ -657,7 +657,7 @@
       "vs_dp_empirical_pct": 3.9617284438099576
     },
     {
-      "method": "Double Q-learning",
+      "method": "Double Q (α 0.05, 15만)",
       "key": "double_q",
       "ratio": 10.0,
       "cost_mean": 18.772763306908267,
@@ -665,7 +665,7 @@
       "vs_dp_empirical_pct": 30.399860035883517
     },
     {
-      "method": "Double Q-learning",
+      "method": "Double Q (α 0.05, 15만)",
       "key": "double_q",
       "ratio": 20.0,
       "cost_mean": 25.0,
@@ -673,7 +673,7 @@
       "vs_dp_empirical_pct": 12.733969072782916
     },
     {
-      "method": "Double Q-learning",
+      "method": "Double Q (α 0.05, 15만)",
       "key": "double_q",
       "ratio": 50.0,
       "cost_mean": 25.00515288788222,
@@ -4154,7 +4154,7 @@
       "vs_dp_empirical_pct": 428.8406959026315
     },
     {
-      "method": "무작위 1장 + 보류",
+      "method": "무작위 1장 + HOLD",
       "key": "random_k:k1",
       "ratio": 2.0,
       "cost_mean": 4.4681139444061575,
@@ -4162,7 +4162,7 @@
       "vs_dp_empirical_pct": 7.64822448667672
     },
     {
-      "method": "무작위 1장 + 보류",
+      "method": "무작위 1장 + HOLD",
       "key": "random_k:k1",
       "ratio": 5.0,
       "cost_mean": 6.561118768665288,
@@ -4170,7 +4170,7 @@
       "vs_dp_empirical_pct": 1.7023378071379813
     },
     {
-      "method": "무작위 1장 + 보류",
+      "method": "무작위 1장 + HOLD",
       "key": "random_k:k1",
       "ratio": 10.0,
       "cost_mean": 10.049460142430508,
@@ -4178,7 +4178,7 @@
       "vs_dp_empirical_pct": 8.551093781368971
     },
     {
-      "method": "무작위 1장 + 보류",
+      "method": "무작위 1장 + HOLD",
       "key": "random_k:k1",
       "ratio": 20.0,
       "cost_mean": 17.026142889960948,
@@ -4186,7 +4186,7 @@
       "vs_dp_empirical_pct": 32.80985864701631
     },
     {
-      "method": "무작위 1장 + 보류",
+      "method": "무작위 1장 + HOLD",
       "key": "random_k:k1",
       "ratio": 50.0,
       "cost_mean": 37.95619113255226,
@@ -4194,7 +4194,7 @@
       "vs_dp_empirical_pct": 105.95403611021952
     },
     {
-      "method": "무작위 3장 + 보류",
+      "method": "무작위 3장 + HOLD",
       "key": "random_k:k3",
       "ratio": 2.0,
       "cost_mean": 6.700183781300252,
@@ -4202,7 +4202,7 @@
       "vs_dp_empirical_pct": 61.456161210034125
     },
     {
-      "method": "무작위 3장 + 보류",
+      "method": "무작위 3장 + HOLD",
       "key": "random_k:k3",
       "ratio": 5.0,
       "cost_mean": 7.763278198943257,
@@ -4210,7 +4210,7 @@
       "vs_dp_empirical_pct": 20.394205440077727
     },
     {
-      "method": "무작위 3장 + 보류",
+      "method": "무작위 3장 + HOLD",
       "key": "random_k:k3",
       "ratio": 10.0,
       "cost_mean": 9.535102228348265,
@@ -4218,7 +4218,7 @@
       "vs_dp_empirical_pct": 3.0226536526732994
     },
     {
-      "method": "무작위 3장 + 보류",
+      "method": "무작위 3장 + HOLD",
       "key": "random_k:k3",
       "ratio": 20.0,
       "cost_mean": 13.07875028715828,
@@ -4226,7 +4226,7 @@
       "vs_dp_empirical_pct": 2.007739161265092
     },
     {
-      "method": "무작위 3장 + 보류",
+      "method": "무작위 3장 + HOLD",
       "key": "random_k:k3",
       "ratio": 50.0,
       "cost_mean": 23.70969446358833,
@@ -4234,7 +4234,7 @@
       "vs_dp_empirical_pct": 28.599952082668988
     },
     {
-      "method": "무작위 5장 + 보류",
+      "method": "무작위 5장 + HOLD",
       "key": "random_k:k5",
       "ratio": 2.0,
       "cost_mean": 8.782793475763842,
@@ -4242,7 +4242,7 @@
       "vs_dp_empirical_pct": 111.65035971587383
     },
     {
-      "method": "무작위 5장 + 보류",
+      "method": "무작위 5장 + HOLD",
       "key": "random_k:k5",
       "ratio": 5.0,
       "cost_mean": 9.471801056742475,
@@ -4250,7 +4250,7 @@
       "vs_dp_empirical_pct": 46.91185890903326
     },
     {
-      "method": "무작위 5장 + 보류",
+      "method": "무작위 5장 + HOLD",
       "key": "random_k:k5",
       "ratio": 10.0,
       "cost_mean": 10.620147025040202,
@@ -4258,7 +4258,7 @@
       "vs_dp_empirical_pct": 14.77057988321262
     },
     {
-      "method": "무작위 5장 + 보류",
+      "method": "무작위 5장 + HOLD",
       "key": "random_k:k5",
       "ratio": 20.0,
       "cost_mean": 12.916838961635653,
@@ -4266,7 +4266,7 @@
       "vs_dp_empirical_pct": 0.7726624861883913
     },
     {
-      "method": "무작위 5장 + 보류",
+      "method": "무작위 5장 + HOLD",
       "key": "random_k:k5",
       "ratio": 50.0,
       "cost_mean": 19.806914771422008,
@@ -4274,7 +4274,7 @@
       "vs_dp_empirical_pct": 7.442653011017716
     },
     {
-      "method": "1·13·25번 + 보류",
+      "method": "1·13·25번 고정 + HOLD",
       "key": "fixed_slots:1-13-25",
       "ratio": 2.0,
       "cost_mean": 6.835056283023202,
@@ -4282,7 +4282,7 @@
       "vs_dp_empirical_pct": 64.70618238519778
     },
     {
-      "method": "1·13·25번 + 보류",
+      "method": "1·13·25번 고정 + HOLD",
       "key": "fixed_slots:1-13-25",
       "ratio": 5.0,
       "cost_mean": 7.823753733057662,
@@ -4290,7 +4290,7 @@
       "vs_dp_empirical_pct": 21.33796902231643
     },
     {
-      "method": "1·13·25번 + 보류",
+      "method": "1·13·25번 고정 + HOLD",
       "key": "fixed_slots:1-13-25",
       "ratio": 10.0,
       "cost_mean": 9.471582816448429,
@@ -4298,7 +4298,7 @@
       "vs_dp_empirical_pct": 2.3423908660450543
     },
     {
-      "method": "1·13·25번 + 보류",
+      "method": "1·13·25번 고정 + HOLD",
       "key": "fixed_slots:1-13-25",
       "ratio": 20.0,
       "cost_mean": 12.767240983229955,
@@ -4306,7 +4306,7 @@
       "vs_dp_empirical_pct": -0.4211989317805087
     },
     {
-      "method": "1·13·25번 + 보류",
+      "method": "1·13·25번 고정 + HOLD",
       "key": "fixed_slots:1-13-25",
       "ratio": 50.0,
       "cost_mean": 22.654215483574543,
@@ -4474,7 +4474,7 @@
       "vs_dp_empirical_pct": -0.15269727768716823
     },
     {
-      "method": "DP (경험적 사전)",
+      "method": "DP(경험적)",
       "key": "dp_empirical",
       "ratio": 2.0,
       "cost_mean": 4.15057431656329,
@@ -4482,7 +4482,7 @@
       "vs_dp_empirical_pct": 0.0
     },
     {
-      "method": "DP (경험적 사전)",
+      "method": "DP(경험적)",
       "key": "dp_empirical",
       "ratio": 5.0,
       "cost_mean": 6.4513094417643,
@@ -4490,7 +4490,7 @@
       "vs_dp_empirical_pct": 0.0
     },
     {
-      "method": "DP (경험적 사전)",
+      "method": "DP(경험적)",
       "key": "dp_empirical",
       "ratio": 10.0,
       "cost_mean": 9.256237077877326,
@@ -4498,7 +4498,7 @@
       "vs_dp_empirical_pct": 0.0
     },
     {
-      "method": "DP (경험적 사전)",
+      "method": "DP(경험적)",
       "key": "dp_empirical",
       "ratio": 20.0,
       "cost_mean": 12.821341603491845,
@@ -4506,7 +4506,7 @@
       "vs_dp_empirical_pct": 0.0
     },
     {
-      "method": "DP (경험적 사전)",
+      "method": "DP(경험적)",
       "key": "dp_empirical",
       "ratio": 50.0,
       "cost_mean": 18.43227659085688,
@@ -4554,7 +4554,7 @@
       "vs_dp_empirical_pct": -22.025829071630376
     },
     {
-      "method": "MC control",
+      "method": "MC control (α 0.05, 15만)",
       "key": "mc",
       "ratio": 2.0,
       "cost_mean": 4.325476682747531,
@@ -4562,7 +4562,7 @@
       "vs_dp_empirical_pct": 4.227397782989901
     },
     {
-      "method": "MC control",
+      "method": "MC control (α 0.05, 15만)",
       "key": "mc",
       "ratio": 5.0,
       "cost_mean": 6.767045715598438,
@@ -4570,7 +4570,7 @@
       "vs_dp_empirical_pct": 4.726858899326155
     },
     {
-      "method": "MC control",
+      "method": "MC control (α 0.05, 15만)",
       "key": "mc",
       "ratio": 10.0,
       "cost_mean": 12.847312198483802,
@@ -4578,7 +4578,7 @@
       "vs_dp_empirical_pct": 38.92093103511952
     },
     {
-      "method": "MC control",
+      "method": "MC control (α 0.05, 15만)",
       "key": "mc",
       "ratio": 20.0,
       "cost_mean": 25.0,
@@ -4586,7 +4586,7 @@
       "vs_dp_empirical_pct": 95.12899903124193
     },
     {
-      "method": "MC control",
+      "method": "MC control (α 0.05, 15만)",
       "key": "mc",
       "ratio": 50.0,
       "cost_mean": 25.0,
@@ -4594,7 +4594,7 @@
       "vs_dp_empirical_pct": 35.6768456188146
     },
     {
-      "method": "SARSA",
+      "method": "SARSA (α 0.05, 15만)",
       "key": "sarsa",
       "ratio": 2.0,
       "cost_mean": 4.259832299563518,
@@ -4602,7 +4602,7 @@
       "vs_dp_empirical_pct": 2.6456557864348618
     },
     {
-      "method": "SARSA",
+      "method": "SARSA (α 0.05, 15만)",
       "key": "sarsa",
       "ratio": 5.0,
       "cost_mean": 6.9547323684815066,
@@ -4610,7 +4610,7 @@
       "vs_dp_empirical_pct": 7.872079506093828
     },
     {
-      "method": "SARSA",
+      "method": "SARSA (α 0.05, 15만)",
       "key": "sarsa",
       "ratio": 10.0,
       "cost_mean": 9.851355387089363,
@@ -4618,7 +4618,7 @@
       "vs_dp_empirical_pct": 6.355829664493076
     },
     {
-      "method": "SARSA",
+      "method": "SARSA (α 0.05, 15만)",
       "key": "sarsa",
       "ratio": 20.0,
       "cost_mean": 20.5864001837813,
@@ -4626,7 +4626,7 @@
       "vs_dp_empirical_pct": 60.71597313810669
     },
     {
-      "method": "SARSA",
+      "method": "SARSA (α 0.05, 15만)",
       "key": "sarsa",
       "ratio": 50.0,
       "cost_mean": 25.0,
@@ -4634,7 +4634,7 @@
       "vs_dp_empirical_pct": 35.6768456188146
     },
     {
-      "method": "Q-learning",
+      "method": "Q-learning (α 0.05, 15만)",
       "key": "qlearning",
       "ratio": 2.0,
       "cost_mean": 5.177486790719044,
@@ -4642,7 +4642,7 @@
       "vs_dp_empirical_pct": 24.762192786224496
     },
     {
-      "method": "Q-learning",
+      "method": "Q-learning (α 0.05, 15만)",
       "key": "qlearning",
       "ratio": 5.0,
       "cost_mean": 7.2407075580059725,
@@ -4650,7 +4650,7 @@
       "vs_dp_empirical_pct": 12.301961581922257
     },
     {
-      "method": "Q-learning",
+      "method": "Q-learning (α 0.05, 15만)",
       "key": "qlearning",
       "ratio": 10.0,
       "cost_mean": 11.363714679531359,
@@ -4658,7 +4658,7 @@
       "vs_dp_empirical_pct": 22.820565569291613
     },
     {
-      "method": "Q-learning",
+      "method": "Q-learning (α 0.05, 15만)",
       "key": "qlearning",
       "ratio": 20.0,
       "cost_mean": 15.21100390535263,
@@ -4666,7 +4666,7 @@
       "vs_dp_empirical_pct": 18.7931860245125
     },
     {
-      "method": "Q-learning",
+      "method": "Q-learning (α 0.05, 15만)",
       "key": "qlearning",
       "ratio": 50.0,
       "cost_mean": 19.006811394440614,
@@ -4674,7 +4674,7 @@
       "vs_dp_empirical_pct": 3.158182483692884
     },
     {
-      "method": "Double Q-learning",
+      "method": "Double Q (α 0.05, 15만)",
       "key": "double_q",
       "ratio": 2.0,
       "cost_mean": 4.42995635194119,
@@ -4682,7 +4682,7 @@
       "vs_dp_empirical_pct": 6.792397841012887
     },
     {
-      "method": "Double Q-learning",
+      "method": "Double Q (α 0.05, 15만)",
       "key": "double_q",
       "ratio": 5.0,
       "cost_mean": 7.0476567884217785,
@@ -4690,7 +4690,7 @@
       "vs_dp_empirical_pct": 9.113830546081264
     },
     {
-      "method": "Double Q-learning",
+      "method": "Double Q (α 0.05, 15만)",
       "key": "double_q",
       "ratio": 10.0,
       "cost_mean": 9.472719963243739,
@@ -4698,7 +4698,7 @@
       "vs_dp_empirical_pct": 2.3416098100352833
     },
     {
-      "method": "Double Q-learning",
+      "method": "Double Q (α 0.05, 15만)",
       "key": "double_q",
       "ratio": 20.0,
       "cost_mean": 25.0,
@@ -4706,7 +4706,7 @@
       "vs_dp_empirical_pct": 95.12899903124193
     },
     {
-      "method": "Double Q-learning",
+      "method": "Double Q (α 0.05, 15만)",
       "key": "double_q",
       "ratio": 50.0,
       "cost_mean": 25.0,
