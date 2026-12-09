@@ -441,7 +441,7 @@
       "vs_dp_empirical_pct": 10.381200453001131
     },
     {
-      "method": "DP (경험적 사전)",
+      "method": "DP(경험적)",
       "key": "dp_empirical",
       "ratio": 2.0,
       "cost_mean": 5.016364665911665,
@@ -449,7 +449,7 @@
       "vs_dp_empirical_pct": 0.0
     },
     {
-      "method": "DP (경험적 사전)",
+      "method": "DP(경험적)",
       "key": "dp_empirical",
       "ratio": 5.0,
       "cost_mean": 8.640033975084938,
@@ -457,7 +457,7 @@
       "vs_dp_empirical_pct": 0.0
     },
     {
-      "method": "DP (경험적 사전)",
+      "method": "DP(경험적)",
       "key": "dp_empirical",
       "ratio": 10.0,
       "cost_mean": 14.434937712344283,
@@ -465,7 +465,7 @@
       "vs_dp_empirical_pct": 0.0
     },
     {
-      "method": "DP (경험적 사전)",
+      "method": "DP(경험적)",
       "key": "dp_empirical",
       "ratio": 20.0,
       "cost_mean": 22.19065685164213,
@@ -473,7 +473,7 @@
       "vs_dp_empirical_pct": 0.0
     },
     {
-      "method": "DP (경험적 사전)",
+      "method": "DP(경험적)",
       "key": "dp_empirical",
       "ratio": 50.0,
       "cost_mean": 25.0,
@@ -4474,7 +4474,7 @@
       "vs_dp_empirical_pct": -0.15269727768716823
     },
     {
-      "method": "DP (경험적 사전)",
+      "method": "DP(경험적)",
       "key": "dp_empirical",
       "ratio": 2.0,
       "cost_mean": 4.15057431656329,
@@ -4482,7 +4482,7 @@
       "vs_dp_empirical_pct": 0.0
     },
     {
-      "method": "DP (경험적 사전)",
+      "method": "DP(경험적)",
       "key": "dp_empirical",
       "ratio": 5.0,
       "cost_mean": 6.4513094417643,
@@ -4490,7 +4490,7 @@
       "vs_dp_empirical_pct": 0.0
     },
     {
-      "method": "DP (경험적 사전)",
+      "method": "DP(경험적)",
       "key": "dp_empirical",
       "ratio": 10.0,
       "cost_mean": 9.256237077877326,
@@ -4498,7 +4498,7 @@
       "vs_dp_empirical_pct": 0.0
     },
     {
-      "method": "DP (경험적 사전)",
+      "method": "DP(경험적)",
       "key": "dp_empirical",
       "ratio": 20.0,
       "cost_mean": 12.821341603491845,
@@ -4506,7 +4506,7 @@
       "vs_dp_empirical_pct": 0.0
     },
     {
-      "method": "DP (경험적 사전)",
+      "method": "DP(경험적)",
       "key": "dp_empirical",
       "ratio": 50.0,
       "cost_mean": 18.43227659085688,

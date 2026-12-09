@@ -53,7 +53,7 @@ LABELS: dict[str, str] = {
     "sprt_tuned": "SPRT 튜닝",
     "dp_binomial": "DP (독립 이항)",
     "dp_betabinom": "DP (베타-이항)",
-    "dp_empirical": "DP (경험적 사전)",
+    "dp_empirical": "DP(경험적)",
     "dp_product": "DP (제품 위험군 4)",
     "mc": "MC control",
     "sarsa": "SARSA",
@@ -176,7 +176,7 @@ def write_main_table(df: pd.DataFrame, out: Path, title: str) -> pd.DataFrame:
             cells.append(f"{mean:.2f} ± {half:.2f} ({delta:+.1f}%)")
             csv_rows.append({"method": LABELS[key], "key": key, "ratio": r, "cost_mean": mean, "cost_ci95": half, "vs_dp_empirical_pct": delta})
         lines.append(f"| {LABELS[key]} | " + " | ".join(cells) + " |")
-    lines += ["", "값: test 로트당 평균 비용 (검사 1장 = 1) ± 95% 신뢰구간 (seed 5개, t-분포). 괄호: 같은 seed의 DP (경험적 사전) 대비 비용 차이 평균.", ""]
+    lines += ["", "값: test 로트당 평균 비용 (검사 1장 = 1) ± 95% 신뢰구간 (seed 5개, t-분포). 괄호: 같은 seed의 DP(경험적) 대비 비용 차이 평균.", ""]
     out.write_text("\n".join(lines))
     table = pd.DataFrame(csv_rows)
     table.to_csv(out.with_suffix(".csv"), index=False)
@@ -209,7 +209,7 @@ def plot_pareto(df: pd.DataFrame, frontier: pd.DataFrame, path: Path, title: str
     sp = fam[fam["family"] == "sprt"].sort_values("inspection_rate")
     hull = pareto_front(sp["inspection_rate"].to_numpy(), sp["escape_rate"].to_numpy())
     ax.plot(hull[:, 0], hull[:, 1], color=plotstyle.MUTED, linewidth=1.2, linestyle="-.", label="SPRT 파라미터 전체의 파레토 경계")
-    for family, style, label in (("dp_empirical", "--", "DP (경험적 사전), 비율 1~100"), ("dp_product", "-", "DP (제품 위험군), 비율 1~100")):
+    for family, style, label in (("dp_empirical", "--", "DP(경험적), 비율 1~100"), ("dp_product", "-", "DP (제품 위험군), 비율 1~100")):
         curve = fam[fam["family"] == family].sort_values("param")
         ax.plot(curve["inspection_rate"], curve["escape_rate"], color=plotstyle.INK_2, linewidth=1.2, linestyle=style, label=label)
     means = df.groupby(["key", "ratio"])[["test_inspection_rate", "test_escape_rate"]].mean().reset_index()
@@ -274,7 +274,7 @@ def plot_relative(df: pd.DataFrame, path: Path, title: str, keys: list[str], row
         ax.set_title(f"비용 비율 {r:g}")
         ax.set_xlim(-LIMIT, LIMIT)
         ax.set_yticks(np.arange(len(keys))[::-1], [LABELS[k] for k in keys])
-        ax.set_xlabel("DP (경험적 사전) 대비 비용 %")
+        ax.set_xlabel("DP(경험적) 대비 비용 %")
     handles = [
         Patch(color=c, label=g)
         for g, c in (("튜닝 규칙", plotstyle.SERIES[3]), ("모델 기반 DP", plotstyle.INK_2), ("Tabular RL", plotstyle.SERIES[0]), ("Deep RL", plotstyle.SERIES[1]))
@@ -313,7 +313,7 @@ def plot_learning_curves(df: pd.DataFrame, path: Path, ratio: float) -> None:
             color = plotstyle.SERIES[i]
             ax.plot(x, m, color=color, label=LABELS[key].split(" (")[0])
             ax.fill_between(x, m - h, m + h, color=color, alpha=0.15, linewidth=0)
-        ax.axhline(ref, color=plotstyle.INK_2, linestyle="--", linewidth=1.2, label="DP (경험적 사전)")
+        ax.axhline(ref, color=plotstyle.INK_2, linestyle="--", linewidth=1.2, label="DP(경험적)")
         ax.axhline(ctx, color=plotstyle.INK_2, linestyle=":", linewidth=1.2, label="DP (제품 위험군)")
         ax.set_title(title)
         ax.set_xlabel("학습 에피소드 (상자) 수")
@@ -500,7 +500,7 @@ def main() -> None:
         "reinforce",
         "a2c",
     ]
-    for exp, title in (("main", "라벨 기준 (패턴 있음 = 불량)"), ("failrate", "불량 칩 비율 > 0.2 기준")):
+    for exp, title in (("main", "라벨 기준"), ("failrate", "불량 칩 비율 > 0.2 기준")):
         if not (RESULTS / exp / "runs").exists():
             continue
         df = load_runs(exp)
@@ -516,9 +516,9 @@ def main() -> None:
         if not frontier.empty:
             plot_pareto(df, frontier, out / f"fig_pareto_{exp}.png", f"검사율 대 escape rate ({title}, test, seed 5개 평균)", focus)
         keys = [k for k in rel_keys if k in set(df["key"])]
-        plot_relative(df, out / f"fig_relative_{exp}.png", f"DP (경험적 사전) 대비 비용 ({title}, 평균 ± 95% CI)", keys)
+        plot_relative(df, out / f"fig_relative_{exp}.png", f"DP(경험적) 대비 비용 ({title}, 평균 ± 95% CI)", keys)
         compact = [k for k in COMPACT_KEYS if k in set(df["key"])]
-        plot_relative(df, out / f"fig_relative_{exp}_compact.png", f"DP (경험적 사전) 대비 비용 ({title})", compact, row_height=0.3)
+        plot_relative(df, out / f"fig_relative_{exp}_compact.png", f"DP(경험적) 대비 비용 ({title})", compact, row_height=0.3)
         complete = {
             k
             for k in ("mc", "sarsa", "qlearning", "double_q", "qlearning:a0.01-500k", "double_q:a0.01-500k", "dqn", "reinforce", "a2c")
@@ -577,7 +577,7 @@ def plot_feature_ablation(rel: pd.DataFrame, keys: list[str], label_of: dict[str
         ax.axvline(0, color=plotstyle.INK_2, linewidth=0.8)
         ax.set_yticks(np.arange(len(keys))[::-1], [label_of[k] for k in keys])
         ax.set_title(f"비용 비율 {r:g}")
-        ax.set_xlabel("DP (경험적 사전) 대비 비용 %")
+        ax.set_xlabel("DP(경험적) 대비 비용 %")
     fig.suptitle(f"확장 state 구성별 {method_label} 성능 (평균 ± 95% CI)", fontsize=12, fontweight="bold")
     plotstyle.save(fig, path)
 
