@@ -102,7 +102,7 @@ uv pip install --python .venv/bin/python -r requirements.txt
 
 ### 데이터 준비
 
-1. Kaggle [WM-811K wafer map](https://www.kaggle.com/datasets/qingyi/wm811k-wafer-map)에서 `archive.zip`(157MB, 안에 `LSWMD.pkl` 2.1GB, CC0)을 받는다. Kaggle 로그인이 필요하다.
+1. Kaggle [WM-811K wafer map](https://www.kaggle.com/datasets/qingyi/wm811k-wafer-map)에서 `archive.zip`(157MB, 안에 `LSWMD.pkl` 2.1GB, CC0)을 받는다.
 2. 저장소 밖에 푼다: `mkdir -p ~/datasets/wm811k && unzip archive.zip -d ~/datasets/wm811k`
 3. 다른 경로를 쓰면 `WM811K_PKL=/path/LSWMD.pkl`, `WM811K_CACHE=/path/cache`를 지정한다.
 
